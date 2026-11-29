@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stage": "coleta-trends",
-  "run_started_utc": "2026-11-28T17:35:09Z",
+  "run_started_utc": "2026-11-29T17:54:33Z",
   "config": {
     "nota": "Google Trends, Espanha. Os valores vão de 0 a 100 e são relativos DENTRO de cada consulta: não são número de buscas e não se comparam entre consultas. Cada consulta é uma amostra do Google; repetir a mesma consulta pode dar valores um pouco diferentes. 'Vox' como termo de busca é ambíguo (a palavra existe fora da política): por isso há também o grupo de tópicos, em que o Google reúne as buscas sobre a entidade.",
     "geo": "ES",
@@ -145,7 +145,7 @@
       "geo": "ES",
       "serie_pontos": 169,
       "uf_linhas": 19,
-      "relacionados_linhas": 50,
+      "relacionados_linhas": 89,
       "status": "ok"
     },
     {
@@ -200,11 +200,11 @@
         }
       ],
       "periodo": "eleitoral",
-      "janela_trends": "2026-02-16 2026-11-28",
+      "janela_trends": "2026-02-16 2026-11-29",
       "geo": "ES",
-      "serie_pontos": 41,
+      "serie_pontos": 42,
       "uf_linhas": 19,
-      "relacionados_linhas": 50,
+      "relacionados_linhas": 100,
       "status": "ok"
     },
     {
@@ -330,9 +330,9 @@
         }
       ],
       "periodo": "eleitoral",
-      "janela_trends": "2026-02-16 2026-11-28",
+      "janela_trends": "2026-02-16 2026-11-29",
       "geo": "ES",
-      "serie_pontos": 41,
+      "serie_pontos": 42,
       "uf_linhas": 19,
       "status": "ok"
     },
@@ -423,14 +423,14 @@
         }
       ],
       "periodo": "eleitoral",
-      "janela_trends": "2026-02-16 2026-11-28",
+      "janela_trends": "2026-02-16 2026-11-29",
       "geo": "ES",
-      "serie_pontos": 41,
+      "serie_pontos": 42,
       "uf_linhas": 19,
       "status": "ok"
     }
   ],
   "blocked": [],
-  "run_finished_utc": "2026-11-28T17:38:11Z",
+  "run_finished_utc": "2026-11-29T17:57:38Z",
   "status": "ok"
 }

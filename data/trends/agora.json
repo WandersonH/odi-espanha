@@ -1,245 +1,224 @@
 {
- "coletado_em_utc": "2026-11-28T17:38:11Z",
+ "coletado_em_utc": "2026-11-29T17:57:38Z",
  "geo": "ES",
  "fonte": "Google Trends · Em alta agora (RSS público)",
  "nota": "Lista que o Google publica no momento da leitura, na ordem dele. O volume é a faixa aproximada que o Google informa, não uma contagem. Uma leitura por execução; a lista muda ao longo do dia.",
  "itens": [
   {
    "pos": 1,
-   "termo": "hamza abdelkarim",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-11-28T17:20:00Z",
+   "termo": "324",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2026-11-29T17:40:00Z",
    "noticias": [
     {
-     "titulo": "Nuevo contratiempo para Hamza Abdelkarim",
-     "fonte": "SPORT",
-     "url": "https://www.sport.es/es/noticias/barca/nuevo-golpe-hamza-abdelkarim-136959172"
+     "titulo": "Ninguno de los grupos de la oposición presenta enmiendas a la totalidad al presupuesto foral de Gipuzkoa",
+     "fonte": "Noticias de Gipuzkoa",
+     "url": "https://www.noticiasdegipuzkoa.eus/sociedad/2026/11/27/grupos-oposicion-presenta-enmiendas-totalidad-11803698.html"
     },
     {
-     "titulo": "Belletti, con Pedro Villar pero sin Hamza Abdelkarim",
-     "fonte": "Mundo Deportivo",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256558/belletti-pedro-villar-hamza-abdelkarim.html"
+     "titulo": "Elkarrekin Podemos plantea 107 enmiendas por valor de 52 millones a los presupuestos de Gipuzkoa de 2027",
+     "fonte": "El Diario Vasco",
+     "url": "https://www.diariovasco.com/economia/elkarrekin-podemos-enmiendas-presupuestos-gipuzkoa-20261127131248-nt.html"
     },
     {
-     "titulo": "Hansi Flick pierde a uno de los fichajes del verano por lesión: varias semanas de baja y varapalo para Juliano Belletti",
-     "fonte": "Crónica Global",
-     "url": "https://cronicaglobal.elespanol.com/culemania/primer-equipo/20261128/hansi-flick-fichajes-semanas-varapalo-juliano-belletti/1003742815936_0.html"
+     "titulo": "Ningún grupo político enmienda a la totalidad los presupuestos de Gipuzkoa para 2027",
+     "fonte": "Donostitik.com",
+     "url": "https://www.donostitik.com/ningun-grupo-politico-enmienda-a-la-totalidad-los-presupuestos-de-gipuzkoa-para-2027/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 2,
-   "termo": "serpiente",
+   "termo": "city",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-11-28T17:20:00Z",
+   "publicado_em": "2026-11-29T17:40:00Z",
    "noticias": [
     {
-     "titulo": "Parece una serpiente, pero no lo es: así es María, el extraño animal descubierto en Brasil",
-     "fonte": "El Confidencial",
-     "url": "https://www.elconfidencial.com/tecnologia/ciencia/2026-11-28/anfibio-hallado-en-brasil-se-llama-maria-1qrt_4473356/"
+     "titulo": "Arsenal - Manchester City, en directo: Premier League, en vivo hoy",
+     "fonte": "Diario AS",
+     "url": "https://as.com/futbol/internacional/arsenal-manchester-city-en-directo-premier-league-en-vivo-hoy-f202611-d/"
     },
     {
-     "titulo": "Una nueva especie de anfibio en Brasil fue bautizada María: la historia detrás del nombre",
-     "fonte": "Infobae",
-     "url": "https://www.infobae.com/america/ciencia-america/2026/11/25/una-nueva-especie-de-anfibio-en-brasil-fue-bautizada-maria-la-historia-detras-del-nombre/"
+     "titulo": "Arsenal - Manchester City: alineaciones, horario, dónde ver, pronósticos y estadísticas",
+     "fonte": "Betfair",
+     "url": "https://www.betfair.es/blog/futbol/futbol-internacional/futbol-ingles/arsenal---manchester-city-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-1-281126-1377.html"
     },
     {
-     "titulo": "Una nueva especie de anfibio en Brasil fue bautizada como María",
-     "fonte": "Diario Vanguardia",
-     "url": "https://diariovanguardia.com.py/una-nueva-especie-de-anfibio-en-brasil-fue-bautizada-como-maria/"
+     "titulo": "¡De compañero a rival! Arteta elogia a Maresca, exayudante de Pep, y achaca la mala racha del City a la mala suerte",
+     "fonte": "Goal.com",
+     "url": "https://www.goal.com/es/noticias/de-companero-a-rival-arteta-elogia-a-maresca-exayudante-de-pep-y-achaca-la-mala-racha-del-city-a-la-mala-suerte/blte282dee76ff4d5e7"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 3,
-   "termo": "psv - go ahead eagles",
-   "trafego_aproximado": "500+",
-   "publicado_em": "2026-11-28T17:10:00Z",
+   "termo": "monaco",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-11-29T17:40:00Z",
    "noticias": [
     {
-     "titulo": "LIVE Eredivisie | PSV met Ricardo Pepi in de basis thuis tegen Go Ahead Eagles",
-     "fonte": "De Telegraaf",
-     "url": "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-psv-met-ricardo-pepi-in-de-basis-thuis-tegen-go-ahead-eagles/165245033.html"
+     "titulo": "Olympique Lyonnais vs Monaco: French Ligue 1 stats & head-to-head",
+     "fonte": "BBC",
+     "url": "https://www.bbc.com/sport/football/live/cmly7818y17zt"
     },
     {
-     "titulo": "PSV zonder Perisic tegen Go Ahead Eagles, Til en Obispo op de bank",
-     "fonte": "ESPN.nl",
-     "url": "https://www.espn.nl/voetbal/artikel/_/id/17573791/eredivisie-opstellingen-psv-go-ahead-eagles"
+     "titulo": "Lyon-Monaco preview: Lyon arrive with four injury absences",
+     "fonte": "Tu Futbolero",
+     "url": "https://www.tufutbolero.com/en/news/lyon-monaco-preview-lyon-arrive-with-four-injury-absences-fea44a"
     },
     {
-     "titulo": "VI Live: PSV wil druk op Klassieker opvoeren met zege op Go Ahead",
-     "fonte": "Voetbal International",
-     "url": "https://www.vi.nl/nieuws/vi-live-psv-tegen-go-ahead-in-de-eredivisie"
+     "titulo": "Lyon – Monaco: the Monaco squad",
+     "fonte": "OneFootball",
+     "url": "https://onefootball.com/en/news/lyon-monaco-the-monaco-squad-43859361"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 4,
-   "termo": "gta vi black friday",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-11-28T17:10:00Z",
+   "termo": "deportivo de la coruna vs fc barcelona standings",
+   "trafego_aproximado": "2000+",
+   "publicado_em": "2026-11-29T17:30:00Z",
    "noticias": [
     {
-     "titulo": "Limited-edition: The GTA 6 DualSense PS5 Controller is up at Best Buy for Black Friday",
-     "fonte": "Mashable",
-     "url": "https://mashable.com/tech/black-friday-day-deal-2026-gtavi-ps5-controller"
+     "titulo": "Hansi Flick: 'We have a quality team'",
+     "fonte": "FC Barcelona Website",
+     "url": "https://www.fcbarcelona.com/en/news/4615837/hansi-flick-we-have-a-quality-team"
     },
     {
-     "titulo": "No esperábamos ver ‘GTA VI’ rebajado tan pronto, pero hoy es uno de los chollos más sorprendentes del Black Friday",
-     "fonte": "Xataka",
-     "url": "https://www.xataka.com/seleccion/nadie-esperaba-ver-gta-vi-rebajado-pronto-hoy-uno-chollos-sorprendentes-black-friday"
+     "titulo": "Guide to the Deportivo-Barça La Liga match: schedule, where to watch it and lineups",
+     "fonte": "Diari ARA",
+     "url": "https://en.ara.cat/sports/guide-to-the-deportivo-barca-liga-match-schedule-where-to-watch-it-and-lineups_1_5926637.html"
     },
     {
-     "titulo": "GTA VI puede salirte mucho más barato si sabes dónde mirar",
-     "fonte": "IGN España",
-     "url": "https://es.ign.com/compras/236032/gta-vi-puede-salirte-mucho-mas-barato-si-sabes-donde-mirar"
+     "titulo": "Deportivo - Barcelona LIVE. LALIGA EA Sports latest updates",
+     "fonte": "MARCA",
+     "url": "https://www.marca.com/en/soccer/laliga-ea-sports/deportivo-barcelona/2026/11/29/01_0101_20261129_180_178-live.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 5,
-   "termo": "angers - lens",
+   "termo": "classement deportivo – fc barcelone",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-11-28T17:00:00Z",
+   "publicado_em": "2026-11-29T17:30:00Z",
    "noticias": [
     {
-     "titulo": "DIRECT. Angers-Lens: les Angevins reprennent l'avantage dès le retour des vestiaires",
-     "fonte": "RMC Sport",
-     "url": "https://rmcsport.bfmtv.com/football/ligue-1/direct-angers-lens-suivez-en-live-le-match-de-la-12e-journee-de-ligue-1_LS-202611280263.html"
+     "titulo": "Suivez La Corogne - FC Barcelone En direct - Liga - 14e journée",
+     "fonte": "Eurosport",
+     "url": "https://www.eurosport.fr/football/la-liga/2026-2027/la-corogne-fc-barcelone_mtc21891543/live-commentary.shtml"
     },
     {
-     "titulo": "« L’avenir de Stéphane Gilli ? Ce n’est pas un sujet » : le propriétaire d’Angers-SCO Saïd Chabane s’exprime avant SCO-Lens",
-     "fonte": "Ouest-France",
-     "url": "https://www.ouest-france.fr/sport/football/angers-sco/lavenir-de-stephane-gilli-ce-nest-pas-un-sujet-le-proprietaire-dangers-sco-said-chabane-sexprime-avant-sco-lens-7df057cc-eb39-11f1-8e4e-f44a9b15a834"
+     "titulo": "Dani Olmo de la tête, le Barça repasse devant",
+     "fonte": "Tu Futbolero",
+     "url": "https://www.tufutbolero.com/fr/actualites/dani-olmo-de-la-tete-le-barca-repasse-devant-8ad8cb"
     },
     {
-     "titulo": "Segré - « Simplicité, pragmatisme » : pour stopper l’hémorragie, Angers Sco va-t-il évoluer avec un plan de jeu plus restrictif contre Lens",
-     "fonte": "maville.com",
-     "url": "https://vannes.maville.com/sport/detail_-segre-simplicite-pragmatisme-pour-stopper-l-hemorragie-angers-sco-va-t-il-evoluer-avec-un-plan-de-jeu-plus-restrictif-contre-lens_-7589461_actu.Htm"
+     "titulo": "Deportivo La Corogne - Barcelone : tout savoir sur le match de Liga",
+     "fonte": "Goal.com",
+     "url": "https://www.goal.com/fr/news/deportivo-la-corogne-barcelone-tout-savoir-sur-le-match-de-liga/blt4112368e1849b11a"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 6,
-   "termo": "ipswich - aston villa",
-   "trafego_aproximado": "1000+",
-   "publicado_em": "2026-11-28T16:50:00Z",
-   "noticias": [
-    {
-     "titulo": "Ipswich Town vs Aston Villa: Premier League preview, team news, stats & head-to-head",
-     "fonte": "BBC",
-     "url": "https://www.bbc.com/sport/football/live/cmy49k14lne9t"
-    },
-    {
-     "titulo": "Premier League predictions & Jones Knows' best bets: Arsenal vs Manchester City and more!",
-     "fonte": "Sky Sports",
-     "url": "https://www.skysports.com/football/news/13616076/premier-league-predictions-and-jones-knows-best-bets-nottingham-forest-vs-chelsea-arsenal-vs-manchester-city-and-more"
-    },
-    {
-     "titulo": "Manchester United vs Brentford: Premier League preview, team news, stats & head-to-head",
-     "fonte": "BBC",
-     "url": "https://www.bbc.co.uk/sport/football/live/cmn0d5804z76t?page=2"
-    }
-   ],
+   "termo": "3cat",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-11-29T17:30:00Z",
+   "noticias": [],
    "cita_ator": false
   },
   {
    "pos": 7,
-   "termo": "tirana",
-   "trafego_aproximado": "1000+",
-   "publicado_em": "2026-11-28T16:50:00Z",
+   "termo": "cyber monday 2026",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-11-29T17:30:00Z",
    "noticias": [
     {
-     "titulo": "Albania police, protesters clash as thousands rally against the government",
-     "fonte": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government"
+     "titulo": "See the best live Cyber Sunday deals we've found so far",
+     "fonte": "USA Today",
+     "url": "https://www.usatoday.com/story/shopping/deals/cyber-monday/2026/11/29/best-cyber-monday-sales-live-updates-november-29--live/92994127007/"
     },
     {
-     "titulo": "Student-led protest against government turns violent in Albania",
-     "fonte": "Reuters",
-     "url": "https://www.reuters.com/world/student-led-protest-albania-turns-violent-2026-11-28/"
+     "titulo": "These Cyber Monday deals on kitchen appliances are a recipe for success",
+     "fonte": "CNN",
+     "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-kitchen-deals-2026-11-29"
     },
     {
-     "titulo": "Anti-government protesters in Albania hurl firecrackers at police – video",
-     "fonte": "The Guardian",
-     "url": "https://www.theguardian.com/world/video/2026/nov/28/anti-government-protesters-in-albania-hurl-firecrackers-at-police-video"
+     "titulo": "170+ best Black Friday deals: Weekend price drops worth shopping",
+     "fonte": "Mashable",
+     "url": "https://mashable.com/tech/black-friday-best-live-deals-2026"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 8,
-   "termo": "kate middleton",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-11-28T16:50:00Z",
+   "termo": "lara álvarez",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-11-29T17:30:00Z",
    "noticias": [
     {
-     "titulo": "Catherine's emotional cancer documentary strips away the stiff upper lip",
-     "fonte": "BBC",
-     "url": "https://www.bbc.com/news/articles/c6zxvy9j0wpjo"
+     "titulo": "Lara Álvarez, presentadora (40 años): “Intento entrenar cinco veces a la semana, hacer entrenamiento de fuerza",
+     "fonte": "Diario AS",
+     "url": "https://as.com/tikitakas/famosos/lara-alvarez-presentadora-40-anos-intento-entrenar-cinco-veces-a-la-semana-hacer-entrenamiento-de-fuerza-pilates-y-yoga-f202611-n/"
     },
     {
-     "titulo": "What we know about the Princess of Wales’ new documentary",
-     "fonte": "CNN",
-     "url": "https://www.cnn.com/2026/11/27/uk/kate-princess-of-wales-heal-cancer-documentary-gbr-intl"
-    },
-    {
-     "titulo": "'She slipped in and out of consciousness': What we learn about Kate in cancer documentary",
-     "fonte": "Sky News",
-     "url": "https://news.sky.com/video/kate-princess-of-wales-on-her-cancer-diagnosis-in-new-documentary-clip-13617308"
+     "titulo": "Lara Álvarez (40) revela su rutina de fuerza para trabajar todo el cuerpo y el truco de las pesas en los tobillos: “No son entrenamientos de mucha caña”",
+     "fonte": "Women's Health",
+     "url": "https://www.womenshealthmag.com/es/fitness/a74517253/lara-alvarez-40-rutina-fuerza-trabajar-todo-cuerpo/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 9,
-   "termo": "estudiantes de la plata",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-11-28T16:50:00Z",
+   "termo": "la sexta directo",
+   "trafego_aproximado": "2000+",
+   "publicado_em": "2026-11-29T17:20:00Z",
    "noticias": [
     {
-     "titulo": "Palmeiras busca ser el rey",
-     "fonte": "Diario AS",
-     "url": "https://as.com/futbol/internacional/palmeiras-busca-ser-el-rey-f202611-n/"
+     "titulo": "'La gran decisión del 29N se toma en RTVE",
+     "fonte": "RTVE.es",
+     "url": "https://www.rtve.es/play/videos/programa/gran-decision-rtve-programacion-especial-informativa-elecciones-29n/17333665/"
     },
     {
-     "titulo": "¿Cuánto dinero recibe el campeón de la Copa Libertadores 2026? La bolsa millonaria del Palmeiras vs Estudiantes de La Plata",
-     "fonte": "MARCA",
-     "url": "https://www.marca.com/mx/futbol/copa-libertadores/2026/11/28/cuanto-dinero-recibe-campeon-copa-libertadores-2026-bolsa-millonaria-palmeiras-vs-estudiantes-plata.html"
+     "titulo": "Ver en directo \"Al Rojo Vivo: Objetivo Moncloa\" en laSexta con los resultados y el escrutinio de las elecciones 29N en streaming",
+     "fonte": "LaSexta",
+     "url": "https://www.lasexta.com/elecciones/generales/ver-directo-rojo-vivo-objetivo-moncloa-lasexta-resultados-escrutinio-elecciones-29n-streaming_202611296b0c3dfec0d5c85b96ca618e.html"
     },
     {
-     "titulo": "Estudiantes va por la gloria eterna ante Palmeiras: procesión histórica a Uruguay y mística a flor de piel",
-     "fonte": "Olé",
-     "url": "https://www.ole.com.ar/estudiantes/estudiantes-copalibertadores-palmeiras-montevideo_0_98ZAUZUYOJ.html"
+     "titulo": "‘La Vanguardia’ y RAC1 se vuelcan en el 29-N con programas especiales",
+     "fonte": "La Vanguardia",
+     "url": "https://www.lavanguardia.com/politica/20261128/11695831/vanguardia-rac1-vuelcan-29-n-programas-especiales.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 10,
-   "termo": "elche c. f. - atlético madrid",
-   "trafego_aproximado": "20000+",
-   "publicado_em": "2026-11-28T16:40:00Z",
+   "termo": "el pais españa",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-11-29T17:20:00Z",
    "noticias": [
     {
-     "titulo": "Descubre las alineaciones titulares del Elche-Atlético de Madrid",
-     "fonte": "Página oficial del Atlético de Madrid",
-     "url": "https://www.atleticodemadrid.com/noticias/descubre-las-alineaciones-titulares-del-elche-atletico-de-madrid"
+     "titulo": "Lo que está en juego",
+     "fonte": "EL PAÍS",
+     "url": "https://elpais.com/opinion/2026-11-29/lo-que-esta-en-juego.html"
     },
     {
-     "titulo": "VfB Stuttgart - Eintracht en directo",
+     "titulo": "España ante su destino",
      "fonte": "El Mundo",
-     "url": "https://www.elmundo.es/deportes/futbol/bundesliga/vfb-stuttgart-eintracht/2026/11/28/01_0108_20261128_169_159-directo.html"
+     "url": "https://www.elmundo.es/opinion/columnistas/2026/11/28/6b0b1bcce4d4d87f258b4570.html"
     },
     {
-     "titulo": "Elche - Atlético de Madrid, en directo hoy el partido de la jornada 14 de Liga",
-     "fonte": "RTVE.es",
-     "url": "https://www.rtve.es/deportes/20261128/elche-atletico-madrid-directo-hoy-partido-liga-resumen-resultado-goles/17332336.shtml"
+     "titulo": "Mañana será otro día",
+     "fonte": "La Vanguardia",
+     "url": "https://www.lavanguardia.com/opinion/20261129/11695757/manana-sera-dia.html"
     }
    ],
    "cita_ator": false
