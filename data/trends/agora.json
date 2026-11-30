@@ -1,224 +1,245 @@
 {
- "coletado_em_utc": "2026-11-29T17:57:38Z",
+ "coletado_em_utc": "2026-11-30T22:41:51Z",
  "geo": "ES",
  "fonte": "Google Trends · Em alta agora (RSS público)",
  "nota": "Lista que o Google publica no momento da leitura, na ordem dele. O volume é a faixa aproximada que o Google informa, não uma contagem. Uma leitura por execução; a lista muda ao longo do dia.",
  "itens": [
   {
    "pos": 1,
-   "termo": "324",
-   "trafego_aproximado": "500+",
-   "publicado_em": "2026-11-29T17:40:00Z",
+   "termo": "macarena gomez",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-11-30T22:30:00Z",
    "noticias": [
     {
-     "titulo": "Ninguno de los grupos de la oposición presenta enmiendas a la totalidad al presupuesto foral de Gipuzkoa",
-     "fonte": "Noticias de Gipuzkoa",
-     "url": "https://www.noticiasdegipuzkoa.eus/sociedad/2026/11/27/grupos-oposicion-presenta-enmiendas-totalidad-11803698.html"
+     "titulo": "Macarena Gómez, sobre Loles León: “Discrepo con ella. No podemos hablar de política pero la amo profundamente”",
+     "fonte": "Lecturas",
+     "url": "https://www.lecturas.com/actualidad/macarena-gomez-sobre-loles-leon-discrepo-ella-no-podemos-hablar-politica-pero-amo-profundamente_202090"
     },
     {
-     "titulo": "Elkarrekin Podemos plantea 107 enmiendas por valor de 52 millones a los presupuestos de Gipuzkoa de 2027",
-     "fonte": "El Diario Vasco",
-     "url": "https://www.diariovasco.com/economia/elkarrekin-podemos-enmiendas-presupuestos-gipuzkoa-20261127131248-nt.html"
+     "titulo": "Las ideas de Macarena Gómez y Aldo Comas para decorar sus árboles de Navidad: mucho dorado, luces cálidas y adornos de todos los estilos",
+     "fonte": "El Mueble",
+     "url": "https://www.elmueble.com/casas/famosos/asi-decoran-macarena-gomez-y-aldo-comas-sus-arboles-navidad-mucho-dorado-luces-calidas-y-adornos-todos-estilos_67790"
     },
     {
-     "titulo": "Ningún grupo político enmienda a la totalidad los presupuestos de Gipuzkoa para 2027",
-     "fonte": "Donostitik.com",
-     "url": "https://www.donostitik.com/ningun-grupo-politico-enmienda-a-la-totalidad-los-presupuestos-de-gipuzkoa-para-2027/"
+     "titulo": "La actriz Macarena Gómez sorprende tras las elecciones con una imagen vestida de monja y una canción relaci...",
+     "fonte": "OkDiario",
+     "url": "https://okdiario.com/espana/actriz-macarena-gomez-sorprende-elecciones-imagen-vestida-monja-cancion-relacionada-cierre-campana-del-pp-21304053"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 2,
-   "termo": "city",
+   "termo": "vacuna contra la gripe",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-11-29T17:40:00Z",
+   "publicado_em": "2026-11-30T22:20:00Z",
    "noticias": [
     {
-     "titulo": "Arsenal - Manchester City, en directo: Premier League, en vivo hoy",
-     "fonte": "Diario AS",
-     "url": "https://as.com/futbol/internacional/arsenal-manchester-city-en-directo-premier-league-en-vivo-hoy-f202611-d/"
+     "titulo": "A partir de mañana todos los gallegos podrán solicitar a su médico de cabecera la vacuna de la gripe",
+     "fonte": "La Voz de Galicia",
+     "url": "https://www.lavozdegalicia.es/noticia/sociedad/2026/11/30/partir-manana-gallegos-podran-solicitar-medico-vacuna-gripe/00031796044623273795811.htm"
     },
     {
-     "titulo": "Arsenal - Manchester City: alineaciones, horario, dónde ver, pronósticos y estadísticas",
-     "fonte": "Betfair",
-     "url": "https://www.betfair.es/blog/futbol/futbol-internacional/futbol-ingles/arsenal---manchester-city-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-1-281126-1377.html"
+     "titulo": "Abre un nuevo turno de vacunación frente a la gripe para convivientes de grupos de riesgo y otros colectivos",
+     "fonte": "Europa Press",
+     "url": "https://www.europapress.es/galicia/noticia-abre-nuevo-turno-vacunacion-frente-gripe-convivientes-grupos-riesgo-otros-colectivos-20261130152452.html"
     },
     {
-     "titulo": "¡De compañero a rival! Arteta elogia a Maresca, exayudante de Pep, y achaca la mala racha del City a la mala suerte",
-     "fonte": "Goal.com",
-     "url": "https://www.goal.com/es/noticias/de-companero-a-rival-arteta-elogia-a-maresca-exayudante-de-pep-y-achaca-la-mala-racha-del-city-a-la-mala-suerte/blte282dee76ff4d5e7"
+     "titulo": "Campaña de vacunación contra la gripe: quién puede recibir la dosis en esta nueva etapa",
+     "fonte": "La Región",
+     "url": "https://www.laregion.es/galicia/campana-vacunacion-gripe-recibir-dosis-nueva-etapa-salud_1_20261130-4514454.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 3,
-   "termo": "monaco",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-11-29T17:40:00Z",
+   "termo": "quiniela",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2026-11-30T22:20:00Z",
    "noticias": [
     {
-     "titulo": "Olympique Lyonnais vs Monaco: French Ligue 1 stats & head-to-head",
-     "fonte": "BBC",
-     "url": "https://www.bbc.com/sport/football/live/cmly7818y17zt"
+     "titulo": "Resultados Progol 2361: Premios y quiniela ganadora del fin de semana",
+     "fonte": "MARCA",
+     "url": "https://www.marca.com/mx/futbol/2026/11/30/resultados-progol-2361-premios-quiniela-ganadora-semana.html"
     },
     {
-     "titulo": "Lyon-Monaco preview: Lyon arrive with four injury absences",
-     "fonte": "Tu Futbolero",
-     "url": "https://www.tufutbolero.com/en/news/lyon-monaco-preview-lyon-arrive-with-four-injury-absences-fea44a"
+     "titulo": "Progol Media Semana: resultados del sorteo 823 y cómo jugar",
+     "fonte": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/47344_progol-media-semana-resultados-del-sorteo-823-y-cmo-jugar.htm"
     },
     {
-     "titulo": "Lyon – Monaco: the Monaco squad",
-     "fonte": "OneFootball",
-     "url": "https://onefootball.com/en/news/lyon-monaco-the-monaco-squad-43859361"
+     "titulo": "Pronósticos del Progol 2362: las probables quinielas ganadoras",
+     "fonte": "Ambito",
+     "url": "https://www.ambito.com/mexico/deportes/pronosticos-del-progol-2362-las-probables-quinielas-ganadoras-n6350842"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 4,
-   "termo": "deportivo de la coruna vs fc barcelona standings",
-   "trafego_aproximado": "2000+",
-   "publicado_em": "2026-11-29T17:30:00Z",
+   "termo": "la quiniela",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-11-30T22:20:00Z",
    "noticias": [
     {
-     "titulo": "Hansi Flick: 'We have a quality team'",
-     "fonte": "FC Barcelona Website",
-     "url": "https://www.fcbarcelona.com/en/news/4615837/hansi-flick-we-have-a-quality-team"
+     "titulo": "La quiniela de Raúl Otero y Pakow para los Premios Ídolo",
+     "fonte": "RTVE.es",
+     "url": "https://www.rtve.es/play/noticias/20261130/raul-otero-pakow-premios-idolo-close-friends-apuestas-ganadores/17337716.shtml"
     },
     {
-     "titulo": "Guide to the Deportivo-Barça La Liga match: schedule, where to watch it and lineups",
-     "fonte": "Diari ARA",
-     "url": "https://en.ara.cat/sports/guide-to-the-deportivo-barca-liga-match-schedule-where-to-watch-it-and-lineups_1_5926637.html"
-    },
-    {
-     "titulo": "Deportivo - Barcelona LIVE. LALIGA EA Sports latest updates",
+     "titulo": "Resultados Progol 2361: Premios y quiniela ganadora del fin de semana",
      "fonte": "MARCA",
-     "url": "https://www.marca.com/en/soccer/laliga-ea-sports/deportivo-barcelona/2026/11/29/01_0101_20261129_180_178-live.html"
+     "url": "https://www.marca.com/mx/futbol/2026/11/30/resultados-progol-2361-premios-quiniela-ganadora-semana.html"
+    },
+    {
+     "titulo": "Progol Media Semana: resultados del sorteo 823 y cómo jugar",
+     "fonte": "Identidad Correntina",
+     "url": "https://www.identidadcorrentina.com.ar/noticia/47344_progol-media-semana-resultados-del-sorteo-823-y-cmo-jugar.htm"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 5,
-   "termo": "classement deportivo – fc barcelone",
+   "termo": "javier gutiérrez",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-11-29T17:30:00Z",
+   "publicado_em": "2026-11-30T22:20:00Z",
    "noticias": [
     {
-     "titulo": "Suivez La Corogne - FC Barcelone En direct - Liga - 14e journée",
-     "fonte": "Eurosport",
-     "url": "https://www.eurosport.fr/football/la-liga/2026-2027/la-corogne-fc-barcelone_mtc21891543/live-commentary.shtml"
+     "titulo": "Javier Gutiérrez, actor, 55 años: “Tengo dos hijos, uno con 5 años y otro con 17, con una discapacidad importante, y cada vez se me hace más cuesta arriba irme dos meses a protagonizar una película”",
+     "fonte": "La Vanguardia",
+     "url": "https://www.lavanguardia.com/clic/20261130/11697201/javier-gutierrez-actor-55-anos-dos-hijos-5-anos-17-discapacidad-cuesta-irme-dos-meses-protagonizar-pelicula-gvm2.html"
     },
     {
-     "titulo": "Dani Olmo de la tête, le Barça repasse devant",
-     "fonte": "Tu Futbolero",
-     "url": "https://www.tufutbolero.com/fr/actualites/dani-olmo-de-la-tete-le-barca-repasse-devant-8ad8cb"
+     "titulo": "Javier Gutiérrez: “Yo tengo dos hijos, uno de cinco años y otro de 17 con una discapacidad importante y cada vez se me hace más cuesta arriba irme dos meses a rodar una película”",
+     "fonte": "Lecturas",
+     "url": "https://www.lecturas.com/actualidad/javier-gutierrez-yo-tengo-dos-hijos-uno-cinco-anos-otro-17-discapacidad-importante-cada-vez-se-me-hace-mas-cuesta-arriba-irme-dos-meses-rodar-pelicula_202142"
     },
     {
-     "titulo": "Deportivo La Corogne - Barcelone : tout savoir sur le match de Liga",
-     "fonte": "Goal.com",
-     "url": "https://www.goal.com/fr/news/deportivo-la-corogne-barcelone-tout-savoir-sur-le-match-de-liga/blt4112368e1849b11a"
+     "titulo": "Javier Gutiérrez confiesa el gran drama de su profesión: \"Muchas veces dejas de lado a la gente que quieres, que te necesita\"",
+     "fonte": "El HuffPost",
+     "url": "https://www.huffingtonpost.es/life/cultura/javier-gutierrez-confiesa-gran-drama-profesion-muchas-veces-dejas-lado-gente-quieres-te-necesita-f202611.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 6,
-   "termo": "3cat",
+   "termo": "adolfo suarez",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-11-29T17:30:00Z",
-   "noticias": [],
+   "publicado_em": "2026-11-30T22:20:00Z",
+   "noticias": [
+    {
+     "titulo": "Raíz de 5 - Reflexión: entre las encuestas y las palabras",
+     "fonte": "RTVE.es",
+     "url": "https://www.rtve.es/play/audios/raiz-de-5/raiz-5-reflexion-entre-encuestas-palabras/17335397/"
+    },
+    {
+     "titulo": "¿Qué no se puede hacer en una jornada de reflexión? Ni actos, ni propaganda, ni entrevistas",
+     "fonte": "EL PAÍS",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-28/que-no-se-puede-hacer-en-una-jornada-de-reflexion-ni-actos-ni-propaganda-ni-entrevistas.html"
+    },
+    {
+     "titulo": "Elecciones limpias, elecciones de época",
+     "fonte": "La Vanguardia",
+     "url": "https://www.lavanguardia.com/politica/20261128/11695640/elecciones-limpias-elecciones-epoca.html"
+    }
+   ],
    "cita_ator": false
   },
   {
    "pos": 7,
-   "termo": "cyber monday 2026",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-11-29T17:30:00Z",
+   "termo": "posiciones de rcd espanyol de barcelona contra getafe cf",
+   "trafego_aproximado": "5000+",
+   "publicado_em": "2026-11-30T22:10:00Z",
    "noticias": [
     {
-     "titulo": "See the best live Cyber Sunday deals we've found so far",
-     "fonte": "USA Today",
-     "url": "https://www.usatoday.com/story/shopping/deals/cyber-monday/2026/11/29/best-cyber-monday-sales-live-updates-november-29--live/92994127007/"
+     "titulo": "Espanyol vs Getafe: Spanish La Liga stats & head-to-head",
+     "fonte": "BBC",
+     "url": "https://www.bbc.com/sport/football/live/cm930ke47vy7t"
     },
     {
-     "titulo": "These Cyber Monday deals on kitchen appliances are a recipe for success",
-     "fonte": "CNN",
-     "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-kitchen-deals-2026-11-29"
+     "titulo": "Europe's worst away side",
+     "fonte": "BeSoccer Livescore",
+     "url": "https://www.besoccer.com/new/europes-worst-away-side-1444661"
     },
     {
-     "titulo": "170+ best Black Friday deals: Weekend price drops worth shopping",
-     "fonte": "Mashable",
-     "url": "https://mashable.com/tech/black-friday-best-live-deals-2026"
+     "titulo": "Espanyol-Getafe: 4 absences for Espanyol, 6 for Getafe",
+     "fonte": "Tu Futbolero",
+     "url": "https://www.tufutbolero.com/en/news/espanyol-getafe-4-absences-for-espanyol-6-for-getafe-fcf0d0"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 8,
-   "termo": "lara álvarez",
-   "trafego_aproximado": "100+",
-   "publicado_em": "2026-11-29T17:30:00Z",
+   "termo": "redondo politico",
+   "trafego_aproximado": "1000+",
+   "publicado_em": "2026-11-30T22:10:00Z",
    "noticias": [
     {
-     "titulo": "Lara Álvarez, presentadora (40 años): “Intento entrenar cinco veces a la semana, hacer entrenamiento de fuerza",
-     "fonte": "Diario AS",
-     "url": "https://as.com/tikitakas/famosos/lara-alvarez-presentadora-40-anos-intento-entrenar-cinco-veces-a-la-semana-hacer-entrenamiento-de-fuerza-pilates-y-yoga-f202611-n/"
+     "titulo": "Bernaldo de Quirós arremete contra Iván Redondo por sus optimistas pronósticos para el PSOE: \"Va de gurú y vende crecepelo\"",
+     "fonte": "Antena 3",
+     "url": "https://www.antena3.com/programas/espejo-publico/noticias/bernaldo-quiros-arremete-ivan-redondo-sus-optimistas-pronosticos-psoe-guru-vende-crecepelo_202611306b0d425f5cb1082f89b8996b.html"
     },
     {
-     "titulo": "Lara Álvarez (40) revela su rutina de fuerza para trabajar todo el cuerpo y el truco de las pesas en los tobillos: “No son entrenamientos de mucha caña”",
-     "fonte": "Women's Health",
-     "url": "https://www.womenshealthmag.com/es/fitness/a74517253/lara-alvarez-40-rutina-fuerza-trabajar-todo-cuerpo/"
+     "titulo": "Iván Redondo pide disculpas tras el 29N y reconoce que se equivocó en su análisis: \"Ese mundo ya no existe\"",
+     "fonte": "Onda Cero",
+     "url": "https://www.ondacero.es/elecciones/generales/ivan-redondo-pide-disculpas-29n-reconoce-que-equivoco-analisis-ese-mundo-existe_202611306b0da36f5cb1082f89b8e825.html"
+    },
+    {
+     "titulo": "La foto que retrata al pitoniso Iván Redondo: pronosticó 109 escaños para el PP y 133 para el PSOE",
+     "fonte": "OkDiario",
+     "url": "https://okdiario.com/espana/foto-que-retrata-pitoniso-ivan-redondo-pronostico-109-escanos-pp-133-psoe-21306493"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 9,
-   "termo": "la sexta directo",
-   "trafego_aproximado": "2000+",
-   "publicado_em": "2026-11-29T17:20:00Z",
+   "termo": "tribunal penal internacional",
+   "trafego_aproximado": "1000+",
+   "publicado_em": "2026-11-30T22:10:00Z",
    "noticias": [
     {
-     "titulo": "'La gran decisión del 29N se toma en RTVE",
-     "fonte": "RTVE.es",
-     "url": "https://www.rtve.es/play/videos/programa/gran-decision-rtve-programacion-especial-informativa-elecciones-29n/17333665/"
+     "titulo": "Ana Peyró Llopis, elegida primera juez española del Tribunal Penal Internacional",
+     "fonte": "El Mundo",
+     "url": "https://www.elmundo.es/internacional/2026/11/30/6b0dc9aee85ececf078b45b3.html"
     },
     {
-     "titulo": "Ver en directo \"Al Rojo Vivo: Objetivo Moncloa\" en laSexta con los resultados y el escrutinio de las elecciones 29N en streaming",
-     "fonte": "LaSexta",
-     "url": "https://www.lasexta.com/elecciones/generales/ver-directo-rojo-vivo-objetivo-moncloa-lasexta-resultados-escrutinio-elecciones-29n-streaming_202611296b0c3dfec0d5c85b96ca618e.html"
+     "titulo": "Ana Peyró Llopis, primera española nombrada jueza del Tribunal Penal Internacional",
+     "fonte": "EL PAÍS",
+     "url": "https://elpais.com/internacional/2026-11-30/ana-peyro-llopis-primera-espanola-en-ser-nombrada-jueza-del-tribunal-penal-internacional.html"
     },
     {
-     "titulo": "‘La Vanguardia’ y RAC1 se vuelcan en el 29-N con programas especiales",
-     "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/politica/20261128/11695831/vanguardia-rac1-vuelcan-29-n-programas-especiales.html"
+     "titulo": "Ana Peyró Llopis, la primera jurista española que llega a la CPI",
+     "fonte": "Euronews.com",
+     "url": "https://es.euronews.com/2026/11/30/ana-peyro-llopis-la-primera-magistrada-espanola-que-llega-a-la-corte-penal-internacional"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 10,
-   "termo": "el pais españa",
+   "termo": "josep borrell",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-11-29T17:20:00Z",
+   "publicado_em": "2026-11-30T22:10:00Z",
    "noticias": [
     {
-     "titulo": "Lo que está en juego",
-     "fonte": "EL PAÍS",
-     "url": "https://elpais.com/opinion/2026-11-29/lo-que-esta-en-juego.html"
+     "titulo": "El refugio de Josep Borrell y Cristina Narbona en Madrid: casa de 140 metros y 1.130 de terreno en un municipio de 14.000 habitantes",
+     "fonte": "Diario Del Viajero",
+     "url": "https://www.diariodelviajero.com/espana/refugio-josep-borrell-cristina-narbona-madrid-casa-140-metros-1-130-terreno-municipio-14-000-habitantes"
     },
     {
-     "titulo": "España ante su destino",
-     "fonte": "El Mundo",
-     "url": "https://www.elmundo.es/opinion/columnistas/2026/11/28/6b0b1bcce4d4d87f258b4570.html"
+     "titulo": "Josep Borrell, tras estar en el cierre de campaña del PSOE: \"El verdadero protagonista ha sido la enorme cantidad de gente\"",
+     "fonte": "LaSexta",
+     "url": "https://www.lasexta.com/programas/sexta-noche/josep-borrell-estar-cierre-campana-psoe-verdadero-protagonista-sido-enorme-cantidad-gente_202611276b0a083f5cb1082f89b6dd42.html"
     },
     {
-     "titulo": "Mañana será otro día",
-     "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/opinion/20261129/11695757/manana-sera-dia.html"
+     "titulo": "La imagen de Borrell en el mitin final del PSOE desata comentarios en redes: \"Se le ha hecho larga la campaña\"",
+     "fonte": "Libertad Digital",
+     "url": "https://www.libertaddigital.com/espana/politica/2026-11-28/la-imagen-de-borrell-en-el-mitin-final-del-psoe-desata-comentarios-en-redes-se-le-ha-hecho-larga-la-campana-7498921/"
     }
    ],
    "cita_ator": false

@@ -1,0 +1,14 @@
+termo;tipo;lista;posicao;texto;tipo_assunto;valor;valor_formatado
+Vox;consultas;principais;1;pp;;100;100
+Vox;consultas;em_alta;1;pp;;120;+120 %
+Santiago Abascal;consultas;principais;1;abascal;;100;100
+Santiago Abascal;consultas;principais;2;santiago abascal;;25;25
+Santiago Abascal;consultas;principais;3;vox;;5;5
+Santiago Abascal;consultas;principais;4;feijoo;;3;3
+Santiago Abascal;consultas;principais;5;pedro sanchez;;2;2
+Santiago Abascal;consultas;principais;6;pedro sánchez;;2;2
+Santiago Abascal;consultas;principais;7;feijo;;1;1
+Santiago Abascal;consultas;principais;8;ada colau;;1;1
+Santiago Abascal;consultas;em_alta;1;ada colau;;80800;Aumento puntual
+Santiago Abascal;consultas;em_alta;2;feijo;;170;+170 %
+Santiago Abascal;consultas;em_alta;3;feijoo;;90;+90 %
