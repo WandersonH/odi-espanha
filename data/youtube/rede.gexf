@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
-  <meta lastmodifieddate="2026-11-29">
+  <meta lastmodifieddate="2026-11-30">
     <creator>NetworkX 3.6.1</creator>
   </meta>
   <graph defaultedgetype="undirected" mode="static" name="">
@@ -15,125 +15,125 @@
     <nodes>
       <node id="abascal" label="abascal">
         <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="57.88" />
-        <viz:position x="385.7" y="-387.1" z="0.0" />
+        <viz:size value="58.12" />
+        <viz:position x="437.2" y="-546.6" z="0.0" />
         <attvalues>
-          <attvalue for="0" value="347" />
+          <attvalue for="0" value="350" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.986" />
           <attvalue for="3" value="1" />
-          <attvalue for="4" value="117" />
-          <attvalue for="5" value="0.256" />
+          <attvalue for="4" value="118" />
+          <attvalue for="5" value="0.2511" />
         </attvalues>
       </node>
       <node id="santiago" label="santiago">
         <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="54.13" />
-        <viz:position x="407.1" y="-367.4" z="0.0" />
+        <viz:size value="54.39" />
+        <viz:position x="421.7" y="-513.5" z="0.0" />
         <attvalues>
-          <attvalue for="0" value="302" />
+          <attvalue for="0" value="305" />
           <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.894" />
+          <attvalue for="2" value="0.895" />
           <attvalue for="3" value="1" />
-          <attvalue for="4" value="123" />
-          <attvalue for="5" value="0.3426" />
+          <attvalue for="4" value="125" />
+          <attvalue for="5" value="0.3499" />
         </attvalues>
       </node>
       <node id="sanchez" label="sanchez">
         <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="50.56" />
-        <viz:position x="251.3" y="-389.3" z="0.0" />
+        <viz:size value="50.84" />
+        <viz:position x="312.3" y="-679.1" z="0.0" />
         <attvalues>
-          <attvalue for="0" value="262" />
+          <attvalue for="0" value="265" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.947" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="54" />
-          <attvalue for="5" value="0.0539" />
+          <attvalue for="5" value="0.0537" />
         </attvalues>
       </node>
       <node id="espana" label="espana">
         <viz:color r="47" g="125" b="91" a="1.0" />
-        <viz:size value="47.3" />
-        <viz:position x="406.6" y="-446.1" z="0.0" />
+        <viz:size value="47.5" />
+        <viz:position x="494.9" y="-568.7" z="0.0" />
         <attvalues>
-          <attvalue for="0" value="228" />
+          <attvalue for="0" value="230" />
           <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.895" />
+          <attvalue for="2" value="0.896" />
           <attvalue for="3" value="3" />
-          <attvalue for="4" value="95" />
-          <attvalue for="5" value="0.1939" />
+          <attvalue for="4" value="96" />
+          <attvalue for="5" value="0.1894" />
         </attvalues>
       </node>
       <node id="espanoles" label="espanoles">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="35.54" />
-        <viz:position x="458.2" y="-503.4" z="0.0" />
+        <viz:position x="514.6" y="-683.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="125" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.944" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="35" />
-          <attvalue for="5" value="0.0182" />
+          <attvalue for="5" value="0.0178" />
         </attvalues>
       </node>
       <node id="gran" label="gran">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="31.09" />
-        <viz:position x="406.2" y="-403.3" z="0.0" />
+        <viz:position x="470.3" y="-532.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="94" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="1.0" />
           <attvalue for="3" value="3" />
           <attvalue for="4" value="19" />
-          <attvalue for="5" value="0.002" />
+          <attvalue for="5" value="0.0021" />
         </attvalues>
       </node>
       <node id="nacional" label="nacional">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="30.77" />
-        <viz:position x="474.0" y="-461.1" z="0.0" />
+        <viz:position x="466.8" y="-667.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="92" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.87" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="38" />
-          <attvalue for="5" value="0.0157" />
+          <attvalue for="5" value="0.0163" />
         </attvalues>
       </node>
       <node id="acto" label="acto">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="29.33" />
-        <viz:position x="402.3" y="-418.7" z="0.0" />
+        <viz:position x="473.4" y="-525.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="83" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.964" />
           <attvalue for="3" value="3" />
-          <attvalue for="4" value="17" />
-          <attvalue for="5" value="0.0015" />
+          <attvalue for="4" value="19" />
+          <attvalue for="5" value="0.0033" />
         </attvalues>
       </node>
       <node id="presentar" label="presentar">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="28.83" />
-        <viz:position x="415.8" y="-377.4" z="0.0" />
+        <viz:position x="443.8" y="-504.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="80" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="1.0" />
           <attvalue for="3" value="4" />
           <attvalue for="4" value="15" />
-          <attvalue for="5" value="0.0027" />
+          <attvalue for="5" value="0.0026" />
         </attvalues>
       </node>
       <node id="publico" label="publico">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="28.15" />
-        <viz:position x="393.5" y="-402.4" z="0.0" />
+        <viz:position x="467.2" y="-535.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="76" />
           <attvalue for="1" value="Vox" />
@@ -146,33 +146,33 @@
       <node id="plaza" label="plaza">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="26.19" />
-        <viz:position x="406.6" y="-399.5" z="0.0" />
+        <viz:position x="461.5" y="-522.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="65" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="1.0" />
           <attvalue for="3" value="3" />
           <attvalue for="4" value="11" />
-          <attvalue for="5" value="0.0015" />
+          <attvalue for="5" value="0.0011" />
         </attvalues>
       </node>
       <node id="cambio" label="cambio">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="25.81" />
-        <viz:position x="397.9" y="-418.6" z="0.0" />
+        <viz:position x="481.6" y="-522.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="63" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.968" />
           <attvalue for="3" value="3" />
-          <attvalue for="4" value="18" />
-          <attvalue for="5" value="0.002" />
+          <attvalue for="4" value="17" />
+          <attvalue for="5" value="0.0017" />
         </attvalues>
       </node>
       <node id="ceuta" label="ceuta">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="25.81" />
-        <viz:position x="304.4" y="-437.3" z="0.0" />
+        <viz:position x="342.0" y="-605.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="63" />
           <attvalue for="1" value="Vox" />
@@ -185,7 +185,7 @@
       <node id="gobierno" label="gobierno">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="25.62" />
-        <viz:position x="309.9" y="-281.6" z="0.0" />
+        <viz:position x="268.5" y="-589.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="62" />
           <attvalue for="1" value="Vox" />
@@ -198,7 +198,7 @@
       <node id="medios" label="medios">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="25.62" />
-        <viz:position x="413.9" y="-350.9" z="0.0" />
+        <viz:position x="421.2" y="-485.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="62" />
           <attvalue for="1" value="Vox" />
@@ -208,36 +208,36 @@
           <attvalue for="5" value="0.0001" />
         </attvalues>
       </node>
+      <node id="politica" label="politica">
+        <viz:color r="122" g="79" b="176" a="1.0" />
+        <viz:size value="25.43" />
+        <viz:position x="420.6" y="-474.9" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="61" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="0.918" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="13" />
+          <attvalue for="5" value="0.0036" />
+        </attvalues>
+      </node>
       <node id="gracias" label="gracias">
-        <viz:color r="61" g="111" b="142" a="1.0" />
+        <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="25.24" />
-        <viz:position x="402.2" y="-540.7" z="0.0" />
+        <viz:position x="570.1" y="-625.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="60" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.85" />
-          <attvalue for="3" value="6" />
+          <attvalue for="3" value="1" />
           <attvalue for="4" value="8" />
           <attvalue for="5" value="0.0001" />
-        </attvalues>
-      </node>
-      <node id="politica" label="politica">
-        <viz:color r="122" g="79" b="176" a="1.0" />
-        <viz:size value="25.24" />
-        <viz:position x="423.5" y="-340.8" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="60" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.917" />
-          <attvalue for="3" value="4" />
-          <attvalue for="4" value="12" />
-          <attvalue for="5" value="0.0023" />
         </attvalues>
       </node>
       <node id="declaracion" label="declaracion">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="24.85" />
-        <viz:position x="416.8" y="-354.4" z="0.0" />
+        <viz:position x="427.4" y="-487.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="58" />
           <attvalue for="1" value="Vox" />
@@ -247,10 +247,23 @@
           <attvalue for="5" value="0.0001" />
         </attvalues>
       </node>
+      <node id="pedro" label="pedro">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="24.85" />
+        <viz:position x="296.2" y="-655.2" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="58" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="0.948" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="23" />
+          <attvalue for="5" value="0.0054" />
+        </attvalues>
+      </node>
       <node id="andalucia" label="andalucia">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="24.65" />
-        <viz:position x="424.1" y="-397.9" z="0.0" />
+        <viz:position x="468.0" y="-504.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="57" />
           <attvalue for="1" value="Vox" />
@@ -260,23 +273,10 @@
           <attvalue for="5" value="0.0143" />
         </attvalues>
       </node>
-      <node id="pedro" label="pedro">
-        <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="24.65" />
-        <viz:position x="265.0" y="-359.7" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="57" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.947" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="22" />
-          <attvalue for="5" value="0.0051" />
-        </attvalues>
-      </node>
       <node id="castilla" label="castilla">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="24.45" />
-        <viz:position x="426.3" y="-362.6" z="0.0" />
+        <viz:position x="437.0" y="-493.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="56" />
           <attvalue for="1" value="Vox" />
@@ -289,7 +289,7 @@
       <node id="leon" label="leon">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="23.84" />
-        <viz:position x="428.2" y="-373.0" z="0.0" />
+        <viz:position x="442.5" y="-495.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="53" />
           <attvalue for="1" value="Vox" />
@@ -302,7 +302,7 @@
       <node id="prioridad" label="prioridad">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="23.84" />
-        <viz:position x="493.4" y="-502.8" z="0.0" />
+        <viz:position x="544.7" y="-693.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="53" />
           <attvalue for="1" value="Vox" />
@@ -315,7 +315,7 @@
       <node id="situacion" label="situacion">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="23.63" />
-        <viz:position x="408.8" y="-343.3" z="0.0" />
+        <viz:position x="418.6" y="-493.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="52" />
           <attvalue for="1" value="Vox" />
@@ -326,35 +326,48 @@
         </attvalues>
       </node>
       <node id="sentido" label="sentido">
-        <viz:color r="61" g="111" b="142" a="1.0" />
+        <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="23.42" />
-        <viz:position x="424.4" y="-531.7" z="0.0" />
+        <viz:position x="554.1" y="-652.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="51" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.863" />
-          <attvalue for="3" value="6" />
+          <attvalue for="3" value="1" />
           <attvalue for="4" value="10" />
           <attvalue for="5" value="0.0002" />
         </attvalues>
       </node>
       <node id="comun" label="comun">
-        <viz:color r="61" g="111" b="142" a="1.0" />
+        <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="23.21" />
-        <viz:position x="420.4" y="-539.9" z="0.0" />
+        <viz:position x="560.0" y="-653.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="50" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.86" />
-          <attvalue for="3" value="6" />
+          <attvalue for="3" value="1" />
           <attvalue for="4" value="16" />
           <attvalue for="5" value="0.0012" />
+        </attvalues>
+      </node>
+      <node id="elecciones" label="elecciones">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="23.0" />
+        <viz:position x="331.6" y="-724.8" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="49" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="0.959" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="22" />
+          <attvalue for="5" value="0.0051" />
         </attvalues>
       </node>
       <node id="comunicacion" label="comunicacion">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="22.35" />
-        <viz:position x="419.5" y="-350.6" z="0.0" />
+        <viz:position x="427.5" y="-481.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="46" />
           <attvalue for="1" value="Vox" />
@@ -364,23 +377,23 @@
           <attvalue for="5" value="0.0003" />
         </attvalues>
       </node>
-      <node id="elecciones" label="elecciones">
-        <viz:color r="22" g="94" b="189" a="1.0" />
+      <node id="presidente" label="presidente">
+        <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="22.35" />
-        <viz:position x="218.4" y="-368.9" z="0.0" />
+        <viz:position x="311.3" y="-466.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="46" />
           <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.957" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="19" />
-          <attvalue for="5" value="0.0038" />
+          <attvalue for="2" value="0.652" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="21" />
+          <attvalue for="5" value="0.0062" />
         </attvalues>
       </node>
       <node id="propuestas" label="propuestas">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="22.35" />
-        <viz:position x="419.7" y="-354.6" z="0.0" />
+        <viz:position x="410.1" y="-486.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="46" />
           <attvalue for="1" value="Vox" />
@@ -390,23 +403,10 @@
           <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
-      <node id="presidente" label="presidente">
-        <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="22.12" />
-        <viz:position x="417.5" y="-255.9" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="45" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.644" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="21" />
-          <attvalue for="5" value="0.0064" />
-        </attvalues>
-      </node>
       <node id="analizar" label="analizar">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="21.9" />
-        <viz:position x="420.5" y="-349.9" z="0.0" />
+        <viz:position x="424.7" y="-486.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="44" />
           <attvalue for="1" value="Vox" />
@@ -419,7 +419,7 @@
       <node id="politico" label="politico">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="21.9" />
-        <viz:position x="398.7" y="-420.2" z="0.0" />
+        <viz:position x="480.0" y="-535.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="44" />
           <attvalue for="1" value="Vox" />
@@ -432,7 +432,7 @@
       <node id="ofrece" label="ofrece">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="21.67" />
-        <viz:position x="418.5" y="-350.6" z="0.0" />
+        <viz:position x="427.2" y="-484.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="43" />
           <attvalue for="1" value="Vox" />
@@ -445,7 +445,7 @@
       <node id="psoe" label="psoe">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="21.44" />
-        <viz:position x="196.3" y="-339.4" z="0.0" />
+        <viz:position x="287.7" y="-753.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="42" />
           <attvalue for="1" value="Vox" />
@@ -458,7 +458,7 @@
       <node id="proyecto" label="proyecto">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="21.21" />
-        <viz:position x="407.0" y="-412.1" z="0.0" />
+        <viz:position x="477.1" y="-522.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="41" />
           <attvalue for="1" value="Vox" />
@@ -471,7 +471,7 @@
       <node id="real" label="real">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="21.21" />
-        <viz:position x="385.7" y="-411.2" z="0.0" />
+        <viz:position x="467.0" y="-531.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="41" />
           <attvalue for="1" value="Vox" />
@@ -484,7 +484,7 @@
       <node id="participa" label="participa">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="20.49" />
-        <viz:position x="411.3" y="-419.1" z="0.0" />
+        <viz:position x="489.3" y="-533.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="38" />
           <attvalue for="1" value="Vox" />
@@ -497,7 +497,7 @@
       <node id="reivindicar" label="reivindicar">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="20.0" />
-        <viz:position x="400.3" y="-413.5" z="0.0" />
+        <viz:position x="482.3" y="-536.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="36" />
           <attvalue for="1" value="Vox" />
@@ -508,66 +508,66 @@
         </attvalues>
       </node>
       <node id="moreno" label="moreno">
-        <viz:color r="192" g="69" b="122" a="1.0" />
+        <viz:color r="61" g="111" b="142" a="1.0" />
         <viz:size value="19.49" />
-        <viz:position x="543.4" y="-720.8" z="0.0" />
+        <viz:position x="703.3" y="-904.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="34" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.912" />
-          <attvalue for="3" value="7" />
+          <attvalue for="3" value="6" />
           <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.0021" />
+          <attvalue for="5" value="0.0022" />
         </attvalues>
       </node>
       <node id="campana" label="campana">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="18.7" />
-        <viz:position x="396.1" y="-495.4" z="0.0" />
+        <viz:position x="559.7" y="-549.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="31" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.935" />
           <attvalue for="3" value="3" />
           <attvalue for="4" value="12" />
-          <attvalue for="5" value="0.0016" />
+          <attvalue for="5" value="0.0013" />
         </attvalues>
       </node>
       <node id="encuentro" label="encuentro">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="18.7" />
-        <viz:position x="617.4" y="-76.5" z="0.0" />
+        <viz:position x="293.7" y="-132.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="31" />
           <attvalue for="1" value="Fundación Disenso" />
           <attvalue for="2" value="0.484" />
           <attvalue for="3" value="2" />
           <attvalue for="4" value="20" />
-          <attvalue for="5" value="0.0029" />
+          <attvalue for="5" value="0.003" />
         </attvalues>
       </node>
       <node id="marruecos" label="marruecos">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="18.7" />
-        <viz:position x="275.5" y="-387.2" z="0.0" />
+        <viz:position x="298.0" y="-625.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="31" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.903" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="9" />
-          <attvalue for="5" value="0.0016" />
+          <attvalue for="5" value="0.0015" />
         </attvalues>
       </node>
       <node id="bonilla" label="bonilla">
-        <viz:color r="192" g="69" b="122" a="1.0" />
+        <viz:color r="61" g="111" b="142" a="1.0" />
         <viz:size value="18.16" />
-        <viz:position x="542.8" y="-728.1" z="0.0" />
+        <viz:position x="707.2" y="-908.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="29" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.931" />
-          <attvalue for="3" value="7" />
+          <attvalue for="3" value="6" />
           <attvalue for="4" value="4" />
           <attvalue for="5" value="0.0017" />
         </attvalues>
@@ -575,20 +575,20 @@
       <node id="chile" label="chile">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="18.16" />
-        <viz:position x="629.1" y="-80.6" z="0.0" />
+        <viz:position x="293.5" y="-119.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="29" />
           <attvalue for="1" value="Fundación Disenso" />
           <attvalue for="2" value="0.517" />
           <attvalue for="3" value="2" />
           <attvalue for="4" value="20" />
-          <attvalue for="5" value="0.0029" />
+          <attvalue for="5" value="0.003" />
         </attvalues>
       </node>
       <node id="corrupcion" label="corrupcion">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="18.16" />
-        <viz:position x="189.0" y="-306.3" z="0.0" />
+        <viz:position x="197.6" y="-679.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="29" />
           <attvalue for="1" value="Vox" />
@@ -601,20 +601,20 @@
       <node id="inmigracion" label="inmigracion">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="18.16" />
-        <viz:position x="966.4" y="-481.5" z="0.0" />
+        <viz:position x="879.9" y="-256.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="29" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.552" />
           <attvalue for="3" value="5" />
           <attvalue for="4" value="14" />
-          <attvalue for="5" value="0.0068" />
+          <attvalue for="5" value="0.0038" />
         </attvalues>
       </node>
       <node id="partido" label="partido">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="17.59" />
-        <viz:position x="485.4" y="-365.4" z="0.0" />
+        <viz:position x="405.1" y="-644.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="27" />
           <attvalue for="1" value="Vox" />
@@ -627,7 +627,7 @@
       <node id="vivienda" label="vivienda">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="17.59" />
-        <viz:position x="565.1" y="-638.4" z="0.0" />
+        <viz:position x="665.9" y="-822.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="27" />
           <attvalue for="1" value="Vox" />
@@ -640,7 +640,7 @@
       <node id="queremos" label="queremos">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="17.3" />
-        <viz:position x="528.3" y="-515.4" z="0.0" />
+        <viz:position x="601.0" y="-707.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="26" />
           <attvalue for="1" value="Vox" />
@@ -653,33 +653,33 @@
       <node id="regional" label="regional">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="17.3" />
-        <viz:position x="618.5" y="-87.2" z="0.0" />
+        <viz:position x="304.0" y="-139.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="26" />
           <attvalue for="1" value="Foro Madrid" />
           <attvalue for="2" value="0.538" />
           <attvalue for="3" value="2" />
-          <attvalue for="4" value="16" />
-          <attvalue for="5" value="0.0015" />
+          <attvalue for="4" value="15" />
+          <attvalue for="5" value="0.0013" />
         </attvalues>
       </node>
       <node id="garriga" label="garriga">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="17.0" />
-        <viz:position x="593.4" y="-30.2" z="0.0" />
+        <viz:position x="386.9" y="-93.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="25" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.76" />
           <attvalue for="3" value="2" />
           <attvalue for="4" value="10" />
-          <attvalue for="5" value="0.0015" />
+          <attvalue for="5" value="0.0014" />
         </attvalues>
       </node>
       <node id="invasion" label="invasion">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="17.0" />
-        <viz:position x="258.0" y="-462.4" z="0.0" />
+        <viz:position x="254.3" y="-623.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="25" />
           <attvalue for="1" value="Vox" />
@@ -692,7 +692,7 @@
       <node id="mafia" label="mafia">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="17.0" />
-        <viz:position x="245.4" y="-550.4" z="0.0" />
+        <viz:position x="389.5" y="-730.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="25" />
           <attvalue for="1" value="Vox" />
@@ -705,20 +705,20 @@
       <node id="ignacio" label="ignacio">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="16.7" />
-        <viz:position x="596.8" y="-37.8" z="0.0" />
+        <viz:position x="377.1" y="-99.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="24" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.708" />
           <attvalue for="3" value="2" />
-          <attvalue for="4" value="9" />
-          <attvalue for="5" value="0.0009" />
+          <attvalue for="4" value="10" />
+          <attvalue for="5" value="0.0011" />
         </attvalues>
       </node>
       <node id="jose" label="jose">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="16.7" />
-        <viz:position x="617.1" y="-172.8" z="0.0" />
+        <viz:position x="374.6" y="-197.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="24" />
           <attvalue for="1" value="Vox" />
@@ -731,7 +731,7 @@
       <node id="habla" label="habla">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="16.39" />
-        <viz:position x="472.2" y="-552.4" z="0.0" />
+        <viz:position x="611.8" y="-673.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="23" />
           <attvalue for="1" value="Vox" />
@@ -744,20 +744,20 @@
       <node id="estado" label="estado">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="16.07" />
-        <viz:position x="992.0" y="-477.6" z="0.0" />
+        <viz:position x="901.2" y="-234.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="22" />
           <attvalue for="1" value="Fundación Disenso" />
           <attvalue for="2" value="0.636" />
           <attvalue for="3" value="5" />
           <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.0038" />
+          <attvalue for="5" value="0.0023" />
         </attvalues>
       </node>
       <node id="madrid" label="madrid">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="16.07" />
-        <viz:position x="603.8" y="-87.8" z="0.0" />
+        <viz:position x="289.4" y="-146.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="22" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -770,7 +770,7 @@
       <node id="mujeres" label="mujeres">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="16.07" />
-        <viz:position x="159.9" y="-392.7" z="0.0" />
+        <viz:position x="235.1" y="-729.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="22" />
           <attvalue for="1" value="Vox" />
@@ -783,7 +783,7 @@
       <node id="personas" label="personas">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="16.07" />
-        <viz:position x="300.3" y="-528.2" z="0.0" />
+        <viz:position x="563.3" y="-461.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="22" />
           <attvalue for="1" value="Vox" />
@@ -794,14 +794,14 @@
         </attvalues>
       </node>
       <node id="vota" label="vota">
-        <viz:color r="61" g="111" b="142" a="1.0" />
+        <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="16.07" />
-        <viz:position x="415.8" y="-560.6" z="0.0" />
+        <viz:position x="583.3" y="-652.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="22" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.955" />
-          <attvalue for="3" value="6" />
+          <attvalue for="3" value="1" />
           <attvalue for="4" value="8" />
           <attvalue for="5" value="0.0001" />
         </attvalues>
@@ -809,20 +809,20 @@
       <node id="congreso" label="congreso">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.75" />
-        <viz:position x="372.8" y="-226.1" z="0.0" />
+        <viz:position x="262.2" y="-468.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="21" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.762" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="10" />
-          <attvalue for="5" value="0.0005" />
+          <attvalue for="5" value="0.0004" />
         </attvalues>
       </node>
       <node id="entrevista" label="entrevista">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.75" />
-        <viz:position x="442.3" y="-272.2" z="0.0" />
+        <viz:position x="414.1" y="-749.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="21" />
           <attvalue for="1" value="Vox" />
@@ -832,25 +832,12 @@
           <attvalue for="5" value="0.0009" />
         </attvalues>
       </node>
-      <node id="voto" label="voto">
-        <viz:color r="61" g="111" b="142" a="1.0" />
-        <viz:size value="15.75" />
-        <viz:position x="342.0" y="-566.8" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="21" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="1.0" />
-          <attvalue for="3" value="6" />
-          <attvalue for="4" value="12" />
-          <attvalue for="5" value="0.0011" />
-        </attvalues>
-      </node>
       <node id="fuera" label="fuera">
         <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="15.42" />
-        <viz:position x="314.5" y="-520.7" z="0.0" />
+        <viz:size value="15.75" />
+        <viz:position x="559.9" y="-476.5" z="0.0" />
         <attvalues>
-          <attvalue for="0" value="20" />
+          <attvalue for="0" value="21" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="1.0" />
           <attvalue for="3" value="1" />
@@ -858,23 +845,62 @@
           <attvalue for="5" value="0.0001" />
         </attvalues>
       </node>
+      <node id="votar" label="votar">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="15.75" />
+        <viz:position x="602.6" y="-520.1" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="21" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="8" />
+          <attvalue for="5" value="0.0001" />
+        </attvalues>
+      </node>
+      <node id="voto" label="voto">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="15.75" />
+        <viz:position x="516.4" y="-742.6" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="21" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="12" />
+          <attvalue for="5" value="0.0011" />
+        </attvalues>
+      </node>
       <node id="maria" label="maria">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="15.42" />
-        <viz:position x="620.4" y="-185.4" z="0.0" />
+        <viz:position x="388.7" y="-203.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="20" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.5" />
           <attvalue for="3" value="2" />
           <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.0014" />
+          <attvalue for="5" value="0.0013" />
+        </attvalues>
+      </node>
+      <node id="movilizacion" label="movilizacion">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="15.42" />
+        <viz:position x="574.3" y="-511.9" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="20" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="10" />
+          <attvalue for="5" value="0.0004" />
         </attvalues>
       </node>
       <node id="primero" label="primero">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.42" />
-        <viz:position x="499.4" y="-524.6" z="0.0" />
+        <viz:position x="546.7" y="-719.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="20" />
           <attvalue for="1" value="Vox" />
@@ -887,7 +913,7 @@
       <node id="quiere" label="quiere">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.42" />
-        <viz:position x="205.0" y="-387.2" z="0.0" />
+        <viz:position x="288.3" y="-716.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="20" />
           <attvalue for="1" value="Vox" />
@@ -897,23 +923,10 @@
           <attvalue for="5" value="0.0002" />
         </attvalues>
       </node>
-      <node id="votar" label="votar">
-        <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="15.42" />
-        <viz:position x="349.3" y="-545.2" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="20" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="1.0" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.0001" />
-        </attvalues>
-      </node>
       <node id="electoral" label="electoral">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.08" />
-        <viz:position x="202.7" y="-416.5" z="0.0" />
+        <viz:position x="331.4" y="-784.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="19" />
           <attvalue for="1" value="Vox" />
@@ -926,7 +939,7 @@
       <node id="ley" label="ley">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.08" />
-        <viz:position x="261.5" y="-192.4" z="0.0" />
+        <viz:position x="279.7" y="-848.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="19" />
           <attvalue for="1" value="Vox" />
@@ -936,23 +949,23 @@
           <attvalue for="5" value="0.0002" />
         </attvalues>
       </node>
-      <node id="movilizacion" label="movilizacion">
+      <node id="#29n" label="#29n">
         <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="15.08" />
-        <viz:position x="326.7" y="-505.7" z="0.0" />
+        <viz:size value="14.73" />
+        <viz:position x="430.1" y="-674.6" z="0.0" />
         <attvalues>
-          <attvalue for="0" value="19" />
+          <attvalue for="0" value="18" />
           <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="1.0" />
+          <attvalue for="2" value="0.944" />
           <attvalue for="3" value="1" />
-          <attvalue for="4" value="11" />
-          <attvalue for="5" value="0.0005" />
+          <attvalue for="4" value="10" />
+          <attvalue for="5" value="0.0002" />
         </attvalues>
       </node>
       <node id="alternativa" label="alternativa">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.73" />
-        <viz:position x="529.4" y="-401.8" z="0.0" />
+        <viz:position x="481.8" y="-725.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="18" />
           <attvalue for="1" value="Vox" />
@@ -965,20 +978,20 @@
       <node id="desregulacion" label="desregulacion">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.73" />
-        <viz:position x="622.5" y="-404.7" z="0.0" />
+        <viz:position x="658.8" y="-415.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="18" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.667" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="12" />
-          <attvalue for="5" value="0.0038" />
+          <attvalue for="5" value="0.0036" />
         </attvalues>
       </node>
       <node id="intervencion" label="intervencion">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.73" />
-        <viz:position x="371.3" y="-244.6" z="0.0" />
+        <viz:position x="273.1" y="-490.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="18" />
           <attvalue for="1" value="Vox" />
@@ -991,7 +1004,7 @@
       <node id="jorge" label="jorge">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="14.73" />
-        <viz:position x="701.6" y="-0.0" z="0.0" />
+        <viz:position x="247.9" y="-6.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="18" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1004,33 +1017,20 @@
       <node id="presentacion" label="presentacion">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="14.73" />
-        <viz:position x="984.8" y="-478.8" z="0.0" />
+        <viz:position x="889.2" y="-235.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="18" />
           <attvalue for="1" value="Fundación Disenso" />
           <attvalue for="2" value="0.722" />
           <attvalue for="3" value="5" />
           <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.006" />
-        </attvalues>
-      </node>
-      <node id="#29n" label="#29n">
-        <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="14.37" />
-        <viz:position x="337.7" y="-465.4" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="17" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.941" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="9" />
-          <attvalue for="5" value="0.0001" />
+          <attvalue for="5" value="0.0021" />
         </attvalues>
       </node>
       <node id="contesta" label="contesta">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="322.8" y="-358.7" z="0.0" />
+        <viz:position x="361.7" y="-564.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1043,7 +1043,7 @@
       <node id="denuncia" label="denuncia">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="209.5" y="-224.7" z="0.0" />
+        <viz:position x="148.5" y="-622.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1056,20 +1056,20 @@
       <node id="economico" label="economico">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="985.2" y="-463.2" z="0.0" />
+        <viz:position x="884.3" y="-216.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Fundación Disenso" />
           <attvalue for="2" value="0.824" />
           <attvalue for="3" value="5" />
-          <attvalue for="4" value="11" />
-          <attvalue for="5" value="0.0028" />
+          <attvalue for="4" value="10" />
+          <attvalue for="5" value="0.0017" />
         </attvalues>
       </node>
       <node id="feijoo" label="feijoo">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="270.0" y="-426.8" z="0.0" />
+        <viz:position x="361.9" y="-652.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1080,22 +1080,35 @@
         </attvalues>
       </node>
       <node id="libertad" label="libertad">
-        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="471.6" y="-79.9" z="0.0" />
+        <viz:position x="188.8" y="-252.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.588" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="8" />
+          <attvalue for="5" value="0.0009" />
+        </attvalues>
+      </node>
+      <node id="masiva" label="masiva">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="14.37" />
+        <viz:position x="602.8" y="-547.2" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="17" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="0.941" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.001" />
+          <attvalue for="5" value="0.0002" />
         </attvalues>
       </node>
       <node id="poder" label="poder">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="162.5" y="-481.1" z="0.0" />
+        <viz:position x="284.8" y="-803.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1108,7 +1121,7 @@
       <node id="remigracion" label="remigracion">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="575.6" y="-466.7" z="0.0" />
+        <viz:position x="655.9" y="-611.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1121,7 +1134,7 @@
       <node id="tenemos" label="tenemos">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="377.1" y="-114.5" z="0.0" />
+        <viz:position x="792.9" y="-544.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1134,7 +1147,7 @@
       <node id="verdad" label="verdad">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="379.6" y="-0.3" z="0.0" />
+        <viz:position x="911.5" y="-553.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1147,33 +1160,46 @@
       <node id="vox" label="vox">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="723.0" y="-58.6" z="0.0" />
+        <viz:position x="281.3" y="-39.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Fundación Disenso" />
           <attvalue for="2" value="0.706" />
           <attvalue for="3" value="2" />
           <attvalue for="4" value="15" />
-          <attvalue for="5" value="0.0143" />
+          <attvalue for="5" value="0.0131" />
+        </attvalues>
+      </node>
+      <node id="29n" label="29n">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="14.0" />
+        <viz:position x="412.8" y="-717.5" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="16" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="6" />
+          <attvalue for="5" value="0.0001" />
         </attvalues>
       </node>
       <node id="candidato" label="candidato">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="142.8" y="-256.4" z="0.0" />
+        <viz:position x="0.0" y="-538.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.938" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="7" />
-          <attvalue for="5" value="0.0027" />
+          <attvalue for="5" value="0.0028" />
         </attvalues>
       </node>
       <node id="celebrado" label="celebrado">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="618.0" y="-98.0" z="0.0" />
+        <viz:position x="277.0" y="-143.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1186,20 +1212,20 @@
       <node id="crecimiento" label="crecimiento">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="622.1" y="-379.9" z="0.0" />
+        <viz:position x="644.1" y="-388.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.75" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="9" />
-          <attvalue for="5" value="0.0024" />
+          <attvalue for="5" value="0.0022" />
         </attvalues>
       </node>
       <node id="discurso" label="discurso">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="487.5" y="-404.7" z="0.0" />
+        <viz:position x="440.7" y="-620.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Vox" />
@@ -1212,33 +1238,20 @@
       <node id="extremadura" label="extremadura">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="505.7" y="-41.5" z="0.0" />
+        <viz:position x="712.4" y="-227.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.812" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.0018" />
-        </attvalues>
-      </node>
-      <node id="masiva" label="masiva">
-        <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="14.0" />
-        <viz:position x="363.9" y="-517.7" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="16" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.938" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.0003" />
+          <attvalue for="5" value="0.0017" />
         </attvalues>
       </node>
       <node id="peor" label="peor">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="155.9" y="-343.1" z="0.0" />
+        <viz:position x="202.3" y="-717.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Vox" />
@@ -1248,10 +1261,23 @@
           <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
+      <node id="recuperar" label="recuperar">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="14.0" />
+        <viz:position x="683.7" y="-569.7" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="16" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="0.812" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="8" />
+          <attvalue for="5" value="0.0002" />
+        </attvalues>
+      </node>
       <node id="ayudas" label="ayudas">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="537.8" y="-650.0" z="0.0" />
+        <viz:position x="644.3" y="-836.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1264,20 +1290,20 @@
       <node id="bienestar" label="bienestar">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="993.8" y="-485.2" z="0.0" />
+        <viz:position x="903.0" y="-223.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Fundación Disenso" />
           <attvalue for="2" value="0.733" />
           <attvalue for="3" value="5" />
-          <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.0021" />
+          <attvalue for="4" value="7" />
+          <attvalue for="5" value="0.0007" />
         </attvalues>
       </node>
       <node id="criminal" label="criminal">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="113.4" y="-457.7" z="0.0" />
+        <viz:position x="204.8" y="-812.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1290,7 +1316,7 @@
       <node id="deja" label="deja">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="230.4" y="-279.4" z="0.0" />
+        <viz:position x="342.4" y="-813.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1303,7 +1329,7 @@
       <node id="diputados" label="diputados">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="364.8" y="-231.8" z="0.0" />
+        <viz:position x="261.2" y="-480.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1316,7 +1342,7 @@
       <node id="gente" label="gente">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="436.5" y="-742.8" z="0.0" />
+        <viz:position x="630.0" y="-931.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1326,36 +1352,49 @@
           <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
+      <node id="historia" label="historia">
+        <viz:color r="47" g="125" b="91" a="1.0" />
+        <viz:size value="13.62" />
+        <viz:position x="727.3" y="-469.9" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="15" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="0.667" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="0.0002" />
+        </attvalues>
+      </node>
       <node id="impacto" label="impacto">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="994.4" y="-469.3" z="0.0" />
+        <viz:position x="893.2" y="-224.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Fundación Disenso" />
           <attvalue for="2" value="1.0" />
           <attvalue for="3" value="5" />
           <attvalue for="4" value="10" />
-          <attvalue for="5" value="0.0045" />
+          <attvalue for="5" value="0.003" />
         </attvalues>
       </node>
       <node id="impuestos" label="impuestos">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="705.4" y="-331.0" z="0.0" />
+        <viz:position x="641.5" y="-254.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.667" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.0014" />
+          <attvalue for="5" value="0.0013" />
         </attvalues>
       </node>
       <node id="martin" label="martin">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="702.0" y="-8.8" z="0.0" />
+        <viz:position x="240.1" y="-12.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1368,7 +1407,7 @@
       <node id="politicas" label="politicas">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="130.5" y="-405.0" z="0.0" />
+        <viz:position x="190.6" y="-770.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1381,7 +1420,7 @@
       <node id="publica" label="publica">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="606.6" y="-252.4" z="0.0" />
+        <viz:position x="412.1" y="-268.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1391,23 +1430,10 @@
           <attvalue for="5" value="0.001" />
         </attvalues>
       </node>
-      <node id="recuperar" label="recuperar">
-        <viz:color r="61" g="111" b="142" a="1.0" />
-        <viz:size value="13.62" />
-        <viz:position x="466.0" y="-604.1" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="15" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.8" />
-          <attvalue for="3" value="6" />
-          <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.0003" />
-        </attvalues>
-      </node>
       <node id="unico" label="unico">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="106.4" y="-412.0" z="0.0" />
+        <viz:position x="178.6" y="-796.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1420,7 +1446,7 @@
       <node id="decir" label="decir">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="395.3" y="-3.9" z="0.0" />
+        <viz:position x="886.8" y="-486.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Vox" />
@@ -1433,7 +1459,7 @@
       <node id="espanol" label="espanol">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="348.6" y="-647.0" z="0.0" />
+        <viz:position x="700.2" y="-524.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Vox" />
@@ -1446,7 +1472,7 @@
       <node id="frias" label="frias">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="710.1" y="-1.8" z="0.0" />
+        <viz:position x="240.4" y="-0.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1456,23 +1482,10 @@
           <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
-      <node id="historia" label="historia">
-        <viz:color r="47" g="125" b="91" a="1.0" />
-        <viz:size value="13.22" />
-        <viz:position x="599.8" y="-552.1" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="14" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.643" />
-          <attvalue for="3" value="3" />
-          <attvalue for="4" value="4" />
-          <attvalue for="5" value="0.0001" />
-        </attvalues>
-      </node>
       <node id="nadie" label="nadie">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="409.3" y="-646.8" z="0.0" />
+        <viz:position x="558.6" y="-826.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Vox" />
@@ -1485,20 +1498,20 @@
       <node id="papel" label="papel">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="702.5" y="-530.2" z="0.0" />
+        <viz:position x="785.6" y="-402.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Fundación Disenso" />
           <attvalue for="2" value="0.786" />
           <attvalue for="3" value="3" />
           <attvalue for="4" value="6" />
-          <attvalue for="5" value="0.0008" />
+          <attvalue for="5" value="0.0005" />
         </attvalues>
       </node>
       <node id="participo" label="participo">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="608.1" y="-96.2" z="0.0" />
+        <viz:position x="283.6" y="-152.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Foro Madrid" />
@@ -1511,7 +1524,7 @@
       <node id="traicion" label="traicion">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="236.1" y="-453.5" z="0.0" />
+        <viz:position x="228.9" y="-607.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Vox" />
@@ -1524,7 +1537,7 @@
       <node id="zapatero" label="zapatero">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="181.0" y="-397.0" z="0.0" />
+        <viz:position x="259.0" y="-728.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Vox" />
@@ -1534,10 +1547,23 @@
           <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
+      <node id="declaraciones" label="declaraciones">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="12.82" />
+        <viz:position x="254.9" y="-662.9" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="13" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="8" />
+          <attvalue for="5" value="0.0014" />
+        </attvalues>
+      </node>
       <node id="llegado" label="llegado">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.82" />
-        <viz:position x="138.3" y="-337.7" z="0.0" />
+        <viz:position x="181.9" y="-725.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="13" />
           <attvalue for="1" value="Vox" />
@@ -1550,7 +1576,7 @@
       <node id="migratoria" label="migratoria">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.82" />
-        <viz:position x="234.6" y="-516.7" z="0.0" />
+        <viz:position x="220.2" y="-636.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="13" />
           <attvalue for="1" value="Vox" />
@@ -1563,20 +1589,33 @@
       <node id="portavoz" label="portavoz">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.82" />
-        <viz:position x="641.7" y="-615.3" z="0.0" />
+        <viz:position x="713.5" y="-820.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="13" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.923" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="7" />
-          <attvalue for="5" value="0.0005" />
+          <attvalue for="5" value="0.0004" />
+        </attvalues>
+      </node>
+      <node id="prensa" label="prensa">
+        <viz:color r="180" g="71" b="43" a="1.0" />
+        <viz:size value="12.82" />
+        <viz:position x="441.9" y="-148.7" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="13" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="0.923" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="6" />
+          <attvalue for="5" value="0.0001" />
         </attvalues>
       </node>
       <node id="problema" label="problema">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.82" />
-        <viz:position x="159.2" y="-536.2" z="0.0" />
+        <viz:position x="430.1" y="-898.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="13" />
           <attvalue for="1" value="Vox" />
@@ -1589,7 +1628,7 @@
       <node id="responde" label="responde">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.82" />
-        <viz:position x="199.4" y="-536.5" z="0.0" />
+        <viz:position x="441.9" y="-845.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="13" />
           <attvalue for="1" value="Vox" />
@@ -1599,23 +1638,10 @@
           <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
-      <node id="29n" label="29n">
-        <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="12.39" />
-        <viz:position x="278.9" y="-605.6" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="12" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="1.0" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="5" />
-          <attvalue for="5" value="0.0" />
-        </attvalues>
-      </node>
       <node id="calle" label="calle">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="539.1" y="-425.5" z="0.0" />
+        <viz:position x="476.1" y="-391.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1628,20 +1654,20 @@
       <node id="claro" label="claro">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="240.9" y="-265.4" z="0.0" />
+        <viz:position x="360.4" y="-815.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.917" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.0005" />
+          <attvalue for="5" value="0.0004" />
         </attvalues>
       </node>
       <node id="completa" label="completa">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="458.7" y="-265.1" z="0.0" />
+        <viz:position x="418.8" y="-780.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1651,23 +1677,10 @@
           <attvalue for="5" value="0.001" />
         </attvalues>
       </node>
-      <node id="declaraciones" label="declaraciones">
-        <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="12.39" />
-        <viz:position x="249.6" y="-324.5" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="12" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="1.0" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="7" />
-          <attvalue for="5" value="0.0014" />
-        </attvalues>
-      </node>
       <node id="espanola" label="espanola">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="651.2" y="-469.5" z="0.0" />
+        <viz:position x="514.2" y="-934.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1680,7 +1693,7 @@
       <node id="falta" label="falta">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="262.3" y="-495.8" z="0.0" />
+        <viz:position x="309.1" y="-533.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1693,7 +1706,7 @@
       <node id="figaredo" label="figaredo">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="632.3" y="-188.8" z="0.0" />
+        <viz:position x="399.6" y="-195.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1706,7 +1719,7 @@
       <node id="foro" label="foro">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="606.6" y="-79.9" z="0.0" />
+        <viz:position x="280.6" y="-132.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1719,7 +1732,7 @@
       <node id="frente" label="frente">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="187.9" y="-198.2" z="0.0" />
+        <viz:position x="137.5" y="-513.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1732,7 +1745,7 @@
       <node id="general" label="general">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="641.0" y="-20.7" z="0.0" />
+        <viz:position x="319.3" y="-55.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1745,7 +1758,7 @@
       <node id="mayoria" label="mayoria">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="483.3" y="-530.6" z="0.0" />
+        <viz:position x="607.1" y="-604.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1755,23 +1768,36 @@
           <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
+      <node id="mejor" label="mejor">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="12.39" />
+        <viz:position x="359.0" y="-906.2" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="7" />
+          <attvalue for="5" value="0.0001" />
+        </attvalues>
+      </node>
       <node id="sanidad" label="sanidad">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="707.8" y="-421.9" z="0.0" />
+        <viz:position x="681.9" y="-320.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.917" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.0003" />
+          <attvalue for="5" value="0.0002" />
         </attvalues>
       </node>
       <node id="sociales" label="sociales">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="546.7" y="-670.7" z="0.0" />
+        <viz:position x="666.7" y="-855.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1784,7 +1810,7 @@
       <node id="somos" label="somos">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="193.1" y="-571.8" z="0.0" />
+        <viz:position x="539.5" y="-356.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1797,7 +1823,7 @@
       <node id="#espana" label="#espana">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="312.3" y="-234.1" z="0.0" />
+        <viz:position x="221.0" y="-534.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
@@ -1810,7 +1836,7 @@
       <node id="ahora" label="ahora">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="186.2" y="-443.1" z="0.0" />
+        <viz:position x="208.0" y="-471.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
@@ -1821,14 +1847,14 @@
         </attvalues>
       </node>
       <node id="andaluces" label="andaluces">
-        <viz:color r="192" g="69" b="122" a="1.0" />
+        <viz:color r="61" g="111" b="142" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="569.2" y="-771.4" z="0.0" />
+        <viz:position x="746.0" y="-951.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="1.0" />
-          <attvalue for="3" value="7" />
+          <attvalue for="3" value="6" />
           <attvalue for="4" value="5" />
           <attvalue for="5" value="0.0003" />
         </attvalues>
@@ -1836,7 +1862,7 @@
       <node id="carlos" label="carlos">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="620.5" y="-661.1" z="0.0" />
+        <viz:position x="732.0" y="-839.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
@@ -1849,20 +1875,20 @@
       <node id="debate" label="debate">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="710.7" y="-504.6" z="0.0" />
+        <viz:position x="771.6" y="-380.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.727" />
           <attvalue for="3" value="3" />
           <attvalue for="4" value="8" />
-          <attvalue for="5" value="0.0012" />
+          <attvalue for="5" value="0.0011" />
         </attvalues>
       </node>
       <node id="debe" label="debe">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="0.0" y="-399.0" z="0.0" />
+        <viz:position x="250.1" y="-1000.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
@@ -1875,7 +1901,7 @@
       <node id="defender" label="defender">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="249.0" y="-100.2" z="0.0" />
+        <viz:position x="57.8" y="-478.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
@@ -1888,7 +1914,7 @@
       <node id="director" label="director">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="674.3" y="-24.9" z="0.0" />
+        <viz:position x="257.4" y="-48.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Foro Madrid" />
@@ -1901,7 +1927,7 @@
       <node id="gavira" label="gavira">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="821.0" y="-172.8" z="0.0" />
+        <viz:position x="5.7" y="-209.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
@@ -1914,7 +1940,7 @@
       <node id="hecho" label="hecho">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="223.1" y="-182.4" z="0.0" />
+        <viz:position x="112.9" y="-581.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
@@ -1927,47 +1953,21 @@
       <node id="manuel" label="manuel">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="829.5" y="-193.2" z="0.0" />
+        <viz:position x="20.4" y="-217.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
           <attvalue for="2" value="0.545" />
           <attvalue for="3" value="2" />
           <attvalue for="4" value="6" />
-          <attvalue for="5" value="0.0012" />
-        </attvalues>
-      </node>
-      <node id="mejor" label="mejor">
-        <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="11.95" />
-        <viz:position x="227.3" y="-656.6" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="11" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="1.0" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="6" />
-          <attvalue for="5" value="0.0001" />
-        </attvalues>
-      </node>
-      <node id="negativo" label="negativo">
-        <viz:color r="168" g="116" b="26" a="1.0" />
-        <viz:size value="11.95" />
-        <viz:position x="1000.0" y="-478.4" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="11" />
-          <attvalue for="1" value="Fundación Disenso" />
-          <attvalue for="2" value="1.0" />
-          <attvalue for="3" value="5" />
-          <attvalue for="4" value="6" />
-          <attvalue for="5" value="0.0" />
+          <attvalue for="5" value="0.0011" />
         </attvalues>
       </node>
     </nodes>
     <edges>
       <edge source="abascal" target="#29n" id="0" weight="12" />
       <edge source="abascal" target="#espana" id="1" weight="10" />
-      <edge source="abascal" target="29n" id="2" weight="4" />
+      <edge source="abascal" target="29n" id="2" weight="7" />
       <edge source="abascal" target="acto" id="3" weight="76" />
       <edge source="abascal" target="ahora" id="4" weight="6" />
       <edge source="abascal" target="alternativa" id="5" weight="9" />
@@ -1992,17 +1992,17 @@
       <edge source="abascal" target="debate" id="24" weight="4" />
       <edge source="abascal" target="decir" id="25" weight="5" />
       <edge source="abascal" target="declaracion" id="26" weight="55" />
-      <edge source="abascal" target="declaraciones" id="27" weight="9" />
+      <edge source="abascal" target="declaraciones" id="27" weight="10" />
       <edge source="abascal" target="defender" id="28" weight="3" />
       <edge source="abascal" target="deja" id="29" weight="10" />
       <edge source="abascal" target="denuncia" id="30" weight="8" />
       <edge source="abascal" target="desregulacion" id="31" weight="7" />
       <edge source="abascal" target="diputados" id="32" weight="9" />
       <edge source="abascal" target="discurso" id="33" weight="11" />
-      <edge source="abascal" target="elecciones" id="34" weight="21" />
+      <edge source="abascal" target="elecciones" id="34" weight="24" />
       <edge source="abascal" target="electoral" id="35" weight="6" />
       <edge source="abascal" target="entrevista" id="36" weight="14" />
-      <edge source="abascal" target="espana" id="37" weight="98" />
+      <edge source="abascal" target="espana" id="37" weight="99" />
       <edge source="abascal" target="espanol" id="38" weight="3" />
       <edge source="abascal" target="espanola" id="39" weight="3" />
       <edge source="abascal" target="espanoles" id="40" weight="35" />
@@ -2050,794 +2050,800 @@
       <edge source="abascal" target="politica" id="82" weight="52" />
       <edge source="abascal" target="politicas" id="83" weight="6" />
       <edge source="abascal" target="politico" id="84" weight="40" />
-      <edge source="abascal" target="presentacion" id="85" weight="5" />
-      <edge source="abascal" target="presentar" id="86" weight="79" />
-      <edge source="abascal" target="presidente" id="87" weight="30" />
-      <edge source="abascal" target="primero" id="88" weight="3" />
-      <edge source="abascal" target="prioridad" id="89" weight="11" />
-      <edge source="abascal" target="problema" id="90" weight="4" />
-      <edge source="abascal" target="propuestas" id="91" weight="46" />
-      <edge source="abascal" target="proyecto" id="92" weight="37" />
-      <edge source="abascal" target="psoe" id="93" weight="9" />
-      <edge source="abascal" target="publica" id="94" weight="6" />
-      <edge source="abascal" target="publico" id="95" weight="70" />
-      <edge source="abascal" target="queremos" id="96" weight="6" />
-      <edge source="abascal" target="quiere" id="97" weight="8" />
-      <edge source="abascal" target="real" id="98" weight="39" />
-      <edge source="abascal" target="recuperar" id="99" weight="5" />
-      <edge source="abascal" target="reivindicar" id="100" weight="36" />
-      <edge source="abascal" target="remigracion" id="101" weight="4" />
-      <edge source="abascal" target="responde" id="102" weight="7" />
-      <edge source="abascal" target="sanchez" id="103" weight="65" />
-      <edge source="abascal" target="sanidad" id="104" weight="4" />
-      <edge source="abascal" target="santiago" id="105" weight="275" />
-      <edge source="abascal" target="sentido" id="106" weight="17" />
-      <edge source="abascal" target="situacion" id="107" weight="47" />
-      <edge source="abascal" target="sociales" id="108" weight="6" />
-      <edge source="abascal" target="somos" id="109" weight="5" />
-      <edge source="abascal" target="tenemos" id="110" weight="6" />
-      <edge source="abascal" target="traicion" id="111" weight="6" />
-      <edge source="abascal" target="unico" id="112" weight="5" />
-      <edge source="abascal" target="vivienda" id="113" weight="6" />
-      <edge source="abascal" target="vota" id="114" weight="5" />
-      <edge source="abascal" target="votar" id="115" weight="8" />
-      <edge source="abascal" target="voto" id="116" weight="10" />
-      <edge source="santiago" target="#29n" id="117" weight="12" />
-      <edge source="santiago" target="#espana" id="118" weight="9" />
-      <edge source="santiago" target="29n" id="119" weight="4" />
-      <edge source="santiago" target="acto" id="120" weight="76" />
-      <edge source="santiago" target="ahora" id="121" weight="5" />
-      <edge source="santiago" target="alternativa" id="122" weight="9" />
-      <edge source="santiago" target="analizar" id="123" weight="43" />
-      <edge source="santiago" target="andalucia" id="124" weight="37" />
-      <edge source="santiago" target="ayudas" id="125" weight="7" />
-      <edge source="santiago" target="bonilla" id="126" weight="4" />
-      <edge source="santiago" target="calle" id="127" weight="6" />
-      <edge source="santiago" target="cambio" id="128" weight="45" />
-      <edge source="santiago" target="campana" id="129" weight="13" />
-      <edge source="santiago" target="castilla" id="130" weight="43" />
-      <edge source="santiago" target="celebrado" id="131" weight="16" />
-      <edge source="santiago" target="ceuta" id="132" weight="14" />
-      <edge source="santiago" target="chile" id="133" weight="28" />
-      <edge source="santiago" target="claro" id="134" weight="7" />
-      <edge source="santiago" target="completa" id="135" weight="9" />
-      <edge source="santiago" target="comun" id="136" weight="15" />
-      <edge source="santiago" target="comunicacion" id="137" weight="44" />
-      <edge source="santiago" target="congreso" id="138" weight="10" />
-      <edge source="santiago" target="contesta" id="139" weight="4" />
-      <edge source="santiago" target="corrupcion" id="140" weight="6" />
-      <edge source="santiago" target="crecimiento" id="141" weight="6" />
-      <edge source="santiago" target="criminal" id="142" weight="5" />
-      <edge source="santiago" target="decir" id="143" weight="3" />
-      <edge source="santiago" target="declaracion" id="144" weight="55" />
-      <edge source="santiago" target="declaraciones" id="145" weight="9" />
-      <edge source="santiago" target="deja" id="146" weight="3" />
-      <edge source="santiago" target="denuncia" id="147" weight="7" />
-      <edge source="santiago" target="desregulacion" id="148" weight="8" />
-      <edge source="santiago" target="diputados" id="149" weight="9" />
-      <edge source="santiago" target="director" id="150" weight="8" />
-      <edge source="santiago" target="discurso" id="151" weight="10" />
-      <edge source="santiago" target="elecciones" id="152" weight="17" />
-      <edge source="santiago" target="electoral" id="153" weight="5" />
-      <edge source="santiago" target="encuentro" id="154" weight="30" />
-      <edge source="santiago" target="entrevista" id="155" weight="12" />
-      <edge source="santiago" target="espana" id="156" weight="97" />
-      <edge source="santiago" target="espanol" id="157" weight="3" />
-      <edge source="santiago" target="espanola" id="158" weight="3" />
-      <edge source="santiago" target="espanoles" id="159" weight="34" />
-      <edge source="santiago" target="extremadura" id="160" weight="5" />
-      <edge source="santiago" target="falta" id="161" weight="5" />
-      <edge source="santiago" target="feijoo" id="162" weight="6" />
-      <edge source="santiago" target="foro" id="163" weight="12" />
-      <edge source="santiago" target="frente" id="164" weight="4" />
-      <edge source="santiago" target="frias" id="165" weight="4" />
-      <edge source="santiago" target="fuera" id="166" weight="9" />
-      <edge source="santiago" target="garriga" id="167" weight="6" />
-      <edge source="santiago" target="general" id="168" weight="7" />
-      <edge source="santiago" target="gobierno" id="169" weight="23" />
-      <edge source="santiago" target="gracias" id="170" weight="11" />
-      <edge source="santiago" target="gran" id="171" weight="81" />
-      <edge source="santiago" target="habla" id="172" weight="7" />
-      <edge source="santiago" target="hecho" id="173" weight="4" />
-      <edge source="santiago" target="ignacio" id="174" weight="8" />
-      <edge source="santiago" target="impuestos" id="175" weight="4" />
-      <edge source="santiago" target="intervencion" id="176" weight="14" />
-      <edge source="santiago" target="invasion" id="177" weight="7" />
-      <edge source="santiago" target="jorge" id="178" weight="5" />
-      <edge source="santiago" target="jose" id="179" weight="10" />
-      <edge source="santiago" target="leon" id="180" weight="39" />
-      <edge source="santiago" target="ley" id="181" weight="5" />
-      <edge source="santiago" target="libertad" id="182" weight="7" />
-      <edge source="santiago" target="llegado" id="183" weight="3" />
-      <edge source="santiago" target="madrid" id="184" weight="14" />
-      <edge source="santiago" target="mafia" id="185" weight="7" />
-      <edge source="santiago" target="maria" id="186" weight="8" />
-      <edge source="santiago" target="marruecos" id="187" weight="9" />
-      <edge source="santiago" target="martin" id="188" weight="5" />
-      <edge source="santiago" target="masiva" id="189" weight="8" />
-      <edge source="santiago" target="mayoria" id="190" weight="7" />
-      <edge source="santiago" target="medios" id="191" weight="53" />
-      <edge source="santiago" target="mejor" id="192" weight="3" />
-      <edge source="santiago" target="moreno" id="193" weight="6" />
-      <edge source="santiago" target="movilizacion" id="194" weight="13" />
-      <edge source="santiago" target="mujeres" id="195" weight="3" />
-      <edge source="santiago" target="nacional" id="196" weight="36" />
-      <edge source="santiago" target="nadie" id="197" weight="5" />
-      <edge source="santiago" target="ofrece" id="198" weight="43" />
-      <edge source="santiago" target="participo" id="199" weight="14" />
-      <edge source="santiago" target="partido" id="200" weight="14" />
-      <edge source="santiago" target="pedro" id="201" weight="27" />
-      <edge source="santiago" target="peor" id="202" weight="5" />
-      <edge source="santiago" target="personas" id="203" weight="10" />
-      <edge source="santiago" target="plaza" id="204" weight="62" />
-      <edge source="santiago" target="poder" id="205" weight="4" />
-      <edge source="santiago" target="politica" id="206" weight="50" />
-      <edge source="santiago" target="politicas" id="207" weight="6" />
-      <edge source="santiago" target="politico" id="208" weight="40" />
-      <edge source="santiago" target="presentacion" id="209" weight="5" />
-      <edge source="santiago" target="presentar" id="210" weight="79" />
-      <edge source="santiago" target="presidente" id="211" weight="38" />
-      <edge source="santiago" target="prioridad" id="212" weight="11" />
-      <edge source="santiago" target="propuestas" id="213" weight="45" />
-      <edge source="santiago" target="proyecto" id="214" weight="37" />
-      <edge source="santiago" target="psoe" id="215" weight="8" />
-      <edge source="santiago" target="publica" id="216" weight="9" />
-      <edge source="santiago" target="publico" id="217" weight="70" />
-      <edge source="santiago" target="queremos" id="218" weight="6" />
-      <edge source="santiago" target="quiere" id="219" weight="6" />
-      <edge source="santiago" target="real" id="220" weight="39" />
-      <edge source="santiago" target="recuperar" id="221" weight="5" />
-      <edge source="santiago" target="regional" id="222" weight="26" />
-      <edge source="santiago" target="remigracion" id="223" weight="4" />
-      <edge source="santiago" target="responde" id="224" weight="4" />
-      <edge source="santiago" target="sanchez" id="225" weight="44" />
-      <edge source="santiago" target="sanidad" id="226" weight="3" />
-      <edge source="santiago" target="sentido" id="227" weight="15" />
-      <edge source="santiago" target="situacion" id="228" weight="46" />
-      <edge source="santiago" target="sociales" id="229" weight="5" />
-      <edge source="santiago" target="somos" id="230" weight="5" />
-      <edge source="santiago" target="tenemos" id="231" weight="5" />
-      <edge source="santiago" target="traicion" id="232" weight="6" />
-      <edge source="santiago" target="unico" id="233" weight="5" />
-      <edge source="santiago" target="vivienda" id="234" weight="5" />
-      <edge source="santiago" target="vota" id="235" weight="4" />
-      <edge source="santiago" target="votar" id="236" weight="8" />
-      <edge source="santiago" target="voto" id="237" weight="10" />
-      <edge source="santiago" target="vox" id="238" weight="8" />
-      <edge source="sanchez" target="#29n" id="239" weight="6" />
-      <edge source="sanchez" target="#espana" id="240" weight="9" />
-      <edge source="sanchez" target="ahora" id="241" weight="3" />
-      <edge source="sanchez" target="alternativa" id="242" weight="4" />
-      <edge source="sanchez" target="candidato" id="243" weight="7" />
-      <edge source="sanchez" target="ceuta" id="244" weight="12" />
-      <edge source="sanchez" target="claro" id="245" weight="4" />
-      <edge source="sanchez" target="completa" id="246" weight="5" />
-      <edge source="sanchez" target="contesta" id="247" weight="3" />
-      <edge source="sanchez" target="corrupcion" id="248" weight="12" />
-      <edge source="sanchez" target="crecimiento" id="249" weight="5" />
-      <edge source="sanchez" target="criminal" id="250" weight="6" />
-      <edge source="sanchez" target="debate" id="251" weight="3" />
-      <edge source="sanchez" target="debe" id="252" weight="3" />
-      <edge source="sanchez" target="declaraciones" id="253" weight="6" />
-      <edge source="sanchez" target="deja" id="254" weight="4" />
-      <edge source="sanchez" target="denuncia" id="255" weight="6" />
-      <edge source="sanchez" target="elecciones" id="256" weight="15" />
-      <edge source="sanchez" target="electoral" id="257" weight="12" />
-      <edge source="sanchez" target="entrevista" id="258" weight="5" />
-      <edge source="sanchez" target="espana" id="259" weight="30" />
-      <edge source="sanchez" target="espanoles" id="260" weight="27" />
-      <edge source="sanchez" target="falta" id="261" weight="3" />
-      <edge source="sanchez" target="feijoo" id="262" weight="7" />
-      <edge source="sanchez" target="frente" id="263" weight="3" />
-      <edge source="sanchez" target="gobierno" id="264" weight="22" />
-      <edge source="sanchez" target="habla" id="265" weight="3" />
-      <edge source="sanchez" target="hecho" id="266" weight="3" />
-      <edge source="sanchez" target="invasion" id="267" weight="8" />
-      <edge source="sanchez" target="llegado" id="268" weight="9" />
-      <edge source="sanchez" target="mafia" id="269" weight="7" />
-      <edge source="sanchez" target="marruecos" id="270" weight="16" />
-      <edge source="sanchez" target="masiva" id="271" weight="6" />
-      <edge source="sanchez" target="mejor" id="272" weight="4" />
-      <edge source="sanchez" target="movilizacion" id="273" weight="5" />
-      <edge source="sanchez" target="mujeres" id="274" weight="6" />
-      <edge source="sanchez" target="nacional" id="275" weight="15" />
-      <edge source="sanchez" target="nadie" id="276" weight="3" />
-      <edge source="sanchez" target="pedro" id="277" weight="54" />
-      <edge source="sanchez" target="peor" id="278" weight="12" />
-      <edge source="sanchez" target="poder" id="279" weight="7" />
-      <edge source="sanchez" target="politicas" id="280" weight="6" />
-      <edge source="sanchez" target="problema" id="281" weight="5" />
-      <edge source="sanchez" target="psoe" id="282" weight="9" />
-      <edge source="sanchez" target="quiere" id="283" weight="9" />
-      <edge source="sanchez" target="responde" id="284" weight="3" />
-      <edge source="sanchez" target="sanidad" id="285" weight="3" />
-      <edge source="sanchez" target="somos" id="286" weight="3" />
-      <edge source="sanchez" target="traicion" id="287" weight="6" />
-      <edge source="sanchez" target="unico" id="288" weight="7" />
-      <edge source="sanchez" target="vivienda" id="289" weight="6" />
-      <edge source="sanchez" target="zapatero" id="290" weight="9" />
-      <edge source="espana" target="#29n" id="291" weight="8" />
-      <edge source="espana" target="29n" id="292" weight="7" />
-      <edge source="espana" target="acto" id="293" weight="45" />
-      <edge source="espana" target="alternativa" id="294" weight="7" />
-      <edge source="espana" target="andalucia" id="295" weight="22" />
-      <edge source="espana" target="bienestar" id="296" weight="3" />
-      <edge source="espana" target="cambio" id="297" weight="44" />
-      <edge source="espana" target="campana" id="298" weight="15" />
-      <edge source="espana" target="carlos" id="299" weight="3" />
-      <edge source="espana" target="ceuta" id="300" weight="12" />
-      <edge source="espana" target="claro" id="301" weight="4" />
-      <edge source="espana" target="comun" id="302" weight="15" />
-      <edge source="espana" target="congreso" id="303" weight="7" />
-      <edge source="espana" target="corrupcion" id="304" weight="6" />
-      <edge source="espana" target="criminal" id="305" weight="3" />
-      <edge source="espana" target="debate" id="306" weight="4" />
-      <edge source="espana" target="declaraciones" id="307" weight="3" />
-      <edge source="espana" target="defender" id="308" weight="4" />
-      <edge source="espana" target="desregulacion" id="309" weight="6" />
-      <edge source="espana" target="diputados" id="310" weight="7" />
-      <edge source="espana" target="discurso" id="311" weight="8" />
-      <edge source="espana" target="elecciones" id="312" weight="9" />
-      <edge source="espana" target="electoral" id="313" weight="4" />
-      <edge source="espana" target="entrevista" id="314" weight="4" />
-      <edge source="espana" target="espanol" id="315" weight="6" />
-      <edge source="espana" target="espanoles" id="316" weight="36" />
-      <edge source="espana" target="estado" id="317" weight="4" />
-      <edge source="espana" target="falta" id="318" weight="6" />
-      <edge source="espana" target="figaredo" id="319" weight="4" />
-      <edge source="espana" target="frente" id="320" weight="4" />
-      <edge source="espana" target="fuera" id="321" weight="8" />
-      <edge source="espana" target="garriga" id="322" weight="5" />
-      <edge source="espana" target="gente" id="323" weight="4" />
-      <edge source="espana" target="gobierno" id="324" weight="15" />
-      <edge source="espana" target="gracias" id="325" weight="10" />
-      <edge source="espana" target="gran" id="326" weight="46" />
-      <edge source="espana" target="habla" id="327" weight="4" />
-      <edge source="espana" target="historia" id="328" weight="9" />
-      <edge source="espana" target="ignacio" id="329" weight="5" />
-      <edge source="espana" target="impacto" id="330" weight="4" />
-      <edge source="espana" target="inmigracion" id="331" weight="10" />
-      <edge source="espana" target="invasion" id="332" weight="7" />
-      <edge source="espana" target="jose" id="333" weight="9" />
-      <edge source="espana" target="leon" id="334" weight="21" />
-      <edge source="espana" target="ley" id="335" weight="3" />
-      <edge source="espana" target="llegado" id="336" weight="3" />
-      <edge source="espana" target="mafia" id="337" weight="10" />
-      <edge source="espana" target="maria" id="338" weight="6" />
-      <edge source="espana" target="marruecos" id="339" weight="11" />
-      <edge source="espana" target="masiva" id="340" weight="9" />
-      <edge source="espana" target="mayoria" id="341" weight="3" />
-      <edge source="espana" target="mejor" id="342" weight="3" />
-      <edge source="espana" target="migratoria" id="343" weight="5" />
-      <edge source="espana" target="movilizacion" id="344" weight="9" />
-      <edge source="espana" target="nacional" id="345" weight="30" />
-      <edge source="espana" target="nadie" id="346" weight="4" />
-      <edge source="espana" target="papel" id="347" weight="9" />
-      <edge source="espana" target="participa" id="348" weight="36" />
-      <edge source="espana" target="partido" id="349" weight="3" />
-      <edge source="espana" target="pedro" id="350" weight="13" />
-      <edge source="espana" target="peor" id="351" weight="4" />
-      <edge source="espana" target="personas" id="352" weight="8" />
-      <edge source="espana" target="plaza" id="353" weight="35" />
-      <edge source="espana" target="poder" id="354" weight="4" />
-      <edge source="espana" target="politico" id="355" weight="41" />
-      <edge source="espana" target="portavoz" id="356" weight="4" />
-      <edge source="espana" target="presentar" id="357" weight="42" />
-      <edge source="espana" target="presidente" id="358" weight="15" />
-      <edge source="espana" target="primero" id="359" weight="5" />
-      <edge source="espana" target="prioridad" id="360" weight="15" />
-      <edge source="espana" target="problema" id="361" weight="4" />
-      <edge source="espana" target="proyecto" id="362" weight="39" />
-      <edge source="espana" target="psoe" id="363" weight="5" />
-      <edge source="espana" target="publica" id="364" weight="5" />
-      <edge source="espana" target="publico" id="365" weight="42" />
-      <edge source="espana" target="queremos" id="366" weight="5" />
-      <edge source="espana" target="quiere" id="367" weight="3" />
-      <edge source="espana" target="real" id="368" weight="37" />
-      <edge source="espana" target="recuperar" id="369" weight="7" />
-      <edge source="espana" target="reivindicar" id="370" weight="36" />
-      <edge source="espana" target="remigracion" id="371" weight="5" />
-      <edge source="espana" target="sanidad" id="372" weight="4" />
-      <edge source="espana" target="sentido" id="373" weight="14" />
-      <edge source="espana" target="sociales" id="374" weight="3" />
-      <edge source="espana" target="traicion" id="375" weight="4" />
-      <edge source="espana" target="unico" id="376" weight="3" />
-      <edge source="espana" target="verdad" id="377" weight="3" />
-      <edge source="espana" target="vivienda" id="378" weight="7" />
-      <edge source="espana" target="vota" id="379" weight="9" />
-      <edge source="espana" target="votar" id="380" weight="5" />
-      <edge source="espana" target="voto" id="381" weight="6" />
-      <edge source="espana" target="vox" id="382" weight="5" />
-      <edge source="espanoles" target="#29n" id="383" weight="5" />
-      <edge source="espanoles" target="alternativa" id="384" weight="4" />
-      <edge source="espanoles" target="ayudas" id="385" weight="8" />
-      <edge source="espanoles" target="bienestar" id="386" weight="3" />
-      <edge source="espanoles" target="calle" id="387" weight="3" />
-      <edge source="espanoles" target="ceuta" id="388" weight="6" />
-      <edge source="espanoles" target="completa" id="389" weight="3" />
-      <edge source="espanoles" target="comun" id="390" weight="10" />
-      <edge source="espanoles" target="criminal" id="391" weight="3" />
-      <edge source="espanoles" target="declaraciones" id="392" weight="3" />
-      <edge source="espanoles" target="discurso" id="393" weight="6" />
-      <edge source="espanoles" target="gente" id="394" weight="3" />
-      <edge source="espanoles" target="habla" id="395" weight="4" />
-      <edge source="espanoles" target="masiva" id="396" weight="4" />
-      <edge source="espanoles" target="mayoria" id="397" weight="5" />
-      <edge source="espanoles" target="mejor" id="398" weight="3" />
-      <edge source="espanoles" target="nacional" id="399" weight="23" />
-      <edge source="espanoles" target="nadie" id="400" weight="5" />
-      <edge source="espanoles" target="partido" id="401" weight="3" />
-      <edge source="espanoles" target="pedro" id="402" weight="9" />
-      <edge source="espanoles" target="primero" id="403" weight="14" />
-      <edge source="espanoles" target="prioridad" id="404" weight="19" />
-      <edge source="espanoles" target="psoe" id="405" weight="4" />
-      <edge source="espanoles" target="publica" id="406" weight="4" />
-      <edge source="espanoles" target="queremos" id="407" weight="5" />
-      <edge source="espanoles" target="recuperar" id="408" weight="3" />
-      <edge source="espanoles" target="sanidad" id="409" weight="3" />
-      <edge source="espanoles" target="sentido" id="410" weight="9" />
-      <edge source="espanoles" target="sociales" id="411" weight="6" />
-      <edge source="espanoles" target="tenemos" id="412" weight="3" />
-      <edge source="espanoles" target="verdad" id="413" weight="4" />
-      <edge source="gran" target="acto" id="414" weight="73" />
-      <edge source="gran" target="andalucia" id="415" weight="18" />
-      <edge source="gran" target="cambio" id="416" weight="41" />
-      <edge source="gran" target="campana" id="417" weight="10" />
-      <edge source="gran" target="fuera" id="418" weight="5" />
-      <edge source="gran" target="habla" id="419" weight="3" />
-      <edge source="gran" target="movilizacion" id="420" weight="9" />
-      <edge source="gran" target="participa" id="421" weight="36" />
-      <edge source="gran" target="personas" id="422" weight="5" />
-      <edge source="gran" target="plaza" id="423" weight="35" />
-      <edge source="gran" target="politico" id="424" weight="37" />
-      <edge source="gran" target="proyecto" id="425" weight="36" />
-      <edge source="gran" target="publico" id="426" weight="66" />
-      <edge source="gran" target="real" id="427" weight="37" />
-      <edge source="gran" target="reivindicar" id="428" weight="36" />
-      <edge source="gran" target="votar" id="429" weight="5" />
-      <edge source="nacional" target="#29n" id="430" weight="7" />
-      <edge source="nacional" target="#espana" id="431" weight="8" />
-      <edge source="nacional" target="ayudas" id="432" weight="5" />
-      <edge source="nacional" target="ceuta" id="433" weight="8" />
-      <edge source="nacional" target="completa" id="434" weight="4" />
-      <edge source="nacional" target="comun" id="435" weight="9" />
-      <edge source="nacional" target="desregulacion" id="436" weight="9" />
-      <edge source="nacional" target="discurso" id="437" weight="5" />
-      <edge source="nacional" target="elecciones" id="438" weight="9" />
-      <edge source="nacional" target="entrevista" id="439" weight="6" />
-      <edge source="nacional" target="espanola" id="440" weight="3" />
-      <edge source="nacional" target="gobierno" id="441" weight="13" />
-      <edge source="nacional" target="ignacio" id="442" weight="4" />
-      <edge source="nacional" target="intervencion" id="443" weight="9" />
-      <edge source="nacional" target="invasion" id="444" weight="5" />
-      <edge source="nacional" target="masiva" id="445" weight="4" />
-      <edge source="nacional" target="moreno" id="446" weight="4" />
-      <edge source="nacional" target="partido" id="447" weight="7" />
-      <edge source="nacional" target="pedro" id="448" weight="11" />
-      <edge source="nacional" target="poder" id="449" weight="3" />
-      <edge source="nacional" target="politicas" id="450" weight="4" />
-      <edge source="nacional" target="portavoz" id="451" weight="9" />
-      <edge source="nacional" target="presidente" id="452" weight="23" />
-      <edge source="nacional" target="primero" id="453" weight="6" />
-      <edge source="nacional" target="prioridad" id="454" weight="46" />
-      <edge source="nacional" target="publica" id="455" weight="4" />
-      <edge source="nacional" target="quiere" id="456" weight="3" />
-      <edge source="nacional" target="remigracion" id="457" weight="7" />
-      <edge source="nacional" target="responde" id="458" weight="3" />
-      <edge source="nacional" target="sanidad" id="459" weight="3" />
-      <edge source="nacional" target="sentido" id="460" weight="9" />
-      <edge source="nacional" target="traicion" id="461" weight="4" />
-      <edge source="nacional" target="vivienda" id="462" weight="5" />
-      <edge source="acto" target="andalucia" id="463" weight="17" />
-      <edge source="acto" target="cambio" id="464" weight="39" />
-      <edge source="acto" target="campana" id="465" weight="8" />
-      <edge source="acto" target="fuera" id="466" weight="7" />
-      <edge source="acto" target="participa" id="467" weight="36" />
-      <edge source="acto" target="personas" id="468" weight="6" />
-      <edge source="acto" target="plaza" id="469" weight="34" />
-      <edge source="acto" target="politico" id="470" weight="38" />
-      <edge source="acto" target="proyecto" id="471" weight="37" />
-      <edge source="acto" target="publico" id="472" weight="66" />
-      <edge source="acto" target="real" id="473" weight="37" />
-      <edge source="acto" target="recuperar" id="474" weight="3" />
-      <edge source="acto" target="reivindicar" id="475" weight="36" />
-      <edge source="presentar" target="analizar" id="476" weight="42" />
-      <edge source="presentar" target="andalucia" id="477" weight="29" />
-      <edge source="presentar" target="castilla" id="478" weight="40" />
-      <edge source="presentar" target="comunicacion" id="479" weight="42" />
-      <edge source="presentar" target="declaracion" id="480" weight="42" />
-      <edge source="presentar" target="leon" id="481" weight="36" />
-      <edge source="presentar" target="medios" id="482" weight="42" />
-      <edge source="presentar" target="ofrece" id="483" weight="42" />
-      <edge source="presentar" target="participa" id="484" weight="36" />
-      <edge source="presentar" target="plaza" id="485" weight="49" />
-      <edge source="presentar" target="real" id="486" weight="37" />
-      <edge source="presentar" target="reivindicar" id="487" weight="36" />
-      <edge source="publico" target="cambio" id="488" weight="37" />
-      <edge source="publico" target="carlos" id="489" weight="3" />
-      <edge source="publico" target="completa" id="490" weight="4" />
-      <edge source="publico" target="debate" id="491" weight="3" />
-      <edge source="publico" target="papel" id="492" weight="3" />
-      <edge source="publico" target="plaza" id="493" weight="33" />
-      <edge source="publico" target="politico" id="494" weight="37" />
-      <edge source="publico" target="real" id="495" weight="37" />
-      <edge source="plaza" target="andalucia" id="496" weight="24" />
-      <edge source="plaza" target="cambio" id="497" weight="26" />
-      <edge source="plaza" target="campana" id="498" weight="7" />
-      <edge source="plaza" target="historia" id="499" weight="3" />
-      <edge source="cambio" target="andalucia" id="500" weight="18" />
-      <edge source="cambio" target="campana" id="501" weight="7" />
-      <edge source="cambio" target="crecimiento" id="502" weight="5" />
-      <edge source="cambio" target="movilizacion" id="503" weight="4" />
-      <edge source="cambio" target="participa" id="504" weight="36" />
-      <edge source="cambio" target="politico" id="505" weight="37" />
-      <edge source="cambio" target="proyecto" id="506" weight="36" />
-      <edge source="cambio" target="real" id="507" weight="37" />
-      <edge source="cambio" target="reivindicar" id="508" weight="36" />
-      <edge source="cambio" target="votar" id="509" weight="3" />
-      <edge source="cambio" target="voto" id="510" weight="4" />
-      <edge source="ceuta" target="invasion" id="511" weight="13" />
-      <edge source="ceuta" target="marruecos" id="512" weight="5" />
-      <edge source="ceuta" target="presidente" id="513" weight="8" />
-      <edge source="ceuta" target="recuperar" id="514" weight="5" />
-      <edge source="ceuta" target="traicion" id="515" weight="5" />
-      <edge source="gobierno" target="#espana" id="516" weight="10" />
-      <edge source="gobierno" target="alternativa" id="517" weight="7" />
-      <edge source="gobierno" target="claro" id="518" weight="3" />
-      <edge source="gobierno" target="completa" id="519" weight="4" />
-      <edge source="gobierno" target="congreso" id="520" weight="8" />
-      <edge source="gobierno" target="corrupcion" id="521" weight="6" />
-      <edge source="gobierno" target="criminal" id="522" weight="4" />
-      <edge source="gobierno" target="defender" id="523" weight="4" />
-      <edge source="gobierno" target="denuncia" id="524" weight="6" />
-      <edge source="gobierno" target="diputados" id="525" weight="7" />
-      <edge source="gobierno" target="discurso" id="526" weight="4" />
-      <edge source="gobierno" target="entrevista" id="527" weight="4" />
-      <edge source="gobierno" target="extremadura" id="528" weight="3" />
-      <edge source="gobierno" target="hecho" id="529" weight="3" />
-      <edge source="gobierno" target="intervencion" id="530" weight="11" />
-      <edge source="gobierno" target="invasion" id="531" weight="5" />
-      <edge source="gobierno" target="ley" id="532" weight="5" />
-      <edge source="gobierno" target="marruecos" id="533" weight="4" />
-      <edge source="gobierno" target="pedro" id="534" weight="13" />
-      <edge source="gobierno" target="poder" id="535" weight="3" />
-      <edge source="gobierno" target="presidente" id="536" weight="13" />
-      <edge source="gobierno" target="quiere" id="537" weight="3" />
-      <edge source="gobierno" target="traicion" id="538" weight="5" />
-      <edge source="medios" target="analizar" id="539" weight="42" />
-      <edge source="medios" target="castilla" id="540" weight="24" />
-      <edge source="medios" target="comunicacion" id="541" weight="45" />
-      <edge source="medios" target="declaracion" id="542" weight="54" />
-      <edge source="medios" target="ofrece" id="543" weight="42" />
-      <edge source="medios" target="politica" id="544" weight="42" />
-      <edge source="medios" target="propuestas" id="545" weight="42" />
-      <edge source="medios" target="situacion" id="546" weight="43" />
-      <edge source="gracias" target="campana" id="547" weight="4" />
-      <edge source="gracias" target="comun" id="548" weight="9" />
-      <edge source="gracias" target="mafia" id="549" weight="3" />
-      <edge source="gracias" target="sentido" id="550" weight="9" />
-      <edge source="gracias" target="vota" id="551" weight="3" />
+      <edge source="abascal" target="prensa" id="85" weight="5" />
+      <edge source="abascal" target="presentacion" id="86" weight="5" />
+      <edge source="abascal" target="presentar" id="87" weight="79" />
+      <edge source="abascal" target="presidente" id="88" weight="31" />
+      <edge source="abascal" target="primero" id="89" weight="3" />
+      <edge source="abascal" target="prioridad" id="90" weight="11" />
+      <edge source="abascal" target="problema" id="91" weight="4" />
+      <edge source="abascal" target="propuestas" id="92" weight="46" />
+      <edge source="abascal" target="proyecto" id="93" weight="37" />
+      <edge source="abascal" target="psoe" id="94" weight="9" />
+      <edge source="abascal" target="publica" id="95" weight="6" />
+      <edge source="abascal" target="publico" id="96" weight="70" />
+      <edge source="abascal" target="queremos" id="97" weight="6" />
+      <edge source="abascal" target="quiere" id="98" weight="8" />
+      <edge source="abascal" target="real" id="99" weight="39" />
+      <edge source="abascal" target="recuperar" id="100" weight="5" />
+      <edge source="abascal" target="reivindicar" id="101" weight="36" />
+      <edge source="abascal" target="remigracion" id="102" weight="4" />
+      <edge source="abascal" target="responde" id="103" weight="7" />
+      <edge source="abascal" target="sanchez" id="104" weight="65" />
+      <edge source="abascal" target="sanidad" id="105" weight="4" />
+      <edge source="abascal" target="santiago" id="106" weight="278" />
+      <edge source="abascal" target="sentido" id="107" weight="17" />
+      <edge source="abascal" target="situacion" id="108" weight="47" />
+      <edge source="abascal" target="sociales" id="109" weight="6" />
+      <edge source="abascal" target="somos" id="110" weight="5" />
+      <edge source="abascal" target="tenemos" id="111" weight="6" />
+      <edge source="abascal" target="traicion" id="112" weight="6" />
+      <edge source="abascal" target="unico" id="113" weight="5" />
+      <edge source="abascal" target="vivienda" id="114" weight="6" />
+      <edge source="abascal" target="vota" id="115" weight="5" />
+      <edge source="abascal" target="votar" id="116" weight="8" />
+      <edge source="abascal" target="voto" id="117" weight="10" />
+      <edge source="santiago" target="#29n" id="118" weight="12" />
+      <edge source="santiago" target="#espana" id="119" weight="9" />
+      <edge source="santiago" target="29n" id="120" weight="7" />
+      <edge source="santiago" target="acto" id="121" weight="76" />
+      <edge source="santiago" target="ahora" id="122" weight="5" />
+      <edge source="santiago" target="alternativa" id="123" weight="9" />
+      <edge source="santiago" target="analizar" id="124" weight="43" />
+      <edge source="santiago" target="andalucia" id="125" weight="37" />
+      <edge source="santiago" target="ayudas" id="126" weight="7" />
+      <edge source="santiago" target="bonilla" id="127" weight="4" />
+      <edge source="santiago" target="calle" id="128" weight="6" />
+      <edge source="santiago" target="cambio" id="129" weight="45" />
+      <edge source="santiago" target="campana" id="130" weight="13" />
+      <edge source="santiago" target="castilla" id="131" weight="43" />
+      <edge source="santiago" target="celebrado" id="132" weight="16" />
+      <edge source="santiago" target="ceuta" id="133" weight="14" />
+      <edge source="santiago" target="chile" id="134" weight="28" />
+      <edge source="santiago" target="claro" id="135" weight="7" />
+      <edge source="santiago" target="completa" id="136" weight="9" />
+      <edge source="santiago" target="comun" id="137" weight="15" />
+      <edge source="santiago" target="comunicacion" id="138" weight="44" />
+      <edge source="santiago" target="congreso" id="139" weight="10" />
+      <edge source="santiago" target="contesta" id="140" weight="4" />
+      <edge source="santiago" target="corrupcion" id="141" weight="6" />
+      <edge source="santiago" target="crecimiento" id="142" weight="6" />
+      <edge source="santiago" target="criminal" id="143" weight="5" />
+      <edge source="santiago" target="decir" id="144" weight="3" />
+      <edge source="santiago" target="declaracion" id="145" weight="55" />
+      <edge source="santiago" target="declaraciones" id="146" weight="10" />
+      <edge source="santiago" target="deja" id="147" weight="3" />
+      <edge source="santiago" target="denuncia" id="148" weight="7" />
+      <edge source="santiago" target="desregulacion" id="149" weight="8" />
+      <edge source="santiago" target="diputados" id="150" weight="9" />
+      <edge source="santiago" target="director" id="151" weight="8" />
+      <edge source="santiago" target="discurso" id="152" weight="10" />
+      <edge source="santiago" target="elecciones" id="153" weight="20" />
+      <edge source="santiago" target="electoral" id="154" weight="5" />
+      <edge source="santiago" target="encuentro" id="155" weight="30" />
+      <edge source="santiago" target="entrevista" id="156" weight="12" />
+      <edge source="santiago" target="espana" id="157" weight="98" />
+      <edge source="santiago" target="espanol" id="158" weight="3" />
+      <edge source="santiago" target="espanola" id="159" weight="3" />
+      <edge source="santiago" target="espanoles" id="160" weight="34" />
+      <edge source="santiago" target="estado" id="161" weight="3" />
+      <edge source="santiago" target="extremadura" id="162" weight="5" />
+      <edge source="santiago" target="falta" id="163" weight="5" />
+      <edge source="santiago" target="feijoo" id="164" weight="6" />
+      <edge source="santiago" target="foro" id="165" weight="12" />
+      <edge source="santiago" target="frente" id="166" weight="4" />
+      <edge source="santiago" target="frias" id="167" weight="4" />
+      <edge source="santiago" target="fuera" id="168" weight="9" />
+      <edge source="santiago" target="garriga" id="169" weight="6" />
+      <edge source="santiago" target="general" id="170" weight="7" />
+      <edge source="santiago" target="gobierno" id="171" weight="23" />
+      <edge source="santiago" target="gracias" id="172" weight="11" />
+      <edge source="santiago" target="gran" id="173" weight="81" />
+      <edge source="santiago" target="habla" id="174" weight="7" />
+      <edge source="santiago" target="hecho" id="175" weight="4" />
+      <edge source="santiago" target="ignacio" id="176" weight="8" />
+      <edge source="santiago" target="impuestos" id="177" weight="4" />
+      <edge source="santiago" target="intervencion" id="178" weight="14" />
+      <edge source="santiago" target="invasion" id="179" weight="7" />
+      <edge source="santiago" target="jorge" id="180" weight="5" />
+      <edge source="santiago" target="jose" id="181" weight="10" />
+      <edge source="santiago" target="leon" id="182" weight="39" />
+      <edge source="santiago" target="ley" id="183" weight="5" />
+      <edge source="santiago" target="libertad" id="184" weight="7" />
+      <edge source="santiago" target="llegado" id="185" weight="3" />
+      <edge source="santiago" target="madrid" id="186" weight="14" />
+      <edge source="santiago" target="mafia" id="187" weight="7" />
+      <edge source="santiago" target="maria" id="188" weight="8" />
+      <edge source="santiago" target="marruecos" id="189" weight="9" />
+      <edge source="santiago" target="martin" id="190" weight="5" />
+      <edge source="santiago" target="masiva" id="191" weight="8" />
+      <edge source="santiago" target="mayoria" id="192" weight="7" />
+      <edge source="santiago" target="medios" id="193" weight="53" />
+      <edge source="santiago" target="mejor" id="194" weight="3" />
+      <edge source="santiago" target="moreno" id="195" weight="6" />
+      <edge source="santiago" target="movilizacion" id="196" weight="13" />
+      <edge source="santiago" target="mujeres" id="197" weight="3" />
+      <edge source="santiago" target="nacional" id="198" weight="36" />
+      <edge source="santiago" target="nadie" id="199" weight="5" />
+      <edge source="santiago" target="ofrece" id="200" weight="43" />
+      <edge source="santiago" target="participo" id="201" weight="14" />
+      <edge source="santiago" target="partido" id="202" weight="14" />
+      <edge source="santiago" target="pedro" id="203" weight="27" />
+      <edge source="santiago" target="peor" id="204" weight="5" />
+      <edge source="santiago" target="personas" id="205" weight="10" />
+      <edge source="santiago" target="plaza" id="206" weight="62" />
+      <edge source="santiago" target="poder" id="207" weight="4" />
+      <edge source="santiago" target="politica" id="208" weight="50" />
+      <edge source="santiago" target="politicas" id="209" weight="6" />
+      <edge source="santiago" target="politico" id="210" weight="40" />
+      <edge source="santiago" target="prensa" id="211" weight="5" />
+      <edge source="santiago" target="presentacion" id="212" weight="5" />
+      <edge source="santiago" target="presentar" id="213" weight="79" />
+      <edge source="santiago" target="presidente" id="214" weight="39" />
+      <edge source="santiago" target="prioridad" id="215" weight="11" />
+      <edge source="santiago" target="propuestas" id="216" weight="45" />
+      <edge source="santiago" target="proyecto" id="217" weight="37" />
+      <edge source="santiago" target="psoe" id="218" weight="8" />
+      <edge source="santiago" target="publica" id="219" weight="9" />
+      <edge source="santiago" target="publico" id="220" weight="70" />
+      <edge source="santiago" target="queremos" id="221" weight="6" />
+      <edge source="santiago" target="quiere" id="222" weight="6" />
+      <edge source="santiago" target="real" id="223" weight="39" />
+      <edge source="santiago" target="recuperar" id="224" weight="5" />
+      <edge source="santiago" target="regional" id="225" weight="26" />
+      <edge source="santiago" target="remigracion" id="226" weight="4" />
+      <edge source="santiago" target="responde" id="227" weight="4" />
+      <edge source="santiago" target="sanchez" id="228" weight="44" />
+      <edge source="santiago" target="sanidad" id="229" weight="3" />
+      <edge source="santiago" target="sentido" id="230" weight="15" />
+      <edge source="santiago" target="situacion" id="231" weight="46" />
+      <edge source="santiago" target="sociales" id="232" weight="5" />
+      <edge source="santiago" target="somos" id="233" weight="5" />
+      <edge source="santiago" target="tenemos" id="234" weight="5" />
+      <edge source="santiago" target="traicion" id="235" weight="6" />
+      <edge source="santiago" target="unico" id="236" weight="5" />
+      <edge source="santiago" target="vivienda" id="237" weight="5" />
+      <edge source="santiago" target="vota" id="238" weight="4" />
+      <edge source="santiago" target="votar" id="239" weight="8" />
+      <edge source="santiago" target="voto" id="240" weight="10" />
+      <edge source="santiago" target="vox" id="241" weight="8" />
+      <edge source="sanchez" target="#29n" id="242" weight="6" />
+      <edge source="sanchez" target="#espana" id="243" weight="9" />
+      <edge source="sanchez" target="ahora" id="244" weight="3" />
+      <edge source="sanchez" target="alternativa" id="245" weight="4" />
+      <edge source="sanchez" target="candidato" id="246" weight="7" />
+      <edge source="sanchez" target="ceuta" id="247" weight="12" />
+      <edge source="sanchez" target="claro" id="248" weight="4" />
+      <edge source="sanchez" target="completa" id="249" weight="5" />
+      <edge source="sanchez" target="contesta" id="250" weight="3" />
+      <edge source="sanchez" target="corrupcion" id="251" weight="12" />
+      <edge source="sanchez" target="crecimiento" id="252" weight="5" />
+      <edge source="sanchez" target="criminal" id="253" weight="6" />
+      <edge source="sanchez" target="debate" id="254" weight="3" />
+      <edge source="sanchez" target="debe" id="255" weight="3" />
+      <edge source="sanchez" target="declaraciones" id="256" weight="6" />
+      <edge source="sanchez" target="deja" id="257" weight="4" />
+      <edge source="sanchez" target="denuncia" id="258" weight="6" />
+      <edge source="sanchez" target="elecciones" id="259" weight="15" />
+      <edge source="sanchez" target="electoral" id="260" weight="12" />
+      <edge source="sanchez" target="entrevista" id="261" weight="5" />
+      <edge source="sanchez" target="espana" id="262" weight="30" />
+      <edge source="sanchez" target="espanoles" id="263" weight="27" />
+      <edge source="sanchez" target="falta" id="264" weight="3" />
+      <edge source="sanchez" target="feijoo" id="265" weight="7" />
+      <edge source="sanchez" target="frente" id="266" weight="3" />
+      <edge source="sanchez" target="gobierno" id="267" weight="22" />
+      <edge source="sanchez" target="habla" id="268" weight="3" />
+      <edge source="sanchez" target="hecho" id="269" weight="3" />
+      <edge source="sanchez" target="invasion" id="270" weight="8" />
+      <edge source="sanchez" target="llegado" id="271" weight="9" />
+      <edge source="sanchez" target="mafia" id="272" weight="7" />
+      <edge source="sanchez" target="marruecos" id="273" weight="16" />
+      <edge source="sanchez" target="masiva" id="274" weight="6" />
+      <edge source="sanchez" target="mejor" id="275" weight="5" />
+      <edge source="sanchez" target="movilizacion" id="276" weight="5" />
+      <edge source="sanchez" target="mujeres" id="277" weight="6" />
+      <edge source="sanchez" target="nacional" id="278" weight="15" />
+      <edge source="sanchez" target="nadie" id="279" weight="3" />
+      <edge source="sanchez" target="pedro" id="280" weight="55" />
+      <edge source="sanchez" target="peor" id="281" weight="12" />
+      <edge source="sanchez" target="poder" id="282" weight="7" />
+      <edge source="sanchez" target="politicas" id="283" weight="6" />
+      <edge source="sanchez" target="problema" id="284" weight="5" />
+      <edge source="sanchez" target="psoe" id="285" weight="9" />
+      <edge source="sanchez" target="quiere" id="286" weight="9" />
+      <edge source="sanchez" target="responde" id="287" weight="3" />
+      <edge source="sanchez" target="sanidad" id="288" weight="3" />
+      <edge source="sanchez" target="somos" id="289" weight="3" />
+      <edge source="sanchez" target="traicion" id="290" weight="6" />
+      <edge source="sanchez" target="unico" id="291" weight="7" />
+      <edge source="sanchez" target="vivienda" id="292" weight="6" />
+      <edge source="sanchez" target="zapatero" id="293" weight="9" />
+      <edge source="espana" target="#29n" id="294" weight="9" />
+      <edge source="espana" target="29n" id="295" weight="8" />
+      <edge source="espana" target="acto" id="296" weight="45" />
+      <edge source="espana" target="alternativa" id="297" weight="7" />
+      <edge source="espana" target="andalucia" id="298" weight="22" />
+      <edge source="espana" target="bienestar" id="299" weight="3" />
+      <edge source="espana" target="cambio" id="300" weight="44" />
+      <edge source="espana" target="campana" id="301" weight="15" />
+      <edge source="espana" target="carlos" id="302" weight="3" />
+      <edge source="espana" target="ceuta" id="303" weight="12" />
+      <edge source="espana" target="claro" id="304" weight="4" />
+      <edge source="espana" target="comun" id="305" weight="15" />
+      <edge source="espana" target="congreso" id="306" weight="7" />
+      <edge source="espana" target="corrupcion" id="307" weight="6" />
+      <edge source="espana" target="criminal" id="308" weight="3" />
+      <edge source="espana" target="debate" id="309" weight="4" />
+      <edge source="espana" target="declaraciones" id="310" weight="4" />
+      <edge source="espana" target="defender" id="311" weight="4" />
+      <edge source="espana" target="desregulacion" id="312" weight="6" />
+      <edge source="espana" target="diputados" id="313" weight="7" />
+      <edge source="espana" target="discurso" id="314" weight="8" />
+      <edge source="espana" target="elecciones" id="315" weight="10" />
+      <edge source="espana" target="electoral" id="316" weight="4" />
+      <edge source="espana" target="entrevista" id="317" weight="4" />
+      <edge source="espana" target="espanol" id="318" weight="6" />
+      <edge source="espana" target="espanoles" id="319" weight="36" />
+      <edge source="espana" target="estado" id="320" weight="4" />
+      <edge source="espana" target="falta" id="321" weight="6" />
+      <edge source="espana" target="figaredo" id="322" weight="4" />
+      <edge source="espana" target="frente" id="323" weight="4" />
+      <edge source="espana" target="fuera" id="324" weight="8" />
+      <edge source="espana" target="garriga" id="325" weight="5" />
+      <edge source="espana" target="gente" id="326" weight="4" />
+      <edge source="espana" target="gobierno" id="327" weight="15" />
+      <edge source="espana" target="gracias" id="328" weight="10" />
+      <edge source="espana" target="gran" id="329" weight="46" />
+      <edge source="espana" target="habla" id="330" weight="4" />
+      <edge source="espana" target="historia" id="331" weight="9" />
+      <edge source="espana" target="ignacio" id="332" weight="5" />
+      <edge source="espana" target="impacto" id="333" weight="4" />
+      <edge source="espana" target="inmigracion" id="334" weight="10" />
+      <edge source="espana" target="invasion" id="335" weight="7" />
+      <edge source="espana" target="jose" id="336" weight="9" />
+      <edge source="espana" target="leon" id="337" weight="21" />
+      <edge source="espana" target="ley" id="338" weight="3" />
+      <edge source="espana" target="llegado" id="339" weight="3" />
+      <edge source="espana" target="mafia" id="340" weight="10" />
+      <edge source="espana" target="maria" id="341" weight="6" />
+      <edge source="espana" target="marruecos" id="342" weight="11" />
+      <edge source="espana" target="masiva" id="343" weight="10" />
+      <edge source="espana" target="mayoria" id="344" weight="3" />
+      <edge source="espana" target="mejor" id="345" weight="3" />
+      <edge source="espana" target="migratoria" id="346" weight="5" />
+      <edge source="espana" target="movilizacion" id="347" weight="10" />
+      <edge source="espana" target="nacional" id="348" weight="30" />
+      <edge source="espana" target="nadie" id="349" weight="4" />
+      <edge source="espana" target="papel" id="350" weight="9" />
+      <edge source="espana" target="participa" id="351" weight="36" />
+      <edge source="espana" target="partido" id="352" weight="3" />
+      <edge source="espana" target="pedro" id="353" weight="13" />
+      <edge source="espana" target="peor" id="354" weight="4" />
+      <edge source="espana" target="personas" id="355" weight="8" />
+      <edge source="espana" target="plaza" id="356" weight="35" />
+      <edge source="espana" target="poder" id="357" weight="4" />
+      <edge source="espana" target="politico" id="358" weight="41" />
+      <edge source="espana" target="portavoz" id="359" weight="4" />
+      <edge source="espana" target="prensa" id="360" weight="3" />
+      <edge source="espana" target="presentar" id="361" weight="42" />
+      <edge source="espana" target="presidente" id="362" weight="16" />
+      <edge source="espana" target="primero" id="363" weight="5" />
+      <edge source="espana" target="prioridad" id="364" weight="15" />
+      <edge source="espana" target="problema" id="365" weight="4" />
+      <edge source="espana" target="proyecto" id="366" weight="39" />
+      <edge source="espana" target="psoe" id="367" weight="5" />
+      <edge source="espana" target="publica" id="368" weight="5" />
+      <edge source="espana" target="publico" id="369" weight="42" />
+      <edge source="espana" target="queremos" id="370" weight="5" />
+      <edge source="espana" target="quiere" id="371" weight="3" />
+      <edge source="espana" target="real" id="372" weight="37" />
+      <edge source="espana" target="recuperar" id="373" weight="8" />
+      <edge source="espana" target="reivindicar" id="374" weight="36" />
+      <edge source="espana" target="remigracion" id="375" weight="5" />
+      <edge source="espana" target="sanidad" id="376" weight="4" />
+      <edge source="espana" target="sentido" id="377" weight="14" />
+      <edge source="espana" target="sociales" id="378" weight="3" />
+      <edge source="espana" target="traicion" id="379" weight="4" />
+      <edge source="espana" target="unico" id="380" weight="3" />
+      <edge source="espana" target="verdad" id="381" weight="3" />
+      <edge source="espana" target="vivienda" id="382" weight="7" />
+      <edge source="espana" target="vota" id="383" weight="9" />
+      <edge source="espana" target="votar" id="384" weight="6" />
+      <edge source="espana" target="voto" id="385" weight="6" />
+      <edge source="espana" target="vox" id="386" weight="5" />
+      <edge source="espanoles" target="#29n" id="387" weight="5" />
+      <edge source="espanoles" target="alternativa" id="388" weight="4" />
+      <edge source="espanoles" target="ayudas" id="389" weight="8" />
+      <edge source="espanoles" target="bienestar" id="390" weight="3" />
+      <edge source="espanoles" target="calle" id="391" weight="3" />
+      <edge source="espanoles" target="ceuta" id="392" weight="6" />
+      <edge source="espanoles" target="completa" id="393" weight="3" />
+      <edge source="espanoles" target="comun" id="394" weight="10" />
+      <edge source="espanoles" target="criminal" id="395" weight="3" />
+      <edge source="espanoles" target="declaraciones" id="396" weight="3" />
+      <edge source="espanoles" target="discurso" id="397" weight="6" />
+      <edge source="espanoles" target="gente" id="398" weight="3" />
+      <edge source="espanoles" target="habla" id="399" weight="4" />
+      <edge source="espanoles" target="masiva" id="400" weight="4" />
+      <edge source="espanoles" target="mayoria" id="401" weight="5" />
+      <edge source="espanoles" target="mejor" id="402" weight="3" />
+      <edge source="espanoles" target="nacional" id="403" weight="23" />
+      <edge source="espanoles" target="nadie" id="404" weight="5" />
+      <edge source="espanoles" target="partido" id="405" weight="3" />
+      <edge source="espanoles" target="pedro" id="406" weight="9" />
+      <edge source="espanoles" target="primero" id="407" weight="14" />
+      <edge source="espanoles" target="prioridad" id="408" weight="19" />
+      <edge source="espanoles" target="psoe" id="409" weight="4" />
+      <edge source="espanoles" target="publica" id="410" weight="4" />
+      <edge source="espanoles" target="queremos" id="411" weight="5" />
+      <edge source="espanoles" target="recuperar" id="412" weight="3" />
+      <edge source="espanoles" target="sanidad" id="413" weight="3" />
+      <edge source="espanoles" target="sentido" id="414" weight="9" />
+      <edge source="espanoles" target="sociales" id="415" weight="6" />
+      <edge source="espanoles" target="tenemos" id="416" weight="3" />
+      <edge source="espanoles" target="verdad" id="417" weight="4" />
+      <edge source="gran" target="acto" id="418" weight="73" />
+      <edge source="gran" target="andalucia" id="419" weight="18" />
+      <edge source="gran" target="cambio" id="420" weight="41" />
+      <edge source="gran" target="campana" id="421" weight="10" />
+      <edge source="gran" target="fuera" id="422" weight="5" />
+      <edge source="gran" target="habla" id="423" weight="3" />
+      <edge source="gran" target="movilizacion" id="424" weight="9" />
+      <edge source="gran" target="participa" id="425" weight="36" />
+      <edge source="gran" target="personas" id="426" weight="5" />
+      <edge source="gran" target="plaza" id="427" weight="35" />
+      <edge source="gran" target="politico" id="428" weight="37" />
+      <edge source="gran" target="proyecto" id="429" weight="36" />
+      <edge source="gran" target="publico" id="430" weight="66" />
+      <edge source="gran" target="real" id="431" weight="37" />
+      <edge source="gran" target="reivindicar" id="432" weight="36" />
+      <edge source="gran" target="votar" id="433" weight="5" />
+      <edge source="nacional" target="#29n" id="434" weight="7" />
+      <edge source="nacional" target="#espana" id="435" weight="8" />
+      <edge source="nacional" target="ayudas" id="436" weight="5" />
+      <edge source="nacional" target="ceuta" id="437" weight="8" />
+      <edge source="nacional" target="completa" id="438" weight="4" />
+      <edge source="nacional" target="comun" id="439" weight="9" />
+      <edge source="nacional" target="desregulacion" id="440" weight="9" />
+      <edge source="nacional" target="discurso" id="441" weight="5" />
+      <edge source="nacional" target="elecciones" id="442" weight="9" />
+      <edge source="nacional" target="entrevista" id="443" weight="6" />
+      <edge source="nacional" target="espanola" id="444" weight="3" />
+      <edge source="nacional" target="gobierno" id="445" weight="13" />
+      <edge source="nacional" target="ignacio" id="446" weight="4" />
+      <edge source="nacional" target="inmigracion" id="447" weight="5" />
+      <edge source="nacional" target="intervencion" id="448" weight="9" />
+      <edge source="nacional" target="invasion" id="449" weight="5" />
+      <edge source="nacional" target="moreno" id="450" weight="4" />
+      <edge source="nacional" target="partido" id="451" weight="7" />
+      <edge source="nacional" target="pedro" id="452" weight="11" />
+      <edge source="nacional" target="poder" id="453" weight="3" />
+      <edge source="nacional" target="politicas" id="454" weight="4" />
+      <edge source="nacional" target="portavoz" id="455" weight="9" />
+      <edge source="nacional" target="presidente" id="456" weight="23" />
+      <edge source="nacional" target="primero" id="457" weight="6" />
+      <edge source="nacional" target="prioridad" id="458" weight="46" />
+      <edge source="nacional" target="publica" id="459" weight="4" />
+      <edge source="nacional" target="quiere" id="460" weight="3" />
+      <edge source="nacional" target="remigracion" id="461" weight="7" />
+      <edge source="nacional" target="responde" id="462" weight="3" />
+      <edge source="nacional" target="sanidad" id="463" weight="3" />
+      <edge source="nacional" target="sentido" id="464" weight="9" />
+      <edge source="nacional" target="traicion" id="465" weight="4" />
+      <edge source="nacional" target="vivienda" id="466" weight="5" />
+      <edge source="acto" target="andalucia" id="467" weight="17" />
+      <edge source="acto" target="cambio" id="468" weight="39" />
+      <edge source="acto" target="campana" id="469" weight="8" />
+      <edge source="acto" target="fuera" id="470" weight="7" />
+      <edge source="acto" target="impacto" id="471" weight="3" />
+      <edge source="acto" target="participa" id="472" weight="36" />
+      <edge source="acto" target="personas" id="473" weight="6" />
+      <edge source="acto" target="plaza" id="474" weight="34" />
+      <edge source="acto" target="politico" id="475" weight="38" />
+      <edge source="acto" target="presentacion" id="476" weight="4" />
+      <edge source="acto" target="proyecto" id="477" weight="37" />
+      <edge source="acto" target="publico" id="478" weight="66" />
+      <edge source="acto" target="real" id="479" weight="37" />
+      <edge source="acto" target="recuperar" id="480" weight="3" />
+      <edge source="acto" target="reivindicar" id="481" weight="36" />
+      <edge source="presentar" target="analizar" id="482" weight="42" />
+      <edge source="presentar" target="andalucia" id="483" weight="29" />
+      <edge source="presentar" target="castilla" id="484" weight="40" />
+      <edge source="presentar" target="comunicacion" id="485" weight="42" />
+      <edge source="presentar" target="declaracion" id="486" weight="42" />
+      <edge source="presentar" target="leon" id="487" weight="36" />
+      <edge source="presentar" target="medios" id="488" weight="42" />
+      <edge source="presentar" target="ofrece" id="489" weight="42" />
+      <edge source="presentar" target="participa" id="490" weight="36" />
+      <edge source="presentar" target="plaza" id="491" weight="49" />
+      <edge source="presentar" target="real" id="492" weight="37" />
+      <edge source="presentar" target="reivindicar" id="493" weight="36" />
+      <edge source="publico" target="cambio" id="494" weight="37" />
+      <edge source="publico" target="carlos" id="495" weight="3" />
+      <edge source="publico" target="completa" id="496" weight="4" />
+      <edge source="publico" target="debate" id="497" weight="3" />
+      <edge source="publico" target="papel" id="498" weight="3" />
+      <edge source="publico" target="plaza" id="499" weight="33" />
+      <edge source="publico" target="politico" id="500" weight="37" />
+      <edge source="publico" target="real" id="501" weight="37" />
+      <edge source="plaza" target="andalucia" id="502" weight="24" />
+      <edge source="plaza" target="cambio" id="503" weight="26" />
+      <edge source="plaza" target="campana" id="504" weight="7" />
+      <edge source="plaza" target="historia" id="505" weight="3" />
+      <edge source="cambio" target="andalucia" id="506" weight="18" />
+      <edge source="cambio" target="campana" id="507" weight="7" />
+      <edge source="cambio" target="crecimiento" id="508" weight="5" />
+      <edge source="cambio" target="participa" id="509" weight="36" />
+      <edge source="cambio" target="politico" id="510" weight="37" />
+      <edge source="cambio" target="proyecto" id="511" weight="36" />
+      <edge source="cambio" target="real" id="512" weight="37" />
+      <edge source="cambio" target="reivindicar" id="513" weight="36" />
+      <edge source="cambio" target="votar" id="514" weight="3" />
+      <edge source="cambio" target="voto" id="515" weight="4" />
+      <edge source="ceuta" target="invasion" id="516" weight="13" />
+      <edge source="ceuta" target="marruecos" id="517" weight="5" />
+      <edge source="ceuta" target="presidente" id="518" weight="8" />
+      <edge source="ceuta" target="recuperar" id="519" weight="5" />
+      <edge source="ceuta" target="traicion" id="520" weight="5" />
+      <edge source="gobierno" target="#espana" id="521" weight="10" />
+      <edge source="gobierno" target="alternativa" id="522" weight="7" />
+      <edge source="gobierno" target="claro" id="523" weight="3" />
+      <edge source="gobierno" target="completa" id="524" weight="4" />
+      <edge source="gobierno" target="congreso" id="525" weight="8" />
+      <edge source="gobierno" target="corrupcion" id="526" weight="6" />
+      <edge source="gobierno" target="criminal" id="527" weight="4" />
+      <edge source="gobierno" target="defender" id="528" weight="4" />
+      <edge source="gobierno" target="denuncia" id="529" weight="6" />
+      <edge source="gobierno" target="diputados" id="530" weight="7" />
+      <edge source="gobierno" target="discurso" id="531" weight="4" />
+      <edge source="gobierno" target="entrevista" id="532" weight="4" />
+      <edge source="gobierno" target="extremadura" id="533" weight="3" />
+      <edge source="gobierno" target="hecho" id="534" weight="3" />
+      <edge source="gobierno" target="intervencion" id="535" weight="11" />
+      <edge source="gobierno" target="invasion" id="536" weight="5" />
+      <edge source="gobierno" target="ley" id="537" weight="5" />
+      <edge source="gobierno" target="marruecos" id="538" weight="4" />
+      <edge source="gobierno" target="pedro" id="539" weight="13" />
+      <edge source="gobierno" target="poder" id="540" weight="3" />
+      <edge source="gobierno" target="presidente" id="541" weight="13" />
+      <edge source="gobierno" target="quiere" id="542" weight="3" />
+      <edge source="gobierno" target="traicion" id="543" weight="5" />
+      <edge source="medios" target="analizar" id="544" weight="42" />
+      <edge source="medios" target="castilla" id="545" weight="24" />
+      <edge source="medios" target="comunicacion" id="546" weight="45" />
+      <edge source="medios" target="declaracion" id="547" weight="54" />
+      <edge source="medios" target="ofrece" id="548" weight="42" />
+      <edge source="medios" target="politica" id="549" weight="42" />
+      <edge source="medios" target="propuestas" id="550" weight="42" />
+      <edge source="medios" target="situacion" id="551" weight="43" />
       <edge source="politica" target="analizar" id="552" weight="43" />
       <edge source="politica" target="comunicacion" id="553" weight="42" />
       <edge source="politica" target="debate" id="554" weight="3" />
       <edge source="politica" target="declaracion" id="555" weight="42" />
       <edge source="politica" target="espanola" id="556" weight="3" />
-      <edge source="politica" target="ofrece" id="557" weight="42" />
-      <edge source="politica" target="papel" id="558" weight="3" />
-      <edge source="politica" target="propuestas" id="559" weight="43" />
-      <edge source="politica" target="situacion" id="560" weight="45" />
-      <edge source="declaracion" target="analizar" id="561" weight="42" />
-      <edge source="declaracion" target="castilla" id="562" weight="24" />
-      <edge source="declaracion" target="comunicacion" id="563" weight="42" />
-      <edge source="declaracion" target="ofrece" id="564" weight="43" />
-      <edge source="declaracion" target="propuestas" id="565" weight="42" />
-      <edge source="declaracion" target="situacion" id="566" weight="43" />
-      <edge source="andalucia" target="andaluces" id="567" weight="3" />
-      <edge source="andalucia" target="crecimiento" id="568" weight="3" />
-      <edge source="andalucia" target="gavira" id="569" weight="4" />
-      <edge source="andalucia" target="manuel" id="570" weight="4" />
-      <edge source="andalucia" target="quiere" id="571" weight="4" />
-      <edge source="pedro" target="#espana" id="572" weight="8" />
-      <edge source="pedro" target="candidato" id="573" weight="3" />
-      <edge source="pedro" target="corrupcion" id="574" weight="5" />
-      <edge source="pedro" target="declaraciones" id="575" weight="5" />
-      <edge source="pedro" target="denuncia" id="576" weight="5" />
-      <edge source="pedro" target="elecciones" id="577" weight="7" />
-      <edge source="pedro" target="llegado" id="578" weight="6" />
-      <edge source="pedro" target="marruecos" id="579" weight="8" />
-      <edge source="pedro" target="nadie" id="580" weight="3" />
-      <edge source="pedro" target="peor" id="581" weight="6" />
-      <edge source="pedro" target="politicas" id="582" weight="5" />
-      <edge source="pedro" target="presidente" id="583" weight="9" />
-      <edge source="pedro" target="problema" id="584" weight="4" />
-      <edge source="pedro" target="responde" id="585" weight="3" />
-      <edge source="pedro" target="unico" id="586" weight="4" />
-      <edge source="castilla" target="analizar" id="587" weight="23" />
-      <edge source="castilla" target="comunicacion" id="588" weight="23" />
-      <edge source="castilla" target="discurso" id="589" weight="4" />
-      <edge source="castilla" target="leon" id="590" weight="51" />
-      <edge source="leon" target="analizar" id="591" weight="19" />
-      <edge source="leon" target="comunicacion" id="592" weight="19" />
-      <edge source="leon" target="discurso" id="593" weight="6" />
-      <edge source="leon" target="proyecto" id="594" weight="20" />
-      <edge source="prioridad" target="ayudas" id="595" weight="6" />
-      <edge source="prioridad" target="comun" id="596" weight="9" />
-      <edge source="prioridad" target="debe" id="597" weight="3" />
-      <edge source="prioridad" target="desregulacion" id="598" weight="8" />
-      <edge source="prioridad" target="moreno" id="599" weight="3" />
-      <edge source="prioridad" target="primero" id="600" weight="6" />
-      <edge source="prioridad" target="queremos" id="601" weight="3" />
-      <edge source="prioridad" target="remigracion" id="602" weight="7" />
-      <edge source="prioridad" target="responde" id="603" weight="3" />
-      <edge source="prioridad" target="sentido" id="604" weight="9" />
-      <edge source="prioridad" target="sociales" id="605" weight="4" />
-      <edge source="situacion" target="analizar" id="606" weight="44" />
-      <edge source="situacion" target="comunicacion" id="607" weight="42" />
-      <edge source="situacion" target="propuestas" id="608" weight="43" />
-      <edge source="sentido" target="comun" id="609" weight="49" />
-      <edge source="sentido" target="vota" id="610" weight="16" />
-      <edge source="sentido" target="voto" id="611" weight="7" />
-      <edge source="comun" target="#29n" id="612" weight="4" />
-      <edge source="comun" target="alternativa" id="613" weight="4" />
-      <edge source="comun" target="campana" id="614" weight="7" />
-      <edge source="comun" target="electoral" id="615" weight="3" />
-      <edge source="comun" target="personas" id="616" weight="5" />
-      <edge source="comun" target="recuperar" id="617" weight="3" />
-      <edge source="comun" target="vota" id="618" weight="15" />
-      <edge source="comun" target="voto" id="619" weight="7" />
-      <edge source="comunicacion" target="analizar" id="620" weight="42" />
-      <edge source="comunicacion" target="ofrece" id="621" weight="42" />
-      <edge source="comunicacion" target="propuestas" id="622" weight="42" />
-      <edge source="elecciones" target="#29n" id="623" weight="7" />
-      <edge source="elecciones" target="candidato" id="624" weight="3" />
-      <edge source="elecciones" target="claro" id="625" weight="3" />
-      <edge source="elecciones" target="denuncia" id="626" weight="4" />
-      <edge source="elecciones" target="electoral" id="627" weight="5" />
-      <edge source="elecciones" target="llegado" id="628" weight="3" />
-      <edge source="elecciones" target="partido" id="629" weight="6" />
-      <edge source="elecciones" target="peor" id="630" weight="3" />
-      <edge source="elecciones" target="poder" id="631" weight="3" />
-      <edge source="elecciones" target="psoe" id="632" weight="4" />
-      <edge source="elecciones" target="quiere" id="633" weight="4" />
-      <edge source="elecciones" target="unico" id="634" weight="3" />
-      <edge source="elecciones" target="voto" id="635" weight="4" />
-      <edge source="propuestas" target="analizar" id="636" weight="42" />
-      <edge source="presidente" target="#espana" id="637" weight="8" />
-      <edge source="presidente" target="celebrado" id="638" weight="7" />
-      <edge source="presidente" target="chile" id="639" weight="10" />
-      <edge source="presidente" target="congreso" id="640" weight="9" />
-      <edge source="presidente" target="diputados" id="641" weight="8" />
-      <edge source="presidente" target="encuentro" id="642" weight="11" />
-      <edge source="presidente" target="entrevista" id="643" weight="5" />
-      <edge source="presidente" target="intervencion" id="644" weight="11" />
-      <edge source="presidente" target="libertad" id="645" weight="4" />
-      <edge source="presidente" target="madrid" id="646" weight="5" />
-      <edge source="presidente" target="participo" id="647" weight="6" />
-      <edge source="presidente" target="partido" id="648" weight="4" />
-      <edge source="presidente" target="politicas" id="649" weight="4" />
-      <edge source="presidente" target="regional" id="650" weight="9" />
-      <edge source="analizar" target="ofrece" id="651" weight="42" />
-      <edge source="politico" target="nadie" id="652" weight="3" />
-      <edge source="politico" target="participa" id="653" weight="36" />
-      <edge source="politico" target="proyecto" id="654" weight="38" />
-      <edge source="politico" target="reivindicar" id="655" weight="36" />
-      <edge source="psoe" target="alternativa" id="656" weight="3" />
-      <edge source="psoe" target="corrupcion" id="657" weight="7" />
-      <edge source="psoe" target="debe" id="658" weight="3" />
-      <edge source="proyecto" target="garriga" id="659" weight="4" />
-      <edge source="proyecto" target="participa" id="660" weight="36" />
-      <edge source="participa" target="reivindicar" id="661" weight="36" />
-      <edge source="moreno" target="andaluces" id="662" weight="4" />
-      <edge source="moreno" target="ayudas" id="663" weight="3" />
-      <edge source="moreno" target="bonilla" id="664" weight="29" />
-      <edge source="moreno" target="sociales" id="665" weight="3" />
-      <edge source="campana" target="historia" id="666" weight="3" />
-      <edge source="campana" target="vota" id="667" weight="4" />
-      <edge source="campana" target="votar" id="668" weight="6" />
-      <edge source="encuentro" target="celebrado" id="669" weight="15" />
-      <edge source="encuentro" target="chile" id="670" weight="27" />
-      <edge source="encuentro" target="director" id="671" weight="8" />
-      <edge source="encuentro" target="foro" id="672" weight="12" />
-      <edge source="encuentro" target="frias" id="673" weight="4" />
-      <edge source="encuentro" target="garriga" id="674" weight="4" />
-      <edge source="encuentro" target="general" id="675" weight="5" />
-      <edge source="encuentro" target="ignacio" id="676" weight="6" />
-      <edge source="encuentro" target="jorge" id="677" weight="4" />
-      <edge source="encuentro" target="jose" id="678" weight="8" />
-      <edge source="encuentro" target="libertad" id="679" weight="4" />
-      <edge source="encuentro" target="madrid" id="680" weight="13" />
-      <edge source="encuentro" target="maria" id="681" weight="5" />
-      <edge source="encuentro" target="martin" id="682" weight="5" />
-      <edge source="encuentro" target="participo" id="683" weight="14" />
-      <edge source="encuentro" target="publica" id="684" weight="5" />
-      <edge source="encuentro" target="regional" id="685" weight="26" />
-      <edge source="encuentro" target="vox" id="686" weight="7" />
-      <edge source="marruecos" target="candidato" id="687" weight="3" />
-      <edge source="marruecos" target="invasion" id="688" weight="4" />
-      <edge source="bonilla" target="andaluces" id="689" weight="3" />
-      <edge source="chile" target="celebrado" id="690" weight="15" />
-      <edge source="chile" target="director" id="691" weight="8" />
-      <edge source="chile" target="foro" id="692" weight="12" />
-      <edge source="chile" target="frias" id="693" weight="5" />
-      <edge source="chile" target="garriga" id="694" weight="4" />
-      <edge source="chile" target="general" id="695" weight="5" />
-      <edge source="chile" target="ignacio" id="696" weight="6" />
-      <edge source="chile" target="jorge" id="697" weight="5" />
-      <edge source="chile" target="jose" id="698" weight="7" />
-      <edge source="chile" target="libertad" id="699" weight="3" />
-      <edge source="chile" target="madrid" id="700" weight="13" />
-      <edge source="chile" target="maria" id="701" weight="4" />
-      <edge source="chile" target="martin" id="702" weight="6" />
-      <edge source="chile" target="participo" id="703" weight="14" />
-      <edge source="chile" target="publica" id="704" weight="5" />
-      <edge source="chile" target="regional" id="705" weight="26" />
-      <edge source="chile" target="vox" id="706" weight="6" />
-      <edge source="corrupcion" target="#espana" id="707" weight="4" />
-      <edge source="corrupcion" target="denuncia" id="708" weight="4" />
-      <edge source="corrupcion" target="llegado" id="709" weight="3" />
-      <edge source="corrupcion" target="peor" id="710" weight="3" />
-      <edge source="inmigracion" target="bienestar" id="711" weight="11" />
-      <edge source="inmigracion" target="claro" id="712" weight="3" />
-      <edge source="inmigracion" target="debate" id="713" weight="3" />
-      <edge source="inmigracion" target="economico" id="714" weight="10" />
-      <edge source="inmigracion" target="estado" id="715" weight="11" />
-      <edge source="inmigracion" target="impacto" id="716" weight="11" />
-      <edge source="inmigracion" target="masiva" id="717" weight="4" />
-      <edge source="inmigracion" target="negativo" id="718" weight="11" />
-      <edge source="inmigracion" target="portavoz" id="719" weight="3" />
-      <edge source="inmigracion" target="presentacion" id="720" weight="9" />
-      <edge source="inmigracion" target="recuperar" id="721" weight="3" />
-      <edge source="inmigracion" target="sanidad" id="722" weight="3" />
-      <edge source="partido" target="#29n" id="723" weight="3" />
-      <edge source="vivienda" target="ayudas" id="724" weight="8" />
-      <edge source="vivienda" target="carlos" id="725" weight="7" />
-      <edge source="vivienda" target="habla" id="726" weight="4" />
-      <edge source="vivienda" target="manuel" id="727" weight="3" />
-      <edge source="vivienda" target="portavoz" id="728" weight="4" />
-      <edge source="vivienda" target="problema" id="729" weight="3" />
-      <edge source="vivienda" target="sociales" id="730" weight="5" />
-      <edge source="regional" target="celebrado" id="731" weight="14" />
-      <edge source="regional" target="director" id="732" weight="7" />
-      <edge source="regional" target="foro" id="733" weight="12" />
-      <edge source="regional" target="garriga" id="734" weight="4" />
-      <edge source="regional" target="general" id="735" weight="4" />
-      <edge source="regional" target="ignacio" id="736" weight="6" />
-      <edge source="regional" target="jose" id="737" weight="6" />
-      <edge source="regional" target="madrid" id="738" weight="12" />
-      <edge source="regional" target="martin" id="739" weight="4" />
-      <edge source="regional" target="participo" id="740" weight="14" />
-      <edge source="regional" target="publica" id="741" weight="4" />
-      <edge source="regional" target="vox" id="742" weight="5" />
-      <edge source="garriga" target="extremadura" id="743" weight="3" />
-      <edge source="garriga" target="foro" id="744" weight="3" />
-      <edge source="garriga" target="general" id="745" weight="4" />
-      <edge source="garriga" target="ignacio" id="746" weight="22" />
-      <edge source="invasion" target="migratoria" id="747" weight="11" />
-      <edge source="invasion" target="traicion" id="748" weight="4" />
-      <edge source="mafia" target="29n" id="749" weight="5" />
-      <edge source="mafia" target="criminal" id="750" weight="5" />
-      <edge source="mafia" target="movilizacion" id="751" weight="4" />
-      <edge source="mafia" target="personas" id="752" weight="4" />
-      <edge source="mafia" target="poder" id="753" weight="3" />
-      <edge source="ignacio" target="extremadura" id="754" weight="3" />
-      <edge source="ignacio" target="general" id="755" weight="6" />
-      <edge source="jose" target="figaredo" id="756" weight="9" />
-      <edge source="jose" target="maria" id="757" weight="15" />
-      <edge source="estado" target="bienestar" id="758" weight="12" />
-      <edge source="estado" target="economico" id="759" weight="10" />
-      <edge source="estado" target="impacto" id="760" weight="11" />
-      <edge source="estado" target="negativo" id="761" weight="11" />
-      <edge source="estado" target="presentacion" id="762" weight="9" />
-      <edge source="madrid" target="celebrado" id="763" weight="8" />
-      <edge source="madrid" target="foro" id="764" weight="12" />
-      <edge source="madrid" target="jorge" id="765" weight="4" />
-      <edge source="madrid" target="participo" id="766" weight="7" />
-      <edge source="personas" target="frente" id="767" weight="3" />
-      <edge source="personas" target="fuera" id="768" weight="8" />
-      <edge source="personas" target="movilizacion" id="769" weight="5" />
-      <edge source="personas" target="somos" id="770" weight="3" />
-      <edge source="vota" target="29n" id="771" weight="3" />
-      <edge source="congreso" target="#espana" id="772" weight="7" />
-      <edge source="congreso" target="diputados" id="773" weight="14" />
-      <edge source="congreso" target="impuestos" id="774" weight="3" />
-      <edge source="congreso" target="intervencion" id="775" weight="11" />
-      <edge source="congreso" target="libertad" id="776" weight="3" />
-      <edge source="entrevista" target="completa" id="777" weight="10" />
-      <edge source="entrevista" target="ley" id="778" weight="3" />
-      <edge source="entrevista" target="portavoz" id="779" weight="3" />
-      <edge source="voto" target="alternativa" id="780" weight="4" />
-      <edge source="voto" target="electoral" id="781" weight="4" />
-      <edge source="voto" target="feijoo" id="782" weight="3" />
-      <edge source="voto" target="migratoria" id="783" weight="3" />
-      <edge source="voto" target="votar" id="784" weight="4" />
-      <edge source="fuera" target="mejor" id="785" weight="3" />
-      <edge source="fuera" target="movilizacion" id="786" weight="3" />
-      <edge source="maria" target="desregulacion" id="787" weight="4" />
-      <edge source="maria" target="figaredo" id="788" weight="9" />
-      <edge source="votar" target="movilizacion" id="789" weight="4" />
-      <edge source="electoral" target="ley" id="790" weight="4" />
-      <edge source="ley" target="completa" id="791" weight="3" />
-      <edge source="ley" target="denuncia" id="792" weight="3" />
-      <edge source="movilizacion" target="masiva" id="793" weight="7" />
-      <edge source="alternativa" target="crecimiento" id="794" weight="7" />
-      <edge source="desregulacion" target="crecimiento" id="795" weight="4" />
-      <edge source="desregulacion" target="economico" id="796" weight="4" />
-      <edge source="desregulacion" target="extremadura" id="797" weight="3" />
-      <edge source="desregulacion" target="figaredo" id="798" weight="4" />
-      <edge source="desregulacion" target="impuestos" id="799" weight="3" />
-      <edge source="desregulacion" target="remigracion" id="800" weight="7" />
-      <edge source="intervencion" target="#espana" id="801" weight="9" />
-      <edge source="intervencion" target="debate" id="802" weight="4" />
-      <edge source="intervencion" target="diputados" id="803" weight="11" />
-      <edge source="intervencion" target="frente" id="804" weight="3" />
-      <edge source="intervencion" target="impuestos" id="805" weight="3" />
-      <edge source="jorge" target="director" id="806" weight="4" />
-      <edge source="jorge" target="frias" id="807" weight="14" />
-      <edge source="jorge" target="martin" id="808" weight="14" />
-      <edge source="jorge" target="vox" id="809" weight="4" />
-      <edge source="presentacion" target="bienestar" id="810" weight="10" />
-      <edge source="presentacion" target="economico" id="811" weight="8" />
-      <edge source="presentacion" target="impacto" id="812" weight="10" />
-      <edge source="presentacion" target="negativo" id="813" weight="9" />
-      <edge source="denuncia" target="#espana" id="814" weight="5" />
-      <edge source="denuncia" target="defender" id="815" weight="3" />
-      <edge source="denuncia" target="frente" id="816" weight="3" />
-      <edge source="economico" target="bienestar" id="817" weight="10" />
-      <edge source="economico" target="crecimiento" id="818" weight="4" />
-      <edge source="economico" target="extremadura" id="819" weight="4" />
-      <edge source="economico" target="impacto" id="820" weight="12" />
-      <edge source="economico" target="impuestos" id="821" weight="3" />
-      <edge source="economico" target="negativo" id="822" weight="10" />
-      <edge source="economico" target="vox" id="823" weight="5" />
-      <edge source="libertad" target="defender" id="824" weight="3" />
-      <edge source="libertad" target="director" id="825" weight="3" />
-      <edge source="tenemos" target="decir" id="826" weight="3" />
-      <edge source="verdad" target="decir" id="827" weight="3" />
-      <edge source="vox" target="celebrado" id="828" weight="5" />
-      <edge source="vox" target="director" id="829" weight="6" />
-      <edge source="vox" target="frias" id="830" weight="4" />
-      <edge source="vox" target="gavira" id="831" weight="3" />
-      <edge source="vox" target="general" id="832" weight="4" />
-      <edge source="vox" target="impacto" id="833" weight="4" />
-      <edge source="vox" target="manuel" id="834" weight="3" />
-      <edge source="vox" target="martin" id="835" weight="4" />
-      <edge source="candidato" target="declaraciones" id="836" weight="3" />
-      <edge source="candidato" target="gavira" id="837" weight="3" />
-      <edge source="candidato" target="manuel" id="838" weight="4" />
-      <edge source="celebrado" target="foro" id="839" weight="7" />
-      <edge source="celebrado" target="frias" id="840" weight="3" />
-      <edge source="celebrado" target="participo" id="841" weight="14" />
-      <edge source="crecimiento" target="impuestos" id="842" weight="3" />
-      <edge source="extremadura" target="decir" id="843" weight="4" />
-      <edge source="peor" target="llegado" id="844" weight="9" />
-      <edge source="ayudas" target="andaluces" id="845" weight="3" />
-      <edge source="ayudas" target="nadie" id="846" weight="3" />
-      <edge source="ayudas" target="sociales" id="847" weight="9" />
-      <edge source="bienestar" target="impacto" id="848" weight="11" />
-      <edge source="bienestar" target="negativo" id="849" weight="11" />
-      <edge source="criminal" target="politicas" id="850" weight="3" />
-      <edge source="criminal" target="unico" id="851" weight="3" />
-      <edge source="deja" target="claro" id="852" weight="3" />
-      <edge source="diputados" target="#espana" id="853" weight="7" />
-      <edge source="diputados" target="impuestos" id="854" weight="3" />
-      <edge source="impacto" target="manuel" id="855" weight="3" />
-      <edge source="impacto" target="negativo" id="856" weight="11" />
-      <edge source="impacto" target="papel" id="857" weight="3" />
-      <edge source="martin" target="director" id="858" weight="5" />
-      <edge source="martin" target="frias" id="859" weight="14" />
-      <edge source="politicas" target="unico" id="860" weight="4" />
-      <edge source="publica" target="sanidad" id="861" weight="4" />
-      <edge source="frias" target="director" id="862" weight="4" />
-      <edge source="historia" target="papel" id="863" weight="3" />
-      <edge source="papel" target="debate" id="864" weight="4" />
-      <edge source="participo" target="foro" id="865" weight="7" />
-      <edge source="portavoz" target="carlos" id="866" weight="4" />
-      <edge source="portavoz" target="completa" id="867" weight="3" />
-      <edge source="frente" target="#espana" id="868" weight="3" />
-      <edge source="general" target="director" id="869" weight="5" />
-      <edge source="sociales" target="andaluces" id="870" weight="3" />
-      <edge source="#espana" target="defender" id="871" weight="3" />
-      <edge source="gavira" target="manuel" id="872" weight="6" />
+      <edge source="politica" target="historia" id="557" weight="3" />
+      <edge source="politica" target="ofrece" id="558" weight="42" />
+      <edge source="politica" target="papel" id="559" weight="3" />
+      <edge source="politica" target="propuestas" id="560" weight="43" />
+      <edge source="politica" target="situacion" id="561" weight="45" />
+      <edge source="gracias" target="campana" id="562" weight="4" />
+      <edge source="gracias" target="comun" id="563" weight="9" />
+      <edge source="gracias" target="mafia" id="564" weight="3" />
+      <edge source="gracias" target="sentido" id="565" weight="9" />
+      <edge source="gracias" target="vota" id="566" weight="3" />
+      <edge source="declaracion" target="analizar" id="567" weight="42" />
+      <edge source="declaracion" target="castilla" id="568" weight="24" />
+      <edge source="declaracion" target="comunicacion" id="569" weight="42" />
+      <edge source="declaracion" target="ofrece" id="570" weight="43" />
+      <edge source="declaracion" target="propuestas" id="571" weight="42" />
+      <edge source="declaracion" target="situacion" id="572" weight="43" />
+      <edge source="pedro" target="#espana" id="573" weight="8" />
+      <edge source="pedro" target="candidato" id="574" weight="3" />
+      <edge source="pedro" target="corrupcion" id="575" weight="5" />
+      <edge source="pedro" target="declaraciones" id="576" weight="5" />
+      <edge source="pedro" target="denuncia" id="577" weight="5" />
+      <edge source="pedro" target="elecciones" id="578" weight="7" />
+      <edge source="pedro" target="llegado" id="579" weight="6" />
+      <edge source="pedro" target="marruecos" id="580" weight="8" />
+      <edge source="pedro" target="mejor" id="581" weight="3" />
+      <edge source="pedro" target="nadie" id="582" weight="3" />
+      <edge source="pedro" target="peor" id="583" weight="6" />
+      <edge source="pedro" target="politicas" id="584" weight="5" />
+      <edge source="pedro" target="presidente" id="585" weight="9" />
+      <edge source="pedro" target="problema" id="586" weight="4" />
+      <edge source="pedro" target="responde" id="587" weight="3" />
+      <edge source="pedro" target="unico" id="588" weight="4" />
+      <edge source="andalucia" target="andaluces" id="589" weight="3" />
+      <edge source="andalucia" target="crecimiento" id="590" weight="3" />
+      <edge source="andalucia" target="gavira" id="591" weight="4" />
+      <edge source="andalucia" target="manuel" id="592" weight="4" />
+      <edge source="andalucia" target="quiere" id="593" weight="4" />
+      <edge source="castilla" target="analizar" id="594" weight="23" />
+      <edge source="castilla" target="comunicacion" id="595" weight="23" />
+      <edge source="castilla" target="discurso" id="596" weight="4" />
+      <edge source="castilla" target="leon" id="597" weight="51" />
+      <edge source="leon" target="analizar" id="598" weight="19" />
+      <edge source="leon" target="comunicacion" id="599" weight="19" />
+      <edge source="leon" target="discurso" id="600" weight="6" />
+      <edge source="leon" target="proyecto" id="601" weight="20" />
+      <edge source="prioridad" target="ayudas" id="602" weight="6" />
+      <edge source="prioridad" target="comun" id="603" weight="9" />
+      <edge source="prioridad" target="debe" id="604" weight="3" />
+      <edge source="prioridad" target="desregulacion" id="605" weight="8" />
+      <edge source="prioridad" target="moreno" id="606" weight="3" />
+      <edge source="prioridad" target="primero" id="607" weight="6" />
+      <edge source="prioridad" target="queremos" id="608" weight="3" />
+      <edge source="prioridad" target="remigracion" id="609" weight="7" />
+      <edge source="prioridad" target="responde" id="610" weight="3" />
+      <edge source="prioridad" target="sentido" id="611" weight="9" />
+      <edge source="prioridad" target="sociales" id="612" weight="4" />
+      <edge source="situacion" target="analizar" id="613" weight="44" />
+      <edge source="situacion" target="comunicacion" id="614" weight="42" />
+      <edge source="situacion" target="propuestas" id="615" weight="43" />
+      <edge source="sentido" target="comun" id="616" weight="49" />
+      <edge source="sentido" target="vota" id="617" weight="16" />
+      <edge source="sentido" target="voto" id="618" weight="7" />
+      <edge source="comun" target="#29n" id="619" weight="4" />
+      <edge source="comun" target="alternativa" id="620" weight="4" />
+      <edge source="comun" target="campana" id="621" weight="7" />
+      <edge source="comun" target="electoral" id="622" weight="3" />
+      <edge source="comun" target="personas" id="623" weight="5" />
+      <edge source="comun" target="recuperar" id="624" weight="3" />
+      <edge source="comun" target="vota" id="625" weight="15" />
+      <edge source="comun" target="voto" id="626" weight="7" />
+      <edge source="elecciones" target="#29n" id="627" weight="7" />
+      <edge source="elecciones" target="29n" id="628" weight="5" />
+      <edge source="elecciones" target="candidato" id="629" weight="3" />
+      <edge source="elecciones" target="claro" id="630" weight="3" />
+      <edge source="elecciones" target="declaraciones" id="631" weight="3" />
+      <edge source="elecciones" target="denuncia" id="632" weight="4" />
+      <edge source="elecciones" target="electoral" id="633" weight="5" />
+      <edge source="elecciones" target="llegado" id="634" weight="3" />
+      <edge source="elecciones" target="partido" id="635" weight="6" />
+      <edge source="elecciones" target="peor" id="636" weight="3" />
+      <edge source="elecciones" target="poder" id="637" weight="3" />
+      <edge source="elecciones" target="prensa" id="638" weight="3" />
+      <edge source="elecciones" target="psoe" id="639" weight="4" />
+      <edge source="elecciones" target="quiere" id="640" weight="4" />
+      <edge source="elecciones" target="unico" id="641" weight="3" />
+      <edge source="elecciones" target="voto" id="642" weight="4" />
+      <edge source="comunicacion" target="analizar" id="643" weight="42" />
+      <edge source="comunicacion" target="ofrece" id="644" weight="42" />
+      <edge source="comunicacion" target="propuestas" id="645" weight="42" />
+      <edge source="presidente" target="#espana" id="646" weight="8" />
+      <edge source="presidente" target="celebrado" id="647" weight="7" />
+      <edge source="presidente" target="chile" id="648" weight="10" />
+      <edge source="presidente" target="congreso" id="649" weight="9" />
+      <edge source="presidente" target="diputados" id="650" weight="8" />
+      <edge source="presidente" target="encuentro" id="651" weight="11" />
+      <edge source="presidente" target="entrevista" id="652" weight="5" />
+      <edge source="presidente" target="intervencion" id="653" weight="11" />
+      <edge source="presidente" target="libertad" id="654" weight="4" />
+      <edge source="presidente" target="madrid" id="655" weight="5" />
+      <edge source="presidente" target="participo" id="656" weight="6" />
+      <edge source="presidente" target="partido" id="657" weight="4" />
+      <edge source="presidente" target="politicas" id="658" weight="4" />
+      <edge source="presidente" target="regional" id="659" weight="9" />
+      <edge source="propuestas" target="analizar" id="660" weight="42" />
+      <edge source="analizar" target="ofrece" id="661" weight="42" />
+      <edge source="politico" target="nadie" id="662" weight="3" />
+      <edge source="politico" target="participa" id="663" weight="36" />
+      <edge source="politico" target="proyecto" id="664" weight="38" />
+      <edge source="politico" target="reivindicar" id="665" weight="36" />
+      <edge source="psoe" target="alternativa" id="666" weight="3" />
+      <edge source="psoe" target="corrupcion" id="667" weight="7" />
+      <edge source="psoe" target="debe" id="668" weight="3" />
+      <edge source="proyecto" target="garriga" id="669" weight="4" />
+      <edge source="proyecto" target="participa" id="670" weight="36" />
+      <edge source="participa" target="reivindicar" id="671" weight="36" />
+      <edge source="moreno" target="andaluces" id="672" weight="4" />
+      <edge source="moreno" target="ayudas" id="673" weight="3" />
+      <edge source="moreno" target="bonilla" id="674" weight="29" />
+      <edge source="moreno" target="sociales" id="675" weight="3" />
+      <edge source="campana" target="historia" id="676" weight="3" />
+      <edge source="campana" target="vota" id="677" weight="4" />
+      <edge source="campana" target="votar" id="678" weight="6" />
+      <edge source="encuentro" target="celebrado" id="679" weight="15" />
+      <edge source="encuentro" target="chile" id="680" weight="27" />
+      <edge source="encuentro" target="director" id="681" weight="8" />
+      <edge source="encuentro" target="foro" id="682" weight="12" />
+      <edge source="encuentro" target="frias" id="683" weight="4" />
+      <edge source="encuentro" target="garriga" id="684" weight="4" />
+      <edge source="encuentro" target="general" id="685" weight="5" />
+      <edge source="encuentro" target="ignacio" id="686" weight="6" />
+      <edge source="encuentro" target="jorge" id="687" weight="4" />
+      <edge source="encuentro" target="jose" id="688" weight="8" />
+      <edge source="encuentro" target="libertad" id="689" weight="4" />
+      <edge source="encuentro" target="madrid" id="690" weight="13" />
+      <edge source="encuentro" target="maria" id="691" weight="5" />
+      <edge source="encuentro" target="martin" id="692" weight="5" />
+      <edge source="encuentro" target="participo" id="693" weight="14" />
+      <edge source="encuentro" target="publica" id="694" weight="5" />
+      <edge source="encuentro" target="regional" id="695" weight="26" />
+      <edge source="encuentro" target="vox" id="696" weight="7" />
+      <edge source="marruecos" target="candidato" id="697" weight="3" />
+      <edge source="marruecos" target="invasion" id="698" weight="4" />
+      <edge source="bonilla" target="andaluces" id="699" weight="3" />
+      <edge source="chile" target="celebrado" id="700" weight="15" />
+      <edge source="chile" target="director" id="701" weight="8" />
+      <edge source="chile" target="foro" id="702" weight="12" />
+      <edge source="chile" target="frias" id="703" weight="5" />
+      <edge source="chile" target="garriga" id="704" weight="4" />
+      <edge source="chile" target="general" id="705" weight="5" />
+      <edge source="chile" target="ignacio" id="706" weight="6" />
+      <edge source="chile" target="jorge" id="707" weight="5" />
+      <edge source="chile" target="jose" id="708" weight="7" />
+      <edge source="chile" target="libertad" id="709" weight="3" />
+      <edge source="chile" target="madrid" id="710" weight="13" />
+      <edge source="chile" target="maria" id="711" weight="4" />
+      <edge source="chile" target="martin" id="712" weight="6" />
+      <edge source="chile" target="participo" id="713" weight="14" />
+      <edge source="chile" target="publica" id="714" weight="5" />
+      <edge source="chile" target="regional" id="715" weight="26" />
+      <edge source="chile" target="vox" id="716" weight="6" />
+      <edge source="corrupcion" target="#espana" id="717" weight="4" />
+      <edge source="corrupcion" target="denuncia" id="718" weight="4" />
+      <edge source="corrupcion" target="llegado" id="719" weight="3" />
+      <edge source="corrupcion" target="peor" id="720" weight="3" />
+      <edge source="inmigracion" target="bienestar" id="721" weight="11" />
+      <edge source="inmigracion" target="claro" id="722" weight="3" />
+      <edge source="inmigracion" target="debate" id="723" weight="3" />
+      <edge source="inmigracion" target="economico" id="724" weight="10" />
+      <edge source="inmigracion" target="estado" id="725" weight="11" />
+      <edge source="inmigracion" target="impacto" id="726" weight="11" />
+      <edge source="inmigracion" target="masiva" id="727" weight="4" />
+      <edge source="inmigracion" target="portavoz" id="728" weight="3" />
+      <edge source="inmigracion" target="presentacion" id="729" weight="9" />
+      <edge source="inmigracion" target="recuperar" id="730" weight="3" />
+      <edge source="inmigracion" target="sanidad" id="731" weight="3" />
+      <edge source="partido" target="#29n" id="732" weight="3" />
+      <edge source="vivienda" target="ayudas" id="733" weight="8" />
+      <edge source="vivienda" target="carlos" id="734" weight="7" />
+      <edge source="vivienda" target="habla" id="735" weight="4" />
+      <edge source="vivienda" target="manuel" id="736" weight="3" />
+      <edge source="vivienda" target="portavoz" id="737" weight="4" />
+      <edge source="vivienda" target="problema" id="738" weight="3" />
+      <edge source="vivienda" target="sociales" id="739" weight="5" />
+      <edge source="regional" target="celebrado" id="740" weight="14" />
+      <edge source="regional" target="director" id="741" weight="7" />
+      <edge source="regional" target="foro" id="742" weight="12" />
+      <edge source="regional" target="general" id="743" weight="4" />
+      <edge source="regional" target="ignacio" id="744" weight="6" />
+      <edge source="regional" target="jose" id="745" weight="6" />
+      <edge source="regional" target="madrid" id="746" weight="12" />
+      <edge source="regional" target="martin" id="747" weight="4" />
+      <edge source="regional" target="participo" id="748" weight="14" />
+      <edge source="regional" target="publica" id="749" weight="4" />
+      <edge source="regional" target="vox" id="750" weight="5" />
+      <edge source="garriga" target="extremadura" id="751" weight="3" />
+      <edge source="garriga" target="foro" id="752" weight="3" />
+      <edge source="garriga" target="general" id="753" weight="4" />
+      <edge source="garriga" target="ignacio" id="754" weight="22" />
+      <edge source="garriga" target="prensa" id="755" weight="4" />
+      <edge source="invasion" target="migratoria" id="756" weight="11" />
+      <edge source="invasion" target="traicion" id="757" weight="4" />
+      <edge source="mafia" target="29n" id="758" weight="5" />
+      <edge source="mafia" target="criminal" id="759" weight="5" />
+      <edge source="mafia" target="movilizacion" id="760" weight="4" />
+      <edge source="mafia" target="personas" id="761" weight="4" />
+      <edge source="mafia" target="poder" id="762" weight="3" />
+      <edge source="ignacio" target="extremadura" id="763" weight="3" />
+      <edge source="ignacio" target="general" id="764" weight="6" />
+      <edge source="ignacio" target="prensa" id="765" weight="4" />
+      <edge source="jose" target="figaredo" id="766" weight="9" />
+      <edge source="jose" target="maria" id="767" weight="15" />
+      <edge source="estado" target="bienestar" id="768" weight="12" />
+      <edge source="estado" target="economico" id="769" weight="10" />
+      <edge source="estado" target="impacto" id="770" weight="11" />
+      <edge source="estado" target="presentacion" id="771" weight="9" />
+      <edge source="madrid" target="celebrado" id="772" weight="8" />
+      <edge source="madrid" target="foro" id="773" weight="12" />
+      <edge source="madrid" target="jorge" id="774" weight="4" />
+      <edge source="madrid" target="participo" id="775" weight="7" />
+      <edge source="personas" target="frente" id="776" weight="3" />
+      <edge source="personas" target="fuera" id="777" weight="8" />
+      <edge source="personas" target="movilizacion" id="778" weight="5" />
+      <edge source="personas" target="somos" id="779" weight="3" />
+      <edge source="vota" target="29n" id="780" weight="3" />
+      <edge source="congreso" target="#espana" id="781" weight="7" />
+      <edge source="congreso" target="diputados" id="782" weight="14" />
+      <edge source="congreso" target="impuestos" id="783" weight="3" />
+      <edge source="congreso" target="intervencion" id="784" weight="11" />
+      <edge source="congreso" target="libertad" id="785" weight="3" />
+      <edge source="entrevista" target="completa" id="786" weight="10" />
+      <edge source="entrevista" target="ley" id="787" weight="3" />
+      <edge source="entrevista" target="portavoz" id="788" weight="3" />
+      <edge source="fuera" target="mejor" id="789" weight="3" />
+      <edge source="fuera" target="movilizacion" id="790" weight="3" />
+      <edge source="votar" target="movilizacion" id="791" weight="5" />
+      <edge source="votar" target="voto" id="792" weight="4" />
+      <edge source="voto" target="alternativa" id="793" weight="4" />
+      <edge source="voto" target="electoral" id="794" weight="4" />
+      <edge source="voto" target="feijoo" id="795" weight="3" />
+      <edge source="voto" target="migratoria" id="796" weight="3" />
+      <edge source="maria" target="desregulacion" id="797" weight="4" />
+      <edge source="maria" target="figaredo" id="798" weight="9" />
+      <edge source="movilizacion" target="masiva" id="799" weight="8" />
+      <edge source="electoral" target="ley" id="800" weight="4" />
+      <edge source="ley" target="completa" id="801" weight="3" />
+      <edge source="ley" target="denuncia" id="802" weight="3" />
+      <edge source="#29n" target="masiva" id="803" weight="4" />
+      <edge source="alternativa" target="crecimiento" id="804" weight="7" />
+      <edge source="desregulacion" target="crecimiento" id="805" weight="4" />
+      <edge source="desregulacion" target="economico" id="806" weight="4" />
+      <edge source="desregulacion" target="extremadura" id="807" weight="3" />
+      <edge source="desregulacion" target="figaredo" id="808" weight="4" />
+      <edge source="desregulacion" target="impuestos" id="809" weight="3" />
+      <edge source="desregulacion" target="remigracion" id="810" weight="7" />
+      <edge source="intervencion" target="#espana" id="811" weight="9" />
+      <edge source="intervencion" target="debate" id="812" weight="4" />
+      <edge source="intervencion" target="diputados" id="813" weight="11" />
+      <edge source="intervencion" target="frente" id="814" weight="3" />
+      <edge source="intervencion" target="impuestos" id="815" weight="3" />
+      <edge source="jorge" target="director" id="816" weight="4" />
+      <edge source="jorge" target="frias" id="817" weight="14" />
+      <edge source="jorge" target="martin" id="818" weight="14" />
+      <edge source="jorge" target="vox" id="819" weight="4" />
+      <edge source="presentacion" target="bienestar" id="820" weight="10" />
+      <edge source="presentacion" target="economico" id="821" weight="8" />
+      <edge source="presentacion" target="impacto" id="822" weight="10" />
+      <edge source="denuncia" target="#espana" id="823" weight="5" />
+      <edge source="denuncia" target="defender" id="824" weight="3" />
+      <edge source="denuncia" target="frente" id="825" weight="3" />
+      <edge source="economico" target="bienestar" id="826" weight="10" />
+      <edge source="economico" target="crecimiento" id="827" weight="4" />
+      <edge source="economico" target="extremadura" id="828" weight="4" />
+      <edge source="economico" target="impacto" id="829" weight="12" />
+      <edge source="economico" target="impuestos" id="830" weight="3" />
+      <edge source="economico" target="vox" id="831" weight="5" />
+      <edge source="libertad" target="defender" id="832" weight="3" />
+      <edge source="libertad" target="director" id="833" weight="3" />
+      <edge source="tenemos" target="decir" id="834" weight="3" />
+      <edge source="verdad" target="decir" id="835" weight="3" />
+      <edge source="vox" target="celebrado" id="836" weight="5" />
+      <edge source="vox" target="director" id="837" weight="6" />
+      <edge source="vox" target="frias" id="838" weight="4" />
+      <edge source="vox" target="gavira" id="839" weight="3" />
+      <edge source="vox" target="general" id="840" weight="4" />
+      <edge source="vox" target="impacto" id="841" weight="4" />
+      <edge source="vox" target="manuel" id="842" weight="3" />
+      <edge source="vox" target="martin" id="843" weight="4" />
+      <edge source="candidato" target="declaraciones" id="844" weight="3" />
+      <edge source="candidato" target="gavira" id="845" weight="3" />
+      <edge source="candidato" target="manuel" id="846" weight="4" />
+      <edge source="celebrado" target="foro" id="847" weight="7" />
+      <edge source="celebrado" target="frias" id="848" weight="3" />
+      <edge source="celebrado" target="participo" id="849" weight="14" />
+      <edge source="crecimiento" target="impuestos" id="850" weight="3" />
+      <edge source="extremadura" target="decir" id="851" weight="4" />
+      <edge source="peor" target="llegado" id="852" weight="9" />
+      <edge source="ayudas" target="andaluces" id="853" weight="3" />
+      <edge source="ayudas" target="nadie" id="854" weight="3" />
+      <edge source="ayudas" target="sociales" id="855" weight="9" />
+      <edge source="bienestar" target="impacto" id="856" weight="11" />
+      <edge source="criminal" target="politicas" id="857" weight="3" />
+      <edge source="criminal" target="unico" id="858" weight="3" />
+      <edge source="deja" target="claro" id="859" weight="3" />
+      <edge source="diputados" target="#espana" id="860" weight="7" />
+      <edge source="diputados" target="impuestos" id="861" weight="3" />
+      <edge source="historia" target="papel" id="862" weight="3" />
+      <edge source="impacto" target="manuel" id="863" weight="3" />
+      <edge source="impacto" target="papel" id="864" weight="3" />
+      <edge source="martin" target="director" id="865" weight="5" />
+      <edge source="martin" target="frias" id="866" weight="14" />
+      <edge source="politicas" target="unico" id="867" weight="4" />
+      <edge source="publica" target="sanidad" id="868" weight="4" />
+      <edge source="frias" target="director" id="869" weight="4" />
+      <edge source="papel" target="debate" id="870" weight="4" />
+      <edge source="participo" target="foro" id="871" weight="7" />
+      <edge source="portavoz" target="carlos" id="872" weight="4" />
+      <edge source="portavoz" target="completa" id="873" weight="3" />
+      <edge source="frente" target="#espana" id="874" weight="3" />
+      <edge source="general" target="director" id="875" weight="5" />
+      <edge source="sociales" target="andaluces" id="876" weight="3" />
+      <edge source="#espana" target="defender" id="877" weight="3" />
+      <edge source="gavira" target="manuel" id="878" weight="6" />
     </edges>
   </graph>
 </gexf>
