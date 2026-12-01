@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "gerado_em_utc": "2026-11-30T16:17:16Z",
+ "gerado_em_utc": "2026-12-01T23:16:26Z",
  "fonte": "Telegram · prévia pública na web (t.me/s)",
  "nota": "Só canais públicos, lidos pela prévia que o próprio Telegram publica na web (t.me/s), sem login. Grupos e conversas privadas não são lidos. O Telegram informa o número de inscritos, mas não o total de mensagens de um canal; as visualizações são as exibidas na prévia no momento da leitura.",
  "desde": "2026-02-16",
@@ -11,8 +11,8 @@
    "canal": "VOXtelegram",
    "url": "https://t.me/VOXtelegram",
    "nome_exibido": "VOX España 🇪🇸",
-   "inscritos": 971,
-   "inscritos_exibido": "971",
+   "inscritos": 990,
+   "inscritos_exibido": "990",
    "universo_mensagens": null,
    "universo_nota": "⛔ o Telegram não informa o total de mensagens do canal",
    "maior_numero_de_mensagem": 1,
@@ -119,28 +119,28 @@
      "url": "https://t.me/fdisenso/1217",
      "publicado_em": "2026-10-30T14:32:39Z",
      "texto": "🔥 \"Según los datos facilitados por el director general de la Policía, de los 133 detenidos en los disturbios en Barcelona, 85 son menores y un 32 % extranjeros. Y es un secreto a voces la importante presencia de jóvenes de origen magrebí.\"\n\n🖊️ Manuel Medeiros analiza en un nuevo artículo los disturb",
-     "visualizacoes": 440,
+     "visualizacoes": 449,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1216",
      "publicado_em": "2026-10-29T16:11:16Z",
      "texto": "📢 \"Quienes viajamos en tren sabemos muy bien cuáles son las causas: el abandono y la desidia de un Gobierno y un ministro que han desatendido sus responsabilidades, los transportes, todo porque su prioridad es Twitter y la bronca «matonista».\"\n\n🖊️Nuevo artículo de Aquilino Cayuela:\n\nhttps://fundacio",
-     "visualizacoes": 445,
+     "visualizacoes": 453,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1215",
      "publicado_em": "2026-10-27T17:28:12Z",
      "texto": "🇪🇸📉 \"En España, el 25,7 % de la población, unos 12,6 millones de personas, vive en riesgo de pobreza o exclusión social. Es la quinta tasa más alta de la UE, cuya media es del 20,9 %. Y el 36,4 % no puede afrontar un gasto imprevisto.\"\n\n🖊️ Eduardo Arriero aborda el mito esgrimido por el PSOE y Sánch",
-     "visualizacoes": 444,
+     "visualizacoes": 447,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1214",
      "publicado_em": "2026-10-22T13:20:36Z",
      "texto": "🔥 \"Una de las evidencias de los disturbios en Francia, de las no-go zones en Europa, de la invasión de Ceuta, o de la implantación de mafias basadas en clanes (de sirios, afganos, pakistaníes o africanos) es la relación entre las sociedades multiculturales y la violencia\".\n\n🖊️ Pedro Fernández Barbad",
-     "visualizacoes": 557,
+     "visualizacoes": 558,
      "tipo": "texto"
     },
     {

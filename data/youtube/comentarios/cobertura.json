@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "gerado_em_utc": "2026-11-30T16:17:30Z",
+ "gerado_em_utc": "2026-12-01T23:16:39Z",
  "fonte": "YouTube Data API v3 (commentThreads.list e comments.list)",
  "nota": "Comentários e respostas dos vídeos do acervo, lidos por inteiro pela API oficial do YouTube (todas as páginas de cada vídeo), sem custo. O universo é a soma do contador de comentários que o YouTube informa em cada vídeo; o lido pode ser menor porque o contador inclui comentários retidos ou apagados que a API não entrega. Leitura 'completa' quer dizer que a paginação de todos os vídeos chegou ao fim, não que os números coincidem. Texto e autor ficam só no repositório privado; aqui há apenas contagens.",
  "universo_fonte": "soma do contador de comentários de cada vídeo (YouTube Data API, videos.list → statistics.commentCount; inclui respostas)",
@@ -78,12 +78,12 @@
    "nome": "Vox",
    "videos": 1303,
    "videos_com_contador": 1303,
-   "universo_comentarios": 241511,
+   "universo_comentarios": 244825,
    "videos_lidos_por_inteiro": 1303,
    "videos_com_comentarios_desativados": 0,
-   "comentarios_lidos": 236269,
-   "dos_quais_respostas": 37026,
-   "autores_distintos": 47101,
+   "comentarios_lidos": 238936,
+   "dos_quais_respostas": 37386,
+   "autores_distintos": 48415,
    "por_mes": {
     "2026-02": 10508,
     "2026-03": 18284,
@@ -94,14 +94,15 @@
     "2026-08": 10681,
     "2026-09": 21800,
     "2026-10": 43356,
-    "2026-11": 67493
+    "2026-11": 68504,
+    "2026-12": 1656
    },
    "erros": {},
    "cobertura": "completa: todas as páginas de todos os vídeos foram lidas até o fim"
   }
  },
- "chamadas_nesta_execucao": 295,
- "comentarios_novos_nesta_execucao": 3014,
- "comentarios_guardados": 240147,
+ "chamadas_nesta_execucao": 337,
+ "comentarios_novos_nesta_execucao": 2667,
+ "comentarios_guardados": 242814,
  "status": "ok"
 }
