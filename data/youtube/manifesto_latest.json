@@ -1,5 +1,5 @@
 {
- "run_started_utc": "2026-12-01T23:16:05Z",
+ "run_started_utc": "2026-12-03T04:24:10Z",
  "rede": "youtube",
  "ferramenta": "YouTube Data API v3 (channels, playlistItems, videos)",
  "modo": "carga",
@@ -42,15 +42,15 @@
    "universo": {
     "posts_total_plataforma": 6367,
     "posts_total_nota": "videoCount: vídeos públicos de toda a vida do canal",
-    "seguidores": 686000,
+    "seguidores": 688000,
     "nome_exibido": "VOX España",
     "canal_id": "UCRvpumrJs0qY1xLzeU0Ss1Q",
     "posts_no_periodo_plataforma": null,
     "posts_no_periodo_nota": "⛔ o YouTube não informa o total por período; a lista de envios lida até a data inicial cobre o período"
    },
    "itens": 1400,
-   "posts_do_perfil": 1302,
-   "lidos_no_periodo": 1302,
+   "posts_do_perfil": 1252,
+   "lidos_no_periodo": 1252,
    "novos": 0,
    "indisponiveis": 0,
    "mais_antigo": "2026-02-16T12:16:56Z",
