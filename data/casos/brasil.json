@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "gerado_em_utc": "2026-12-01T23:17:32Z",
+ "gerado_em_utc": "2026-12-03T04:25:30Z",
  "titulo": "Brasil, Lula e a família Bolsonaro nas fontes do Atlas",
  "periodo": {
   "desde": "2026-02-16",
@@ -19,48 +19,48 @@
    "lidos": 2515,
    "citam": 4,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-01T23:17:32Z"
+   "lido_em": "2026-12-03T04:25:30Z"
   },
   "x": {
    "rotulo": "X · publicações",
    "lidos": 3887,
    "citam": 15,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-01T23:17:32Z"
+   "lido_em": "2026-12-03T04:25:30Z"
   },
   "facebook": {
    "rotulo": "Facebook · publicações",
    "lidos": 823,
    "citam": 4,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-01T23:17:32Z"
+   "lido_em": "2026-12-03T04:25:30Z"
   },
   "youtube": {
    "rotulo": "YouTube · publicações",
    "lidos": 1451,
    "citam": 0,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-01T23:17:32Z"
+   "lido_em": "2026-12-03T04:25:30Z"
   },
   "telegram": {
    "rotulo": "Telegram · publicações",
    "lidos": 138,
    "citam": 2,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-01T23:17:32Z"
+   "lido_em": "2026-12-03T04:25:30Z"
   },
   "sites": {
    "rotulo": "Sites oficiais · artigos",
    "lidos": 159,
    "citam": 14,
-   "lido_em": "2026-12-01T23:17:32Z",
+   "lido_em": "2026-12-03T04:25:30Z",
    "universo_nota": "artigos do período; 159 lidos no texto integral, 0 só pelo título"
   },
   "comentarios_youtube": {
    "rotulo": "YouTube · comentários do público",
-   "lidos": 242814,
-   "citam": 321,
-   "lido_em": "2026-12-01T23:17:32Z",
+   "lidos": 243963,
+   "citam": 323,
+   "lido_em": "2026-12-03T04:25:30Z",
    "universo_nota": "todos os comentários e respostas dos vídeos do acervo; texto e autor só no repositório privado"
   }
  },
@@ -91,8 +91,8 @@
     "citam": 0
    },
    "comentarios_youtube": {
-    "lidos": 238936,
-    "citam": 317
+    "lidos": 240085,
+    "citam": 319
    }
   },
   "martin-frias": {
@@ -245,7 +245,7 @@
    "comentarios_youtube": 176
   },
   "2026-12": {
-   "comentarios_youtube": 1
+   "comentarios_youtube": 3
   }
  },
  "por_grupo": {
@@ -255,14 +255,14 @@
    "facebook": 4,
    "telegram": 2,
    "sites": 13,
-   "comentarios_youtube": 219
+   "comentarios_youtube": 221
   },
   "bolsonaro": {
    "instagram": 3,
    "x": 8,
    "facebook": 1,
    "sites": 3,
-   "comentarios_youtube": 50
+   "comentarios_youtube": 51
   },
   "flavio": {
    "instagram": 1,
