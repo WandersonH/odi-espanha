@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stage": "coleta-trends",
-  "run_started_utc": "2026-12-02T06:57:44Z",
+  "run_started_utc": "2026-12-03T11:39:31Z",
   "config": {
     "nota": "Google Trends, Espanha. Os valores vão de 0 a 100 e são relativos DENTRO de cada consulta: não são número de buscas e não se comparam entre consultas. Cada consulta é uma amostra do Google; repetir a mesma consulta pode dar valores um pouco diferentes. 'Vox' como termo de busca é ambíguo (a palavra existe fora da política): por isso há também o grupo de tópicos, em que o Google reúne as buscas sobre a entidade.",
     "geo": "ES",
@@ -145,7 +145,7 @@
       "geo": "ES",
       "serie_pontos": 169,
       "uf_linhas": 19,
-      "relacionados_linhas": 19,
+      "relacionados_linhas": 41,
       "status": "ok"
     },
     {
@@ -200,11 +200,11 @@
         }
       ],
       "periodo": "eleitoral",
-      "janela_trends": "2026-02-16 2026-12-02",
+      "janela_trends": "2026-02-16 2026-12-03",
       "geo": "ES",
       "serie_pontos": 42,
       "uf_linhas": 19,
-      "relacionados_linhas": 1,
+      "relacionados_linhas": 21,
       "status": "ok"
     },
     {
@@ -289,9 +289,8 @@
       "periodo": "today 3-m",
       "janela_trends": "today 3-m",
       "geo": "ES",
-      "serie_pontos": 92,
-      "uf_linhas": 19,
-      "status": "ok"
+      "status": "erro",
+      "error": "HTTPError: HTTP Error 429: unknown"
     },
     {
       "grupo": "atores_palavras",
@@ -330,7 +329,7 @@
         }
       ],
       "periodo": "eleitoral",
-      "janela_trends": "2026-02-16 2026-12-02",
+      "janela_trends": "2026-02-16 2026-12-03",
       "geo": "ES",
       "serie_pontos": 42,
       "uf_linhas": 19,
@@ -363,7 +362,7 @@
       "periodo": "now 7-d",
       "janela_trends": "now 7-d",
       "geo": "ES",
-      "serie_pontos": 168,
+      "serie_pontos": 169,
       "uf_linhas": 19,
       "status": "ok"
     },
@@ -423,15 +422,16 @@
         }
       ],
       "periodo": "eleitoral",
-      "janela_trends": "2026-02-16 2026-12-02",
+      "janela_trends": "2026-02-16 2026-12-03",
       "geo": "ES",
-      "status": "erro",
-      "error": "HTTPError: HTTP Error 429: unknown"
+      "serie_pontos": 42,
+      "uf_linhas": 19,
+      "status": "ok"
     }
   ],
   "blocked": [
-    "pessoas_palavras__eleitoral: HTTPError: HTTP Error 429: unknown"
+    "atores_palavras__today_3-m: HTTPError: HTTP Error 429: unknown"
   ],
-  "run_finished_utc": "2026-12-02T07:01:27Z",
+  "run_finished_utc": "2026-12-03T11:45:12Z",
   "status": "bloqueado"
 }

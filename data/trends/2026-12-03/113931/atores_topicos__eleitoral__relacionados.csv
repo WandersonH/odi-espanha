@@ -1,0 +1,22 @@
+termo;tipo;lista;posicao;texto;tipo_assunto;valor;valor_formatado
+Vox;consultas;principais;1;vox;;100;100
+Vox;consultas;principais;2;pp;;14;14
+Vox;consultas;principais;3;pp vox;;13;13
+Vox;consultas;principais;4;vox programa;;7;7
+Vox;consultas;principais;5;pp y vox;;6;6
+Vox;consultas;principais;6;programa electoral vox;;5;5
+Vox;consultas;principais;7;vox españa;;5;5
+Vox;consultas;principais;8;psoe;;3;3
+Vox;consultas;principais;9;programa de vox;;2;2
+Vox;consultas;principais;10;voz;;2;2
+Vox;consultas;principais;11;abascal vox;;2;2
+Vox;consultas;principais;12;programa electoral pp;;1;1
+Vox;consultas;em_alta;1;programa electoral pp;;500;+500 %
+Vox;consultas;em_alta;2;pp y vox;;200;+200 %
+Vox;consultas;em_alta;3;programa electoral vox;;200;+200 %
+Vox;consultas;em_alta;4;vox programa;;160;+160 %
+Vox;consultas;em_alta;5;pp;;150;+150 %
+Vox;consultas;em_alta;6;pp vox;;140;+140 %
+Vox;consultas;em_alta;7;programa de vox;;100;+100 %
+Vox;consultas;em_alta;8;psoe;;50;+50 %
+Santiago Abascal;consultas;principais;1;vox;;100;100
