@@ -1,6 +1,8 @@
 Source,Target,Weight,Type
+#29n,generales,5,Undirected
 #29n,masiva,4,Undirected
 #espana,defender,3,Undirected
+29n,generales,4,Undirected
 abascal,#29n,12,Undirected
 abascal,#espana,10,Undirected
 abascal,29n,7,Undirected
@@ -48,6 +50,7 @@ abascal,falta,5,Undirected
 abascal,feijoo,10,Undirected
 abascal,frente,6,Undirected
 abascal,fuera,9,Undirected
+abascal,generales,9,Undirected
 abascal,gobierno,26,Undirected
 abascal,gracias,11,Undirected
 abascal,gran,81,Undirected
@@ -139,7 +142,6 @@ analizar,ofrece,42,Undirected
 andalucia,andaluces,3,Undirected
 andalucia,crecimiento,3,Undirected
 andalucia,gavira,4,Undirected
-andalucia,manuel,4,Undirected
 andalucia,quiere,4,Undirected
 ayudas,andaluces,3,Undirected
 ayudas,nadie,3,Undirected
@@ -161,7 +163,6 @@ campana,vota,4,Undirected
 campana,votar,6,Undirected
 candidato,declaraciones,3,Undirected
 candidato,gavira,3,Undirected
-candidato,manuel,4,Undirected
 castilla,analizar,23,Undirected
 castilla,comunicacion,23,Undirected
 castilla,discurso,4,Undirected
@@ -191,7 +192,6 @@ chile,participo,14,Undirected
 chile,publica,5,Undirected
 chile,regional,26,Undirected
 chile,vox,6,Undirected
-comun,#29n,4,Undirected
 comun,alternativa,4,Undirected
 comun,campana,7,Undirected
 comun,electoral,3,Undirected
@@ -239,12 +239,13 @@ economico,impacto,12,Undirected
 economico,impuestos,3,Undirected
 economico,vox,5,Undirected
 elecciones,#29n,7,Undirected
-elecciones,29n,5,Undirected
+elecciones,29n,6,Undirected
 elecciones,candidato,3,Undirected
 elecciones,claro,3,Undirected
 elecciones,declaraciones,3,Undirected
 elecciones,denuncia,4,Undirected
 elecciones,electoral,5,Undirected
+elecciones,generales,11,Undirected
 elecciones,llegado,3,Undirected
 elecciones,partido,6,Undirected
 elecciones,peor,3,Undirected
@@ -308,6 +309,7 @@ espana,figaredo,4,Undirected
 espana,frente,4,Undirected
 espana,fuera,8,Undirected
 espana,garriga,5,Undirected
+espana,generales,4,Undirected
 espana,gente,4,Undirected
 espana,gobierno,15,Undirected
 espana,gracias,10,Undirected
@@ -414,7 +416,6 @@ garriga,foro,3,Undirected
 garriga,general,4,Undirected
 garriga,ignacio,22,Undirected
 garriga,prensa,4,Undirected
-gavira,manuel,6,Undirected
 general,director,5,Undirected
 gobierno,#espana,10,Undirected
 gobierno,alternativa,7,Undirected
@@ -464,7 +465,6 @@ historia,papel,3,Undirected
 ignacio,extremadura,3,Undirected
 ignacio,general,6,Undirected
 ignacio,prensa,4,Undirected
-impacto,manuel,3,Undirected
 impacto,papel,3,Undirected
 inmigracion,bienestar,11,Undirected
 inmigracion,claro,3,Undirected
@@ -537,6 +537,7 @@ nacional,discurso,5,Undirected
 nacional,elecciones,9,Undirected
 nacional,entrevista,6,Undirected
 nacional,espanola,3,Undirected
+nacional,generales,5,Undirected
 nacional,gobierno,13,Undirected
 nacional,ignacio,4,Undirected
 nacional,inmigracion,5,Undirected
@@ -627,6 +628,7 @@ presidente,congreso,9,Undirected
 presidente,diputados,8,Undirected
 presidente,encuentro,11,Undirected
 presidente,entrevista,5,Undirected
+presidente,generales,4,Undirected
 presidente,intervencion,11,Undirected
 presidente,libertad,4,Undirected
 presidente,madrid,5,Undirected
@@ -776,6 +778,7 @@ santiago,frias,4,Undirected
 santiago,fuera,9,Undirected
 santiago,garriga,6,Undirected
 santiago,general,7,Undirected
+santiago,generales,9,Undirected
 santiago,gobierno,23,Undirected
 santiago,gracias,11,Undirected
 santiago,gran,81,Undirected
@@ -859,7 +862,6 @@ verdad,decir,3,Undirected
 vivienda,ayudas,8,Undirected
 vivienda,carlos,7,Undirected
 vivienda,habla,4,Undirected
-vivienda,manuel,3,Undirected
 vivienda,portavoz,4,Undirected
 vivienda,problema,3,Undirected
 vivienda,sociales,5,Undirected
@@ -876,5 +878,4 @@ vox,frias,4,Undirected
 vox,gavira,3,Undirected
 vox,general,4,Undirected
 vox,impacto,4,Undirected
-vox,manuel,3,Undirected
 vox,martin,4,Undirected
