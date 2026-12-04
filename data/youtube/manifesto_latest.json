@@ -1,5 +1,5 @@
 {
- "run_started_utc": "2026-12-03T04:24:10Z",
+ "run_started_utc": "2026-12-04T05:37:38Z",
  "rede": "youtube",
  "ferramenta": "YouTube Data API v3 (channels, playlistItems, videos)",
  "modo": "carga",
@@ -18,7 +18,7 @@
    "universo": {
     "posts_total_plataforma": 87,
     "posts_total_nota": "videoCount: vídeos públicos de toda a vida do canal",
-    "seguidores": 1250,
+    "seguidores": 1260,
     "nome_exibido": "Foro Madrid",
     "canal_id": "UCANexQ2_g7B5QgoSIdsHtCQ",
     "posts_no_periodo_plataforma": null,
@@ -40,7 +40,7 @@
    "perfil": "voxespana",
    "pedido": "lista de envios até a data inicial",
    "universo": {
-    "posts_total_plataforma": 6367,
+    "posts_total_plataforma": 6368,
     "posts_total_nota": "videoCount: vídeos públicos de toda a vida do canal",
     "seguidores": 688000,
     "nome_exibido": "VOX España",
@@ -49,8 +49,8 @@
     "posts_no_periodo_nota": "⛔ o YouTube não informa o total por período; a lista de envios lida até a data inicial cobre o período"
    },
    "itens": 1400,
-   "posts_do_perfil": 1252,
-   "lidos_no_periodo": 1252,
+   "posts_do_perfil": 1302,
+   "lidos_no_periodo": 1302,
    "novos": 0,
    "indisponiveis": 0,
    "mais_antigo": "2026-02-16T12:16:56Z",
@@ -90,7 +90,7 @@
    "universo": {
     "posts_total_plataforma": 208,
     "posts_total_nota": "videoCount: vídeos públicos de toda a vida do canal",
-    "seguidores": 28000,
+    "seguidores": 28100,
     "nome_exibido": "Santiago Abascal ",
     "canal_id": "UCHBQ9tAE9eexY8UM2NhYkXQ",
     "posts_no_periodo_plataforma": null,
