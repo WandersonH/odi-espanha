@@ -1,245 +1,245 @@
 {
- "coletado_em_utc": "2026-12-03T11:45:12Z",
+ "coletado_em_utc": "2026-12-04T18:09:23Z",
  "geo": "ES",
  "fonte": "Google Trends · Em alta agora (RSS público)",
  "nota": "Lista que o Google publica no momento da leitura, na ordem dele. O volume é a faixa aproximada que o Google informa, não uma contagem. Uma leitura por execução; a lista muda ao longo do dia.",
  "itens": [
   {
    "pos": 1,
-   "termo": "alejandro luzón",
-   "trafego_aproximado": "10000+",
-   "publicado_em": "2026-12-03T11:10:00Z",
+   "termo": "rafael nadal",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2026-12-04T18:00:00Z",
    "noticias": [
     {
-     "titulo": "Guillermo García-Panasco, en las quinielas para fiscal general",
-     "fonte": "Canarias7",
-     "url": "https://www.canarias7.es/canarias/gran-canaria/las-palmas-de-gran-canaria/guillermo-garciapanasco-quinielas-fiscal-general-20261202092810-nt.html"
+     "titulo": "Francisco Cerundolo shares what Rafael Nadal did before they walked on court the first time they played at Wimbledon",
+     "fonte": "Tennishead",
+     "url": "https://tennishead.net/francisco-cerundolo-shares-what-rafael-nadal-did-before-they-walked-on-court-the-first-time-they-played-at-wimbledon/"
     },
     {
-     "titulo": "Feijóo se plantea nombrar al instructor del ‘procés’, Pablo Llarena, o al magistrado Antonio Narváez, nuevo fiscal general",
-     "fonte": "Vozpopuli",
-     "url": "https://www.vozpopuli.com/tribunales/feijoo-se-plantea-nombrar-al-instructor-del-proces-pablo-llarena-o-al-magistrado-antonio-narvaez-nuevo-fiscal-general-.html"
+     "titulo": "“Cuando gané Roland Garros pensé que tendría más tranquilidad, pero fue todo lo contrario”",
+     "fonte": "Diario AS",
+     "url": "https://as.com/tenis/mas_tenis/cuando-gane-roland-garros-pense-que-tendria-mas-tranquilidad-pero-fue-todo-lo-contrario-f202612-n/"
     },
     {
-     "titulo": "Comienzan las quinielas para la Fiscalía General del Estado: de Alejandro Luzón a García-Panasco",
-     "fonte": "El Confidencial",
-     "url": "https://www.elconfidencial.com/espana/2026-12-02/quinielas-fiscalia-general-luzon-garcia-panasco_4476258/"
+     "titulo": "Rafael Nadal revela cómo una plantilla de siete milímetros cambió su carrera",
+     "fonte": "Tennis World ES",
+     "url": "https://www.tennisworldes.com/tenis/news/Rafael_Nadal/94624/rafael-nadal-revela-como-una-plantilla-de-siete-milimetros-cambio-su-carrera/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 2,
-   "termo": "cartagena",
-   "trafego_aproximado": "1000+",
-   "publicado_em": "2026-12-03T11:10:00Z",
+   "termo": "al-nassr vs al qadsiah",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-12-04T18:00:00Z",
    "noticias": [
     {
-     "titulo": "Investigan por qué volcó el Med Emre, que siguen remolcando hacia Cartagena",
-     "fonte": "La Voz de Galicia",
-     "url": "https://www.lavozdegalicia.es/noticia/somosmar/2026/12/03/investigan-volco-med-emre-siguen-remolcando-cartagena/0003_202612G3P34995.htm"
+     "titulo": "Al Nassr vs Al Qadsiah live online: score, stats, goals & updates | Saudi Pro League 2026/27",
+     "fonte": "Diario AS",
+     "url": "https://en.as.com/soccer/al-nassr-vs-al-qadsiah-live-online-score-stats-goals-updates-saudi-pro-league-202627-f202612-n/"
     },
     {
-     "titulo": "El buque Med Emre encara el tramo final de su ruta antes de llegar este viernes a Cartagena",
-     "fonte": "RTVE.es",
-     "url": "https://www.rtve.es/noticias/20261203/buque-med-emre-encara-tramo-final-su-ruta-antes-llegar-este-viernes-a-cartagena/17342505.shtml"
+     "titulo": "Licensable picture: Saudi Pro League - Al Nassr v Al Qadsiah",
+     "fonte": "Reuters Connect",
+     "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-qadsiah/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzQxRDFSRlA"
     },
     {
-     "titulo": "Tres remolcadores y más 150 profesionales participarán en la operación de atraque del 'Med Emre' en el puerto de Cartagena",
-     "fonte": "La Verdad",
-     "url": "https://www.laverdad.es/murcia/cartagena/tres-remolcadores-150-profesionales-participaran-operacion-atraque-20261203114420-nt.html"
+     "titulo": "Al Nassr vs Al Qadisiyah Live Score: Cristiano Ronaldo Faces Crucial Saudi Pro League Title Clash",
+     "fonte": "Aktualita.co",
+     "url": "https://aktualita.co/en/sports/al-nassr-vs-al-qadisiyah-live-score"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 3,
-   "termo": "achraf hakimi",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-03T11:10:00Z",
+   "termo": "medalla",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-12-04T18:00:00Z",
    "noticias": [
     {
-     "titulo": "Achraf tenía razón",
-     "fonte": "Diario AS",
-     "url": "https://as.com/futbol/internacional/achraf-tenia-razon-f202612-n/"
+     "titulo": "Dos policías locales de Ávila y Arenas de San Pedro reciben la Medalla al Mérito Policial",
+     "fonte": "Tribuna de Ávila.",
+     "url": "https://www.tribunaavila.com/noticias/469241/dos-policias-locales-de-avila-y-arenas-de-san-pedro-reciben-la-medalla-al-merito-policial"
     },
     {
-     "titulo": "Achraf y Chawinga, mejores africanos; y Diomande, mejor joven de 2026 para la CAF",
-     "fonte": "MARCA",
-     "url": "https://www.marca.com/futbol/2026/12/02/achraf-chawinga-mejores-africanos-diomande-mejor-joven-2026-caf.html"
+     "titulo": "Diez policías de Salamanca reciben una medalla por salvar vidas: nueve actuaron en situaciones límite",
+     "fonte": "Tribuna de Salamanca.",
+     "url": "https://www.tribunasalamanca.com/noticias/469124/diez-policias-de-salamanca-reciben-una-medalla-por-salvar-vidas-nueve-actuaron-en-situaciones-limite"
     },
     {
-     "titulo": "Marruecos arrasa en los premios del Balón de oro africano: Premio gordo para Hakimi y secundario para Diomandé",
-     "fonte": "SPORT",
-     "url": "https://www.sport.es/es/noticias/futbol-internacional/marruecos-arrasa-premios-balon-oro-137121102"
+     "titulo": "La Policía Local de Soria recibe cinco reconocimientos en la gala regional celebrada en Valladolid",
+     "fonte": "desdeSoria",
+     "url": "https://www.desdesoria.es/noticias/policia-local-soria-recibe-cinco-reconocimientos-gala-regional-celebrada-valladolid/20261202201629944133.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 4,
-   "termo": "zara depor",
+   "termo": "jesse bisiwu",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-03T11:10:00Z",
+   "publicado_em": "2026-12-04T17:50:00Z",
    "noticias": [
     {
-     "titulo": "Zara y RC Deportivo presentan una colección especial con motivo del 120 aniversario del club",
-     "fonte": "Deportivo de La Coruña",
-     "url": "https://www.rcdeportivo.es/es/noticias/zara-y-rc-deportivo-presentan-una-coleccion-especial-con-motivo-del-120-aniversario-del-club"
+     "titulo": "Flick aprieta a Jesse Bisiwu",
+     "fonte": "MARCA",
+     "url": "https://www.marca.com/futbol/barcelona/2026/12/04/flick-aprieta-jesse-bisiwu.html"
     },
     {
-     "titulo": "El Dépor y Zara presentan una colección especial por el 120 aniversario del club",
-     "fonte": "La Voz de Galicia",
-     "url": "https://www.lavozdegalicia.es/noticia/sociedad/2026/12/03/depor-zara-presentan-coleccion-especial-120-aniversario-club/00031796289092035892668.htm"
+     "titulo": "Flick mira a la cantera: Bisiwu apunta a la lista sin Lamine y charla a solas con Goren",
+     "fonte": "Eurosport",
+     "url": "https://www.eurosport.es/futbol/la-liga/2026-2027/video-entrenamiento-barcelona-celta-vigo-hansi-flick-canteranos-bisiwu-lamine-y-goren_vid60109394/video.shtml"
     },
     {
-     "titulo": "De Riazor a la calle: así es la nueva colección de Zara y el Deportivo por el 120 aniversario del club",
-     "fonte": "Cadena SER",
-     "url": "https://cadenaser.com/galicia/2026/12/03/de-riazor-a-la-calle-asi-es-la-nueva-coleccion-de-zara-y-el-deportivo-por-el-120-aniversario-del-club-radio-coruna/"
+     "titulo": "Hansi Flick habla de las lesiones de Christensen y Bernal, el GTA y lanza un dardo a Bisiwu",
+     "fonte": "Mundo Deportivo",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259196/hansi-flick-habla-lesiones-christensen-bernal-gta-lanza-dardo-bisiwu.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 5,
-   "termo": "caza de trofeos",
-   "trafego_aproximado": "500+",
-   "publicado_em": "2026-12-03T11:00:00Z",
+   "termo": "joya",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-04T17:50:00Z",
    "noticias": [
     {
-     "titulo": "El Seprona incauta en Bizkaia 105 trofeos de caza de especies protegidas: osos, lobos ibéricos, buitres, elefantes y hasta cachalotes",
-     "fonte": "EL PAÍS",
-     "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/el-seprona-incauta-en-bizkaia-105-trofeos-de-caza-de-especies-protegidas-osos-lobos-ibericos-buitres-leonados-y-hasta-hipopotamos-elefantes-y-cachalotes.html"
+     "titulo": "Ebrima Tunkara: la nueva promesa de La Masía del Barcelona que brilla en el Mundial Sub-17 de la FIFA",
+     "fonte": "Olympics",
+     "url": "https://www.olympics.com/es/noticias/ebrima-tunkara-quien-es-nueva-promesa-barcelona-espana-mundial-sub-17"
     },
     {
-     "titulo": "Un lobo ibérico, un hipopótamo, patas de elefante... El macabro alijo incautado a un taxidermista de Bilbao",
-     "fonte": "El Correo",
-     "url": "https://www.elcorreo.com/bizkaia/lobo-iberico-hipopotamo-patas-elefante-macabro-alijo-20261203103555-nt.html"
+     "titulo": "Ïu Martínez, el otro crack de La Masia que brilla a la sombra del 'boom' de Ebrima Tunkara",
+     "fonte": "SPORT",
+     "url": "https://www.sport.es/es/noticias/barca/futbol-base/iu-martinez-crack-masia-brilla-137158023"
     },
     {
-     "titulo": "La Guardia Civil incauta en Bilbao 105 trofeos de caza de más de 20 especies, entre ellos un lobo ibérico y patas de elefante",
-     "fonte": "Cadena SER",
-     "url": "https://cadenaser.com/euskadi/2026/12/03/la-guardia-civil-incauta-en-bilbao-105-trofeos-de-caza-de-mas-de-20-especies-entre-ellos-un-lobo-iberico-y-patas-de-elefante-radio-bilbao/"
+     "titulo": "La única obsesión de Tunkara: \"Solo pienso en ganar el Mundial\"",
+     "fonte": "MARCA",
+     "url": "https://www.marca.com/futbol/seleccion/2026/12/02/unica-obsesion-tunkara-pienso-ganar-mundial.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 6,
-   "termo": "criptografía postcuántica",
-   "trafego_aproximado": "500+",
-   "publicado_em": "2026-12-03T11:00:00Z",
+   "termo": "cuba",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-04T17:50:00Z",
    "noticias": [
     {
-     "titulo": "Ocho grandes tecnológicas urgen en un inusual comunicado conjunto a migrar hacia el cifrado poscuántico “lo antes posible”",
-     "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/vida/20261203/11699629/grandes-tecnologicas-urgen-inusual-comunicado-conjunto-migrar-cifrado-poscuantico-posible.html"
+     "titulo": "Licensable picture: Low-flying jet seen speeding over Cuban capital",
+     "fonte": "Reuters Connect",
+     "url": "https://www.reutersconnect.com/item/low-flying-jet-seen-speeding-over-cuban-capital/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlkwUEFNWk1LQg"
     },
     {
-     "titulo": "¿Puede la IA descifrar la encriptación?",
-     "fonte": "Expansión",
-     "url": "https://www.expansion.com/economia/financial-times/2026/12/02/ia-descifrar-encriptacion.html"
+     "titulo": "Cuba slams airspace violation after leaflet incident",
+     "fonte": "Breakingthenews.net",
+     "url": "https://breakingthenews.net/Article/Cuba-slams-airspace-violation-after-leaflet-incident/67704037"
     },
     {
-     "titulo": "6 palabras del CEO de Cloudflare asustaron a Bitcoin: ¿la IA acaba de romper el cifrado?",
-     "fonte": "Yahoo",
-     "url": "https://es.finance.yahoo.com/noticias/6-palabras-ceo-cloudflare-asustaron-064954130.html"
+     "titulo": "The latest: The pilot of a small plane that flew over Havana, Cuba, on Friday, dropping leaflets criticizing the regime and expressing support for a political transition was livestreaming from inside the plane. \n\nThe video which was livestreamed on Facebook from the account of Sexi Kurt Rivers, captured the plane flying over open waters before landing safely.\n\n#cuba #plane #regime #leaflet",
+     "fonte": "Facebook",
+     "url": "https://www.facebook.com/NBC6SouthFlorida/videos/the-latest-the-pilot-of-a-small-plane-that-flew-over-havana-cuba-on-friday-dropp/1699339084916970/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 7,
-   "termo": "mounjaro financiación",
-   "trafego_aproximado": "1000+",
-   "publicado_em": "2026-12-03T11:00:00Z",
+   "termo": "farul constanța - fcsb",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2026-12-04T17:40:00Z",
    "noticias": [
     {
-     "titulo": "La Sanidad pública financiará el fármaco para perder peso Mounjaro",
-     "fonte": "El Correo",
-     "url": "https://www.elcorreo.com/sociedad/sanidad-publica-financiara-farmaco-perder-peso-mounjaro-20261202143944-ntrc.html"
+     "titulo": "LIVE Farul - FCSB, în etapa 18 din Superligă",
+     "fonte": "GSP",
+     "url": "https://www.gsp.ro/fotbal/liga-1/farul-fcsb-superliga-live-1005675.html"
     },
     {
-     "titulo": "España financiará el fármaco antiobesidad Mounjaro pero solo para tratar la diabetes",
-     "fonte": "Heraldo de Aragón",
-     "url": "https://www.heraldo.es/noticias/salud/2026/12/02/espana-financiara-farmaco-antiobesidad-mounjaro-solo-tratar-diabetes-salud-2074097.html"
+     "titulo": "Farul - FCSB, Live Video, vineri, 20:00, DGS 1. Echipele de start",
+     "fonte": "Digi Sport",
+     "url": "https://www.digisport.ro/fotbal/liga-1/farul-fcsb-live-video-vineri-2000-dgs-1-alibec-out-din-lot-elevii-lui-reghecampf-sunt-in-revenire-de-forma-4639017"
     },
     {
-     "titulo": "Mounjaro, el fármaco antiobesidad, llega a la sanidad pública para pacientes con diabetes tipo 2: estos son los requisitos",
-     "fonte": "El Periódico",
-     "url": "https://www.elperiodico.com/es/sanidad/20261202/mounjaro-farmaco-antiobesidad-llega-sanidad-publica-pacientes-diabetes-requisitos-tratamiento-137105087"
+     "titulo": "Golgheterul, gata să plece! Anunț în ziua meciului Farul - FCSB: \"Ne-am dori să vindem\"",
+     "fonte": "Sport.ro",
+     "url": "https://www.sport.ro/liga-1/golgheterul-gata-sa-plece-anunt-in-ziua-meciului-farul-fcsb-ne-am-dori-sa-vindem.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 8,
-   "termo": "sarrià-sant gervasi",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-03T11:00:00Z",
+   "termo": "mathieu van der poel",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-12-04T17:40:00Z",
    "noticias": [
     {
-     "titulo": "Sarrià-Sant Gervasi se opone a recuperar el plan para construir más de 50 pisos en la masía protegida de Can Raventós",
-     "fonte": "El Periódico",
-     "url": "https://www.elperiodico.com/es/barcelona/20261203/can-raventos-sarria-pisos-partidos-vecinos-oposicion-137127421"
+     "titulo": "\"Tourfavorieten zullen meteen schouder aan schouder strijden\": Grand Départ van 2028 wordt spektakel met grindwegen",
+     "fonte": "Sporza",
+     "url": "https://sporza.be/nl/2026/12/04/-tourfavorieten-zullen-meteen-schouder-aan-schouder-strijden-grand-depart-van-2028-wordt-spektakel-met-grindwegen~1796394909546/"
     },
     {
-     "titulo": "Crónica del último Consejo Plenario del año",
-     "fonte": "Ajuntament de Barcelona",
-     "url": "https://ajuntament.barcelona.cat/sarria-santgervasi/es/noticias/cronica-del-ultimo-consejo-plenario-del-ano-43467"
+     "titulo": "Meteen strijd tussen Evenepoel en Pogacar in openingsweekend? Eerste vier ritten Tour de France 2028 bekendgemaakt",
+     "fonte": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/sport/wielrennen/meteen-strijd-tussen-evenepoel-en-pogacar-in-openingsweekend-eerste-vier-ritten-tour-de-france-2028-bekendgemaakt/165564030.html"
     },
     {
-     "titulo": "Destrozos en varios coches con un palo de golf: la tensión se dispara en un edificio de Tres Torres",
-     "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/local/barcelona/20261126/11693286/tres-coches-destrozados-palo-golf-tension-dispara-edificio-tres-torres.html"
+     "titulo": "Sprinters aan zet bij Grand Départ 2028 - Snel kansen voor puncheurs en gravelspecialisten",
+     "fonte": "Eurosport",
+     "url": "https://www.eurosport.nl/wielrennen/tour-de-france-2028-sprinters-aan-zet-bij-grand-depart-2028-daarna-kansen-voor-puncheurs-en-gravelspecialisten_sto23361578/story.shtml"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 9,
-   "termo": "india",
+   "termo": "sacerdote",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-03T11:00:00Z",
+   "publicado_em": "2026-12-04T17:30:00Z",
    "noticias": [
     {
-     "titulo": "Opinion | India needs a foreign policy, not just a global image",
-     "fonte": "The Washington Post",
-     "url": "https://www.washingtonpost.com/opinions/2026/12/03/modi-global-ambitions-are-undermining-india-influence/"
+     "titulo": "Muere el sacerdote José Araujo González a los 92 años de edad",
+     "fonte": "Diario de Cádiz",
+     "url": "https://www.diariodecadiz.es/cadiz/muere-sacerdote-jose-araujo-gonzalez_0_2008664161.html"
     },
     {
-     "titulo": "India needs a foreign policy reboot",
-     "fonte": "Deccan Herald",
-     "url": "https://www.deccanherald.com/india/india-needs-a-foreign-policy-reboot-4239810"
+     "titulo": "Fallece el p. José Araujo González a los 92 años de edad",
+     "fonte": "ODISUR",
+     "url": "https://odisur.es/cadiz-y-ceuta/fallece-el-p-jose-araujo-gonzalez-a-los-92-anos-de-edad/"
     },
     {
-     "titulo": "Sanjeev Ahluwalia | India’s Long Climb to the Asia-Pacific High Table",
-     "fonte": "Deccan Chronicle",
-     "url": "https://www.deccanchronicle.com/opinion/columnists/sanjeev-ahluwalia-indias-long-climb-to-the-asia-pacific-high-table-2009511"
+     "titulo": "Muere José Araujo, párroco de San Lorenzo y la Divina Pastora de Cádiz durante 25 años",
+     "fonte": "Mundo Cofrade",
+     "url": "https://www.mundocofrade.es/articulo/actualidad/muere-jose-araujo-parroco-san-lorenzo-divina-pastora-cadiz-25-anos/20261204183109008861.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 10,
-   "termo": "gasto",
+   "termo": "encendido luces valencia",
    "trafego_aproximado": "100+",
-   "publicado_em": "2026-12-03T11:00:00Z",
+   "publicado_em": "2026-12-04T17:30:00Z",
    "noticias": [
     {
-     "titulo": "Estados Unidos ya pone deberes a Feijóo y le exige que eleve el gasto militar al 5% del PIB: \"Espero que España se sume a la senda de La Haya\"",
-     "fonte": "El Mundo",
-     "url": "https://www.elmundo.es/internacional/2026/12/02/6b0ed3a221efa0c9708b458d.html"
+     "titulo": "Encendido de luces de Navidad en Valencia hoy: cortes de tráfico y horario del concierto y el piromusical",
+     "fonte": "ABC",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/encendido-luces-navidad-valencia-cortes-trafico-horario-20261204050000-nt.html"
     },
     {
-     "titulo": "La industria de defensa, a la espera de si Feijóo eleva el gasto hasta el 5% del PIB en línea con la OTAN",
-     "fonte": "Cinco Días",
-     "url": "https://cincodias.elpais.com/companias/2026-12-03/la-industria-de-defensa-a-la-espera-de-si-feijoo-eleva-el-gasto-hasta-el-5-del-pib-en-linea-con-la-otan.html"
+     "titulo": "Los dos castillos de fuegos artificiales que se disparan este fin de semana en Valencia",
+     "fonte": "Las Provincias",
+     "url": "https://www.lasprovincias.es/planes/dos-castillos-fuegos-artificiales-disparan-fin-semana-valencia-20261203152148-nt.html"
     },
     {
-     "titulo": "Estados Unidos espera que el próximo Gobierno español eleve el gasto en Defensa al 5% del PIB",
-     "fonte": "Antena 3 Noticias",
-     "url": "https://www.antena3.com/noticias/mundo/estados-unidos-espera-que-proximo-gobierno-espanol-eleve-gasto-defensa-5-pib_202612026b104817ff6fec2921a078be.html"
+     "titulo": "La Navidad llega a las pedanías de Valencia con propuestas infantiles, fiestas y cabalgatas de Reyes",
+     "fonte": "Valenciabonita",
+     "url": "https://www.valenciabonita.es/2026/12/03/navidad-2026-pedanias-valencia/"
     }
    ],
    "cita_ator": false
