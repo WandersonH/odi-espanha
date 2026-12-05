@@ -1,6 +1,11 @@
 {
  "meses": [
   {
+   "mes": "2026-12",
+   "posts": 2,
+   "arquivo": "posts-2026-12.json"
+  },
+  {
    "mes": "2026-11",
    "posts": 1414,
    "arquivo": "posts-2026-11.json"

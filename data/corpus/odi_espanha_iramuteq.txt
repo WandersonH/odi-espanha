@@ -25293,3 +25293,9 @@ LA DIMISIÓN DE SÁNCHEZ LLEGA MUY TARDE
 
 **** *ator_vox *rede_youtube *mes_2026_11 *tipo_video
 TODO VA A IR BIEN
+
+**** *ator_vox *rede_youtube *mes_2026_12 *tipo_video
+VOX ES UN PARTIDO DE GOBIERNO
+
+**** *ator_vox *rede_youtube *mes_2026_12 *tipo_video
+¡MISIÓN CUMPLIDA!
