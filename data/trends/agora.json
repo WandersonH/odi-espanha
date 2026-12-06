@@ -1,245 +1,245 @@
 {
- "coletado_em_utc": "2026-12-05T18:05:55Z",
+ "coletado_em_utc": "2026-12-06T17:57:44Z",
  "geo": "ES",
  "fonte": "Google Trends · Em alta agora (RSS público)",
  "nota": "Lista que o Google publica no momento da leitura, na ordem dele. O volume é a faixa aproximada que o Google informa, não uma contagem. Uma leitura por execução; a lista muda ao longo do dia.",
  "itens": [
   {
    "pos": 1,
-   "termo": "eintracht frankfurt – werder bremen",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-05T17:50:00Z",
+   "termo": "marca",
+   "trafego_aproximado": "10000+",
+   "publicado_em": "2026-12-06T17:40:00Z",
    "noticias": [
     {
-     "titulo": "Werder Bremen im Liveticker gegen Eintracht Frankfurt: Bundesliga-Topspiel JETZT LIVE",
-     "fonte": "Die DeichStube",
-     "url": "https://www.deichstube.de/news/werder-bremen-live-ticker-eintracht-frankfurt-liveticker-bundesliga-topspiel-heute-samstag-tore-zr-94621860.html"
+     "titulo": "Iturralde González analiza el pisotón de Lamine Yamal en el Dépor-Barça: \"Para mí es temerario\"",
+     "fonte": "Cadena SER",
+     "url": "https://cadenaser.com/nacional/2026/11/30/iturralde-gonzalez-analiza-el-pisoton-de-lamine-yamal-en-el-depor-barca-para-mi-es-temerario-cadena-ser/"
     },
     {
-     "titulo": "Frankfurts Ebnoutalib und Burkardt gegen Bremens Füllkrug im Bundesliga-Topspiel",
-     "fonte": "Sky.de",
-     "url": "https://sport.sky.de/fussball/artikel/frankfurts-ebnoutalib-und-burkardt-gegen-bremens-fuellkrug-im-bundesliga-topspiel/13619882/34942"
+     "titulo": "Un experto arbitral responde: ¿debió ser expulsado Yamal tras pisar el tobillo de un jugador del Deportivo de La Coruña?",
+     "fonte": "Goal.com",
+     "url": "https://www.goal.com/es/noticias/un-experto-arbitral-responde-debio-ser-expulsado-yamal-tras-pisar-el-tobillo-de-un-jugador-del-deportivo-de-la-coruna/bltaf415ea6c9a21fa9"
     },
     {
-     "titulo": "Flutlicht am Main: SGE empfängt Werder zum Topspiel",
-     "fonte": "SGE4EVER.de",
-     "url": "https://www.sge4ever.de/flutlicht-am-main-sge-empfaengt-werder-zum-topspiel/"
+     "titulo": "¿Mereció más castigo Lamine por el pisotón a Luismi Cruz?",
+     "fonte": "Diario AS",
+     "url": "https://as.com/futbol/primera/merecio-mas-castigo-lamine-por-el-pisoton-a-luismi-cruz-f202611-n/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 2,
-   "termo": "asteroide",
+   "termo": "elma saiz",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-05T17:50:00Z",
+   "publicado_em": "2026-12-06T17:40:00Z",
    "noticias": [
     {
-     "titulo": "China consigue tomar muestras de un asteroide, la cuasiluna Kamo’oalewa, a 20 millones de kilómetros de la Tierra",
-     "fonte": "EL PAÍS",
-     "url": "https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html"
+     "titulo": "El duelo de estilo de Elma Saiz y Ana Redondo en su último acto junto a la reina Letizia: del look 'lady' en rojo y negro a la sastrería blanca 'oversize'",
+     "fonte": "Vanitatis",
+     "url": "https://www.vanitatis.elconfidencial.com/estilo/moda/2026-12-03/look-ministras-elma-saiz-ana-redondo-letizia-cinturon-joya-silueta-anos-50_4478111/"
     },
     {
-     "titulo": "La sonda china Tianwen-2 recoge sus primeras muestras del asteroide Kamo’oalewa",
-     "fonte": "AstroAventura",
-     "url": "https://astroaventura.net/cosmos/tianwen-2-primeras-muestras-asteroide-kamooalewa/"
+     "titulo": "Illa trata de preservar el legado de Sánchez en Catalunya en la nueva hoja de ruta del PSOE",
+     "fonte": "La Vanguardia",
+     "url": "https://www.lavanguardia.com/politica/20261205/11701715/illa-trata-preservar-legado-sanchez-catalunya-nueva-hoja-ruta-psoe.html"
     },
     {
-     "titulo": "Tianwen-2 logra muestras del asteroide Kamo’oalewa",
-     "fonte": "Enfoque Digital TV",
-     "url": "https://enfoquedigital.cl/tianwen-2-logra-historica-extraccion-de-muestras-en-el-asteroide-kamooalewa/"
+     "titulo": "Illa ve un \"ataque\" a Sánchez y al PSOE en los informes de la UCO y reivindica su legado",
+     "fonte": "El Periódico",
+     "url": "https://www.elperiodico.com/es/politica/20261205/illa-ataque-sanchez-psoe-informes-uco-137211136"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 3,
-   "termo": "buque cisterna",
+   "termo": "pierce brosnan",
    "trafego_aproximado": "100+",
-   "publicado_em": "2026-12-05T17:50:00Z",
+   "publicado_em": "2026-12-06T17:40:00Z",
    "noticias": [
     {
-     "titulo": "El petróleo cae con fuerza y borra toda la subida de la semana: \"Se está gestando un exceso de oferta que apunta a notables caídas de precios\"",
-     "fonte": "El Economista",
-     "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14034018/12/26/el-petroleo-cae-con-fuerza-y-borra-toda-la-subida-de-la-semana-se-esta-gestando-un-exceso-de-oferta-que-apunta-a-notables-caidas-de-precios.html"
+     "titulo": "The Many Faces of Hollywood Legend Pierce Brosnan",
+     "fonte": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/videos/many-faces-hollywood-legend-pierce-100400344.html"
     },
     {
-     "titulo": "Un proyectil causa un incendio en un petrolero al este de Emiratos",
-     "fonte": "Europa Press",
-     "url": "https://www.europapress.es/internacional/noticia-proyectil-causa-incendio-petrolero-emiratos-20261205133357.html"
+     "titulo": "The 2002 movie Pierce Brosnan considers his most underrated: “It’s a jewel of a film”",
+     "fonte": "Far Out Magazine",
+     "url": "https://faroutmagazine.co.uk/the-2002-movie-pierce-brosnan-considers-his-most-underrated/"
     },
     {
-     "titulo": "Precio del petróleo hoy, 4 de diciembre por la Guerra en Irán: consulta el precio del barril de Brent",
-     "fonte": "El Periódico",
-     "url": "https://www.elperiodico.com/es/economia/20261204/precio-petroleo-hoy-4-diciembre-dv-137170547"
+     "titulo": "‘MobLand’ Season 3 Starts Shooting With Tom Hardy, Helen Mirren and Pierce Brosnan",
+     "fonte": "IMDb",
+     "url": "https://www.imdb.com/it/news/ni66120743/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 4,
-   "termo": "barcelona celta",
-   "trafego_aproximado": "100+",
-   "publicado_em": "2026-12-05T17:50:00Z",
+   "termo": "athletic bilbao vs real madrid standings",
+   "trafego_aproximado": "1000+",
+   "publicado_em": "2026-12-06T17:30:00Z",
    "noticias": [
     {
-     "titulo": "La convocatoria para recibir al Celta",
-     "fonte": "FC Barcelona",
-     "url": "https://www.fcbarcelona.es/es/futbol/primer-equipo/noticias/4618794/la-convocatoria-para-recibir-al-celta"
+     "titulo": "Real Madrid’s starting line-up against Athletic Club",
+     "fonte": "Real Madrid CF | Web Oficial",
+     "url": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/once-inicial-del-real-madrid-contra-el-athletic-club-06-12-2026"
     },
     {
-     "titulo": "Dónde ver el FC Barcelona - Celta: día y hora del partido de LaLiga EA Sports",
-     "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/comprar/cultura-ocio/20261205/11700017/donde-ver-fc-barcelona-celta-dia-hora-partido-laliga-ea-sports-mkt-movi.html"
+     "titulo": "Athletic Club vs Real Madrid live online: score, stats, goals & updates | LaLiga 2026/27",
+     "fonte": "Diario AS",
+     "url": "https://en.as.com/soccer/athletic-club-vs-real-madrid-live-online-score-stats-goals-updates-laliga-202627-f202612-n/"
     },
     {
-     "titulo": "Sin Lamine Yamal, pero con Fermín de vuelta: el Barça busca mantener su fortín ante el Celta",
-     "fonte": "ABC",
-     "url": "https://www.abc.es/deportes/futbol/lamine-yamal-fermin-vuelta-barca-busca-mantener-20261205011554-nt.html"
+     "titulo": "\"We had no luck with refereeing decisions in the Champions League final against Madrid\"",
+     "fonte": "BeSoccer Livescore",
+     "url": "https://www.besoccer.com/new/we-had-no-luck-with-refereeing-decisions-in-the-champions-league-final-against-madrid-1445745"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 5,
-   "termo": "frosinone vs inter",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-05T17:40:00Z",
+   "termo": "tamara falcó",
+   "trafego_aproximado": "1000+",
+   "publicado_em": "2026-12-06T17:30:00Z",
    "noticias": [
     {
-     "titulo": "Frosinone vs Inter Milan: Italian Serie A stats & head-to-head",
-     "fonte": "BBC",
-     "url": "https://www.bbc.com/sport/football/live/crn80xq0369vt"
+     "titulo": "De Isabel Preysler a Isabelle Junot: los 'looks' del cumpleaños de Tamara Falcó que nos inspiran para vestir de fiesta",
+     "fonte": "ELLE",
+     "url": "https://www.elle.com/es/star-style/el-estilo-de/a74622338/isabel-preysler-sabelle-junot-looks-invitadas-cumpleanos-tamara-falco/"
     },
     {
-     "titulo": "Frosinone Calcio - Inter Milán LIVE. Serie A latest updates",
-     "fonte": "MARCA",
-     "url": "https://www.marca.com/en/soccer/serie-a/frosinone-calcio-inter-milan/2026/12/05/01_0107_20261205_2037_127-live.html"
+     "titulo": "Tamara Falcó, a Íñigo Onieva: \"My love, no sé cómo conseguiste que no me enterara de nada… Me hace ilusión imaginarte preparándolo”",
+     "fonte": "Lecturas",
+     "url": "https://www.lecturas.com/actualidad/tamara-falco-a-inigo-onieva-my-love-no-se-como-conseguiste-que-no-me-enterara-nada-me-hace-ilusion-imaginarte-preparandolo_202493"
     },
     {
-     "titulo": "Napoli vs Lecce Serie A: How to watch and live stream for FREE and without cable",
-     "fonte": "Goal.com",
-     "url": "https://www.goal.com/en-us/news/watch-live-stream-napoli-lecce-free/bltcf53aab3ee2c97fd"
+     "titulo": "Tamara Falcó descubre las fotos inéditas de su cumpleaños: una fiesta sorpresa de Íñigo Onieva con invitados VIP y su faceta como DJ",
+     "fonte": "Vanitatis",
+     "url": "https://www.vanitatis.elconfidencial.com/famosos/2026-12-06/tamara-falco-fotos-ineditas-fiesta-sorpresa-cumpleanos_4479598/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 6,
-   "termo": "inter",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-05T17:40:00Z",
+   "termo": "vinícius júnior",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2026-12-06T17:30:00Z",
    "noticias": [
     {
-     "titulo": "Frosinone - Inter, en directo: Serie A, hoy en vivo",
-     "fonte": "Diario AS",
-     "url": "https://as.com/futbol/internacional/frosinone-inter-en-directo-serie-a-hoy-en-vivo-f202612-n/"
+     "titulo": "Vinicius caiu em si graças à \"jogada de mestre\" de Mourinho.",
+     "fonte": "Vietnam.vn",
+     "url": "https://www.vietnam.vn/pt/vinicius-tinh-ngo-nho-tuyet-chieu-cua-mourinho"
     },
     {
-     "titulo": "Frosinone Calcio - Inter Milán en directo",
-     "fonte": "El Mundo",
-     "url": "https://www.elmundo.es/deportes/futbol/serie-a/frosinone-calcio-inter-milan/2026/12/05/01_0107_20261205_2037_127-directo.html"
+     "titulo": "Vini Jr é substituído por Mbappé em jogo do Real Madrid e deixa campo esbravejando em LALIGA",
+     "fonte": "ESPN Brasil",
+     "url": "https://www.espn.com.br/futebol/real-madrid/artigo/_/id/17608829/vini-jr-substituido-esbravejando-real-madrid-la-liga"
     },
     {
-     "titulo": "Frosinone – Inter de Milán: horario y dónde ver hoy por TV el partido de fútbol de la Serie A",
-     "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/deportes/futbol/20261205/2488/horario-partido-ca-frosinone-inter-de-milan-ctx.html"
+     "titulo": "Vinicius Júnior desabafa com o árbitro após derrota para o Alavés",
+     "fonte": "Tu Futbolero",
+     "url": "https://www.tufutbolero.com/pt/noticias/vinicius-junior-desabafa-com-o-arbitro-apos-derrota-para-o-4cdf86"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 7,
-   "termo": "posiciones de rayo vallecano contra levante ud",
-   "trafego_aproximado": "2000+",
-   "publicado_em": "2026-12-05T17:30:00Z",
+   "termo": "precio luz 7 diciembre 2026 por horas",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-06T17:30:00Z",
    "noticias": [
     {
-     "titulo": "Rayo Vallecano vs. Levante - Game Highlights",
-     "fonte": "ESPN",
-     "url": "https://www.espn.com/video/clip/_/id/50693060/rayo-vallecano-vs-levante-game-highlights"
+     "titulo": "El precio de la luz será más caro este lunes 7 de diciembre: franjas horarias para planificar tu consumo",
+     "fonte": "TarifaLuzHora",
+     "url": "https://tarifaluzhora.es/precio-luz-diario/2026-12-07"
     },
     {
-     "titulo": "Rayo Vallecano vs Levante: Spanish La Liga stats & head-to-head",
-     "fonte": "BBC",
-     "url": "https://www.bbc.com/sport/football/live/cwdd1rl1mnelt"
+     "titulo": "El precio de la luz este lunes 7 de diciembre sube con 17 horas por encima de los 200 euros",
+     "fonte": "Noticias Trabajo",
+     "url": "https://www.noticiastrabajo.es/economia/consumo/precio-luz-por-horas-7-diciembre-2026/"
     },
     {
-     "titulo": "Rayo Vallecano-Levante, Saturday: Levante arrive with four absences",
-     "fonte": "Tu Futbolero",
-     "url": "https://www.tufutbolero.com/en/news/rayo-vallecano-levante-saturday-levante-arrive-with-four-dc0e35"
+     "titulo": "Precio de la luz por horas mañana lunes 7 de diciembre: cuándo es más barata y más cara",
+     "fonte": "MARCA",
+     "url": "https://www.marca.com/tiramillas/economia/2026/12/06/precio-luz-horas-manana-lunes-7-diciembre-cuando-mas-barata-mas-cara.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 8,
-   "termo": "posiciones de c. e. sabadell contra sd eibar",
-   "trafego_aproximado": "1000+",
-   "publicado_em": "2026-12-05T17:30:00Z",
+   "termo": "maximo quiles",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-06T17:30:00Z",
    "noticias": [
     {
-     "titulo": "Sabadell - Eibar en directo | Última hora de LALIGA Hypermotion en vivo hoy",
-     "fonte": "MARCA",
-     "url": "https://www.marca.com/futbol/laliga-hypermotion/sabadell-eibar/2026/12/05/01_0102_20261205_2504_953-directo.html"
+     "titulo": "Marc Marquez Bets on Shengbo “Eddie” Sun: Who Is the Chinese Motorcycle Prodigy?",
+     "fonte": "Corsedimoto",
+     "url": "https://www.corsedimoto.com/en/stories/marc-marquez-bets-on-shengbo-eddie-sun-who-is-the-chinese-motorcycle-prodigy"
     },
     {
-     "titulo": "CE Sabadell – Eibar: horario y dónde ver hoy por TV el partido de fútbol de LaLiga Hypermotion",
-     "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/deportes/futbol/20261205/25413/horario-partido-ca-ce-sabadell-eibar-ctx.html"
+     "titulo": "Marc Marquez explains why he kept MotoGP retirement decision secret from Ducati",
+     "fonte": "Crash.net",
+     "url": "https://www.crash.net/motogp/news/1112104/1/marc-marquez-explains-why-he-kept-motogp-retirement-decision-secret-ducati"
     },
     {
-     "titulo": "El Sabadell sigue atascado y suma ocho jornadas sin ganar",
-     "fonte": "El Periódico",
-     "url": "https://www.elperiodico.com/es/deportes/20261205/sabadell-sigue-atascado-suma-ocho-137222768"
+     "titulo": "In The Paddock Column | “Thank You and Good Night”",
+     "fonte": "Cycle News",
+     "url": "https://www.cyclenews.com/2026/12/article/in-the-paddock-column-thank-you-and-good-night/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 9,
-   "termo": "julio iglesias",
-   "trafego_aproximado": "1000+",
-   "publicado_em": "2026-12-05T17:30:00Z",
+   "termo": "as",
+   "trafego_aproximado": "10000+",
+   "publicado_em": "2026-12-06T17:20:00Z",
    "noticias": [
     {
-     "titulo": "Julio Iglesias, 83 años: «No como mucho y bebo vino todas las noches. Me encanta el vino tinto, me hace bien y llevo 50 años comprándolo»",
-     "fonte": "ABC",
-     "url": "https://www.abc.es/gente/julio-iglesias-anos-bebo-vino-noches-encanta-20261203121509-nt.html"
+     "titulo": "El Niño's fury is hitting California with full force as most severe forecasts come true",
+     "fonte": "Yahoo",
+     "url": "https://www.yahoo.com/news/weather-news/articles/el-ni-os-fury-hitting-110000597.html"
     },
     {
-     "titulo": "Cristina Tárrega activa las alarmas sobre Julio Iglesias: \"Está muy mal. No creo que viva para ver la respuesta\"",
-     "fonte": "Europa Press",
-     "url": "https://www.europapress.es/chance/gente/noticia-cristina-tarrega-activa-alarmas-julio-iglesias-muy-mal-no-creo-viva-ver-respuesta-20261126113831.html"
+     "titulo": "Swept away in an instant: Flash-flood, mudslide deaths highlight El Niño dangers ahead",
+     "fonte": "Los Angeles Times",
+     "url": "https://www.latimes.com/california/story/2026-12-05/la-me-el-nino-deaths-ventura"
     },
     {
-     "titulo": "Isabel Preysler respalda a Julio Iglesias con una llamada telefónica en su peor momento: “Yo apoyo siempre a Julio. Y a mis hijos, por supuesto”",
-     "fonte": "Lecturas",
-     "url": "https://www.lecturas.com/actualidad/isabel-preysler-respalda-a-julio-iglesias-llama-telefonica-su-peor-momento-yo-apoyo-siempre-a-julio-y-a-mis-hijos-por-supuesto_202218"
+     "titulo": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+     "fonte": "NASA (.gov)",
+     "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 10,
-   "termo": "santa clara - porto",
+   "termo": "meryl streep",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-05T17:30:00Z",
+   "publicado_em": "2026-12-06T17:20:00Z",
    "noticias": [
     {
-     "titulo": "I Liga: Farioli exige ao FC Porto concentração de final da ‘Champions’ nos Açores",
-     "fonte": "Correio da Manhã Canadá",
-     "url": "https://www.correiodamanhacanada.com/i-liga-farioli-exige-ao-fc-porto-concentracao-de-final-da-champions-nos-acores/"
+     "titulo": "HBO's 'Angels in America' Named Best TV Miniseries 23 Years After Winning 11 Emmys",
+     "fonte": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/hbos-angels-america-named-best-031300116.html"
     },
     {
-     "titulo": "EM DIRETO: o rescaldo de Marco Silva ao Nacional-Benfica",
-     "fonte": "A Bola",
-     "url": "https://www.abola.pt/noticias/em-direto-o-rescaldo-de-marco-silva-ao-nacional-benfica-2026120515054736713"
+     "titulo": "Kevin Kline Reunites With Meryl Streep in ‘The Corrections’ Series at Netflix",
+     "fonte": "Variety",
+     "url": "https://variety.com/2026/tv/news/kevin-kline-meryl-streep-the-corrections-series-netflix-1236957061/"
     },
     {
-     "titulo": "Assim está o relvado do Estádio de S. Miguel antes do Santa Clara-FC Porto",
-     "fonte": "Record",
-     "url": "https://www.record.pt/multimedia/videos/detalhe/assim-esta-o-relvado-do-estadio-de-s-miguel-antes-do-santa-clara-fc-porto"
+     "titulo": "Meryl Streep’s Netflix Show Cast Oscar-Winner as Her Husband Ahead of Narnia Role",
+     "fonte": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/meryl-streep-netflix-show-cast-224054733.html"
     }
    ],
    "cita_ator": false
