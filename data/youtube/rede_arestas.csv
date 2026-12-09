@@ -55,7 +55,6 @@ abascal,gobierno,26,Undirected
 abascal,gracias,11,Undirected
 abascal,gran,81,Undirected
 abascal,habla,15,Undirected
-abascal,hecho,5,Undirected
 abascal,impuestos,4,Undirected
 abascal,inmigracion,6,Undirected
 abascal,intervencion,14,Undirected
@@ -96,6 +95,7 @@ abascal,presidente,31,Undirected
 abascal,primero,3,Undirected
 abascal,prioridad,11,Undirected
 abascal,problema,4,Undirected
+abascal,programa,9,Undirected
 abascal,propuestas,46,Undirected
 abascal,proyecto,37,Undirected
 abascal,psoe,9,Undirected
@@ -277,6 +277,7 @@ encuentro,vox,7,Undirected
 entrevista,completa,10,Undirected
 entrevista,ley,3,Undirected
 entrevista,portavoz,3,Undirected
+entrevista,programa,4,Undirected
 espana,#29n,9,Undirected
 espana,29n,8,Undirected
 espana,acto,45,Undirected
@@ -393,6 +394,7 @@ espanoles,partido,3,Undirected
 espanoles,pedro,9,Undirected
 espanoles,primero,14,Undirected
 espanoles,prioridad,19,Undirected
+espanoles,programa,4,Undirected
 espanoles,psoe,4,Undirected
 espanoles,publica,4,Undirected
 espanoles,queremos,5,Undirected
@@ -430,7 +432,6 @@ gobierno,diputados,7,Undirected
 gobierno,discurso,4,Undirected
 gobierno,entrevista,4,Undirected
 gobierno,extremadura,3,Undirected
-gobierno,hecho,3,Undirected
 gobierno,intervencion,11,Undirected
 gobierno,invasion,5,Undirected
 gobierno,ley,5,Undirected
@@ -490,6 +491,7 @@ jorge,martin,14,Undirected
 jorge,vox,4,Undirected
 jose,figaredo,9,Undirected
 jose,maria,15,Undirected
+jose,programa,3,Undirected
 leon,analizar,19,Undirected
 leon,comunicacion,19,Undirected
 leon,discurso,6,Undirected
@@ -509,6 +511,7 @@ mafia,personas,4,Undirected
 mafia,poder,3,Undirected
 maria,desregulacion,4,Undirected
 maria,figaredo,9,Undirected
+maria,programa,3,Undirected
 marruecos,candidato,3,Undirected
 marruecos,invasion,4,Undirected
 martin,director,5,Undirected
@@ -609,6 +612,7 @@ portavoz,completa,3,Undirected
 presentacion,bienestar,10,Undirected
 presentacion,economico,8,Undirected
 presentacion,impacto,10,Undirected
+presentacion,programa,3,Undirected
 presentar,analizar,42,Undirected
 presentar,andalucia,29,Undirected
 presentar,castilla,40,Undirected
@@ -635,6 +639,7 @@ presidente,madrid,5,Undirected
 presidente,participo,6,Undirected
 presidente,partido,4,Undirected
 presidente,politicas,4,Undirected
+presidente,programa,4,Undirected
 presidente,regional,9,Undirected
 prioridad,ayudas,6,Undirected
 prioridad,comun,9,Undirected
@@ -700,7 +705,6 @@ sanchez,feijoo,7,Undirected
 sanchez,frente,3,Undirected
 sanchez,gobierno,22,Undirected
 sanchez,habla,3,Undirected
-sanchez,hecho,3,Undirected
 sanchez,invasion,8,Undirected
 sanchez,llegado,9,Undirected
 sanchez,mafia,7,Undirected
@@ -783,7 +787,6 @@ santiago,gobierno,23,Undirected
 santiago,gracias,11,Undirected
 santiago,gran,81,Undirected
 santiago,habla,7,Undirected
-santiago,hecho,4,Undirected
 santiago,ignacio,8,Undirected
 santiago,impuestos,4,Undirected
 santiago,intervencion,14,Undirected
@@ -824,6 +827,7 @@ santiago,presentacion,5,Undirected
 santiago,presentar,79,Undirected
 santiago,presidente,39,Undirected
 santiago,prioridad,11,Undirected
+santiago,programa,9,Undirected
 santiago,propuestas,45,Undirected
 santiago,proyecto,37,Undirected
 santiago,psoe,8,Undirected
@@ -867,11 +871,11 @@ vivienda,problema,3,Undirected
 vivienda,sociales,5,Undirected
 vota,29n,3,Undirected
 votar,movilizacion,5,Undirected
-votar,voto,4,Undirected
 voto,alternativa,4,Undirected
 voto,electoral,4,Undirected
 voto,feijoo,3,Undirected
 voto,migratoria,3,Undirected
+voto,votar,4,Undirected
 vox,celebrado,5,Undirected
 vox,director,6,Undirected
 vox,frias,4,Undirected

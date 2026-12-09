@@ -4356,3 +4356,9 @@ VOX ES UN PARTIDO DE GOBIERNO
 
 **** *ator_vox *rede_youtube *mes_2026_12 *tipo_video
 ¡MISIÓN CUMPLIDA!
+
+**** *ator_vox *rede_youtube *mes_2026_12 *tipo_video
+VOX IMPUGNA EL VOTO CERA
+
+**** *ator_vox *rede_youtube *mes_2026_12 *tipo_video
+PRIMERO EL PROGRAMA, DESPUÉS LOS CARGOS
