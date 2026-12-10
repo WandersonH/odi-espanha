@@ -1,5 +1,5 @@
 {
- "run_started_utc": "2026-12-09T18:31:28Z",
+ "run_started_utc": "2026-12-10T20:20:06Z",
  "ferramenta": "API pública do WordPress (wp-json) · RSS",
  "modo": "carga",
  "user_agent": "odi-espanha-coletor/1.0 (+https://github.com/WandersonH/odi-espanha)",
@@ -87,7 +87,7 @@
    "cobertura": "⛔ não lido"
   }
  ],
- "artigos_no_acervo": 160,
+ "artigos_no_acervo": 161,
  "artigos_novos": 1,
  "status": "parcial: 1 site(s) não lido(s)"
 }

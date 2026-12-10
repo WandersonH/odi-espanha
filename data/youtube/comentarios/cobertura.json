@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "gerado_em_utc": "2026-12-09T18:32:28Z",
+ "gerado_em_utc": "2026-12-10T20:21:09Z",
  "fonte": "YouTube Data API v3 (commentThreads.list e comments.list)",
  "nota": "Comentários e respostas dos vídeos do acervo, lidos por inteiro pela API oficial do YouTube (todas as páginas de cada vídeo), sem custo. O universo é a soma do contador de comentários que o YouTube informa em cada vídeo; o lido pode ser menor porque o contador inclui comentários retidos ou apagados que a API não entrega. Leitura 'completa' quer dizer que a paginação de todos os vídeos chegou ao fim, não que os números coincidem. Texto e autor ficam só no repositório privado; aqui há apenas contagens.",
  "universo_fonte": "soma do contador de comentários de cada vídeo (YouTube Data API, videos.list → statistics.commentCount; inclui respostas)",
@@ -9,7 +9,7 @@
    "nome": "Santiago Abascal",
    "videos": 47,
    "videos_com_contador": 47,
-   "universo_comentarios": 3320,
+   "universo_comentarios": 3319,
    "videos_lidos_por_inteiro": 47,
    "videos_com_comentarios_desativados": 0,
    "comentarios_lidos": 3276,
@@ -34,7 +34,7 @@
    "nome": "Fundación Disenso",
    "videos": 85,
    "videos_com_contador": 74,
-   "universo_comentarios": 550,
+   "universo_comentarios": 551,
    "videos_lidos_por_inteiro": 85,
    "videos_com_comentarios_desativados": 11,
    "comentarios_lidos": 544,
@@ -76,14 +76,14 @@
   },
   "vox": {
    "nome": "Vox",
-   "videos": 1307,
-   "videos_com_contador": 1307,
-   "universo_comentarios": 250471,
-   "videos_lidos_por_inteiro": 1307,
+   "videos": 1310,
+   "videos_com_contador": 1310,
+   "universo_comentarios": 251343,
+   "videos_lidos_por_inteiro": 1310,
    "videos_com_comentarios_desativados": 0,
-   "comentarios_lidos": 242122,
-   "dos_quais_respostas": 37738,
-   "autores_distintos": 49535,
+   "comentarios_lidos": 242517,
+   "dos_quais_respostas": 37815,
+   "autores_distintos": 49577,
    "por_mes": {
     "2026-02": 10508,
     "2026-03": 18284,
@@ -95,14 +95,14 @@
     "2026-09": 21800,
     "2026-10": 43356,
     "2026-11": 68505,
-    "2026-12": 4841
+    "2026-12": 5236
    },
    "erros": {},
    "cobertura": "completa: todas as páginas de todos os vídeos foram lidas até o fim"
   }
  },
- "chamadas_nesta_execucao": 111,
- "comentarios_novos_nesta_execucao": 184,
- "comentarios_guardados": 246000,
+ "chamadas_nesta_execucao": 71,
+ "comentarios_novos_nesta_execucao": 395,
+ "comentarios_guardados": 246395,
  "status": "ok"
 }
