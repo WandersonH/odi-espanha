@@ -212,7 +212,6 @@ corrupcion,denuncia,4,Undirected
 corrupcion,llegado,3,Undirected
 corrupcion,peor,3,Undirected
 crecimiento,impuestos,3,Undirected
-criminal,politicas,3,Undirected
 criminal,unico,3,Undirected
 declaracion,analizar,42,Undirected
 declaracion,castilla,24,Undirected
@@ -419,6 +418,7 @@ garriga,general,4,Undirected
 garriga,ignacio,22,Undirected
 garriga,prensa,4,Undirected
 general,director,5,Undirected
+gente,politicas,3,Undirected
 gobierno,#espana,10,Undirected
 gobierno,alternativa,7,Undirected
 gobierno,claro,3,Undirected
@@ -602,6 +602,7 @@ politica,ofrece,42,Undirected
 politica,papel,3,Undirected
 politica,propuestas,43,Undirected
 politica,situacion,45,Undirected
+politicas,criminal,3,Undirected
 politicas,unico,4,Undirected
 politico,nadie,3,Undirected
 politico,participa,36,Undirected
