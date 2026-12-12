@@ -1,231 +1,247 @@
 {
- "coletado_em_utc": "2026-12-11T02:43:21Z",
+ "coletado_em_utc": "2026-12-12T02:34:02Z",
  "geo": "ES",
  "fonte": "Google Trends · Em alta agora (RSS público)",
  "nota": "Lista que o Google publica no momento da leitura, na ordem dele. O volume é a faixa aproximada que o Google informa, não uma contagem. Uma leitura por execução; a lista muda ao longo do dia.",
  "itens": [
   {
    "pos": 1,
-   "termo": "dead rising",
+   "termo": "martin bakole",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-11T02:10:00Z",
+   "publicado_em": "2026-12-12T01:10:00Z",
    "noticias": [
     {
-     "titulo": "Frank West Is Back In An All New Dead Rising Set In A Movie Studio",
-     "fonte": "Kotaku",
-     "url": "https://kotaku.com/frank-west-is-back-in-an-all-new-dead-rising-set-in-a-movie-studio-2001007287"
+     "titulo": "La apisonadora Bakole destroza a Wilder y acaba con su carrera",
+     "fonte": "MARCA",
+     "url": "https://www.marca.com/boxeo/2026/12/12/apisonadora-bakole-destroza-wilder-acaba-carrera.html"
     },
     {
-     "titulo": "Dead Rising: Wreckoning Coming To Switch 2 In 2028",
-     "fonte": "Nintendo Life",
-     "url": "https://www.nintendolife.com/news/2026/12/dead-rising-wreckoning-coming-to-switch-2-in-2028"
+     "titulo": "Deontay Wilder, animado por ayudar a su hija, quiere ganar a Martin Bakole para volver a ser campeón mundial",
+     "fonte": "Espabox",
+     "url": "https://www.espabox.com/deontay-wilder-animado-por-ayudar-a-su-hija-quiere-ganar-a-martin-bakole-para-volver-a-ser-campeon-mundial/"
     },
     {
-     "titulo": "Frank West Is Returning in Dead Rising: Wreckoning, and the Game Already Has a Release Window",
-     "fonte": "www.levelup.com",
-     "url": "https://www.levelup.com/en/news/frank-west-is-returning-in-dead-rising-wreckoning-and-the-game-already-has-a-release-window/"
+     "titulo": "Boxe: le Congolais Martin Bakole à la relance face au redoutable Deontay Wilder",
+     "fonte": "RFI",
+     "url": "https://www.rfi.fr/fr/sports/20261211-boxe-le-congolais-martin-bakole-%C3%A0-la-relance-face-au-redoutable-deontay-wilder"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 2,
-   "termo": "justice",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-11T02:00:00Z",
+   "termo": "jason statham",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-12-12T01:00:00Z",
    "noticias": [
     {
-     "titulo": "Judge excuses 13-year-old suspect from court in Jacky Liang murder case, denies request for locked detention",
-     "fonte": "FOX 5 New York",
-     "url": "https://www.fox5ny.com/news/teen-suspects-brooklyn-family-court-jacky-liang-fatal-beating"
+     "titulo": "The 11 Movies Must-Watch Films on Prime Video This December",
+     "fonte": "Vulture",
+     "url": "https://www.vulture.com/article/best-movies-amazon-prime-video-december-2026.html"
     },
     {
-     "titulo": "Trump calls Xi, fast-tracks visas for family of slain Chinese chef Jacky Liang",
-     "fonte": "South China Morning Post",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3377665/trump-calls-xi-fast-tracks-visas-family-slain-chinese-chef-jacky-liang"
+     "titulo": "This Weekend on Prime Video: Arnold Schwarzenegger's Holiday Heist and NFL Pranks",
+     "fonte": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/weekend-prime-video-arnold-schwarzeneggers-163000108.html"
     },
     {
-     "titulo": "Attorney of teen suspect in Brooklyn chef's death blames victim during contentious hearing",
-     "fonte": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://abcnews.com/US/attorney-teen-suspect-brooklyn-chefs-death-blames-victim/story?id=138822352"
+     "titulo": "Prime Video December 2026: Full List of New Arrivals",
+     "fonte": "discussingfilm.net",
+     "url": "https://discussingfilm.net/2026/12/07/new-on-prime-video-december-2026/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 3,
-   "termo": "doja cat",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-11T01:50:00Z",
+   "termo": "celtics - spurs",
+   "trafego_aproximado": "1000+",
+   "publicado_em": "2026-12-12T00:50:00Z",
    "noticias": [
     {
-     "titulo": "Free 007 First Light 'YOLO' DLC Adds New Gadget, Roguelike And Permadeath Modes, And More",
-     "fonte": "Game Informer",
-     "url": "https://gameinformer.com/2026/12/10/free-007-first-light-yolo-dlc-adds-new-gadget-roguelike-and-permadeath-modes-and-more"
+     "titulo": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary",
+     "fonte": "NBA.com",
+     "url": "https://www.nba.com/game/sas-vs-bos-0062600001"
     },
     {
-     "titulo": "007 First Light - Official You Only Live Once Free DLC Trailer",
-     "fonte": "IGN",
-     "url": "https://www.ign.com/videos/007-first-light-official-you-only-live-once-free-dlc-trailer"
+     "titulo": "\"Our confidence is already high. This would be a great …",
+     "fonte": "HoopsHype",
+     "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/our-confidence-is-already-high-this-would-be-a-great/93200651007/"
     },
     {
-     "titulo": "The Bond 007 game First Light has received an official Ukrainian localization along with the free DLC You Only Live Once",
-     "fonte": "dev.ua",
-     "url": "https://dev.ua/en/news/zhenia-bondenko-1796906979"
+     "titulo": "Betr Promo Code YAHOOBONUS: Up to $200 Back + Spurs vs. Celtics NBA Cup Final Player Picks",
+     "fonte": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-up-to-200-back--spurs-vs-celtics-nba-cup-final-player-picks-220000561.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 4,
-   "termo": "lady gaga",
+   "termo": "deontay wilder",
    "trafego_aproximado": "500+",
-   "publicado_em": "2026-12-11T01:20:00Z",
+   "publicado_em": "2026-12-12T00:40:00Z",
    "noticias": [
     {
-     "titulo": "Lady Gaga Reveals ‘The Witcher IV’ Role In Surprise Game Awards Appearance: “A Dark & Savage Monster”",
-     "fonte": "Deadline",
-     "url": "https://deadline.com/2026/12/lady-gaga-reveals-the-witcher-4-role-game-awards-1237247638/"
+     "titulo": "Fury vs Joshua undercard: Martin Bakole dismantles former champion Deontay Wilder inside three rounds in Cardiff",
+     "fonte": "Sky Sports",
+     "url": "https://www.skysports.com/boxing/news/13622811/fury-vs-joshua-undercard-martin-bakole-dismantles-former-champion-deontay-wilder-inside-three-rounds-in-cardiff"
     },
     {
-     "titulo": "Lady Gaga Joins ‘The Witcher 4’ as Game Sets 2028 Release",
-     "fonte": "Variety",
-     "url": "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-2028-release-date-1236971421/"
+     "titulo": "Deontay Wilder: 'I told the truth' about why Anthony Joshua fight didn't happen",
+     "fonte": "ESPN",
+     "url": "https://www.espn.co.uk/boxing/story/_/id/50730067/deontay-wilder-anthony-joshua-fight"
     },
     {
-     "titulo": "Lady Gaga Joins The Witcher 4",
-     "fonte": "TheWrap",
-     "url": "https://www.thewrap.com/industry-news/tech/lady-gaga-joins-the-witcher-4/"
+     "titulo": "Deontay Wilder vs. Martin Bakole Judges' Scorecards, Punch Stats and Prize Money",
+     "fonte": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25544197-deontay-wilder-vs-martin-bakole-judges-scorecards-punch-stats-and-prize-money"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 5,
-   "termo": "heat - cavaliers",
-   "trafego_aproximado": "100+",
-   "publicado_em": "2026-12-11T01:20:00Z",
+   "termo": "ethel caterham",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2026-12-12T00:10:00Z",
    "noticias": [
     {
-     "titulo": "NBA: Cleveland Cavaliers at Miami Heat",
-     "fonte": "Reuters Connect",
-     "url": "https://www.reutersconnect.com/item/nba-cleveland-cavaliers-at-miami-heat/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NTk4NTQ"
+     "titulo": "World’s oldest person, Ethel Caterham, dies aged 117 in England",
+     "fonte": "The Guardian",
+     "url": "https://www.theguardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey"
     },
     {
-     "titulo": "‘It’s Bad, Ain’t It?’ ‘We’re Not Communicating Enough’ — Bam Adebayo Gives Blunt Assessment of Heat’s Defensive Struggles",
-     "fonte": "AOL.com",
-     "url": "https://www.aol.com/articles/bad-ain-t-not-communicating-214652000.html"
+     "titulo": "Ethel Caterham, world’s oldest person and British great-grandmother, dies at 117",
+     "fonte": "South China Morning Post",
+     "url": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii"
     },
     {
-     "titulo": "Are Giannis Antetokounmpo, Evan Mobley playing tonight? Cavs vs. Heat injury report",
-     "fonte": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/nba/articles/giannis-antetokounmpo-evan-mobley-playing-174623783.html"
+     "titulo": "World’s oldest person Ethel Caterham dies at age 117 just weeks before Christmas",
+     "fonte": "Guinness World Records",
+     "url": "https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person-ethel-caterham-dies-at-age-117-just-weeks-before-christmas"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 6,
-   "termo": "manni l perez",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-11T01:10:00Z",
+   "termo": "401(k)",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-12-12T00:10:00Z",
    "noticias": [
     {
-     "titulo": "'GTA 6' Lucia Star Manni Perez Has Something to Say After Her Big TGA Win",
-     "fonte": "Polygon.com",
-     "url": "https://www.polygon.com/gta-6-lucia-manni-perez-actor-tga-2026-best-performance/"
+     "titulo": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
+     "fonte": "WSJ",
+     "url": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51"
     },
     {
-     "titulo": "GTA 6’s Manni L. Perez takes Best Performance at The Game Awards",
-     "fonte": "Digg",
-     "url": "https://digg.com/gaming/690dhhw8"
+     "titulo": "'Just terrifying': Customers are furious about cyber incident locking down Principal retirement accounts",
+     "fonte": "Business Insider",
+     "url": "https://www.businessinsider.com/principal-customers-furious-outage-locked-retirement-accounts-furious-2026-12"
     },
     {
-     "titulo": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual artists, real people, real creatives'",
-     "fonte": "PC Gamer",
-     "url": "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/"
+     "titulo": "For nine days, millions of Americans have been locked out of their retirement accounts",
+     "fonte": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 7,
-   "termo": "yatoro",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-11T00:40:00Z",
+   "termo": "doomsday",
+   "trafego_aproximado": "1000+",
+   "publicado_em": "2026-12-11T23:40:00Z",
    "noticias": [
     {
-     "titulo": "Где и когда смотреть игровую церемонию The Game Awards 2026",
-     "fonte": "https://www.championat.ru/",
-     "url": "https://www.championat.ru/cybersport/news-6734534-the-game-awards-2026-vo-skolko-nachalo-gde-smotret-pryamuyu-translyaciyu-v-rossii.html"
+     "titulo": "Robert Downey Jr. on 'Avengers: Doomsday' and Gwyneth Paltrow's Return",
+     "fonte": "Variety",
+     "url": "https://variety.com/2026/film/news/robert-downey-jr-avengers-doomsday-gwyneth-paltrow-return-1236970800/"
     },
     {
-     "titulo": "The Game Awards 2026 — когда и где смотреть?",
-     "fonte": "sport-express.net",
-     "url": "https://www.sport-express.net/cybersport/videogames/reviews/the-game-awards-2026-tga-2026-data-vremya-po-moskve-nominanty-i-translyaciya-2484808/"
+     "titulo": "From hero to villain",
+     "fonte": "Vietnam.vn",
+     "url": "https://www.vietnam.vn/en/tu-nguoi-hung-den-phan-dien"
     },
     {
-     "titulo": "«Ведьмак 4», Resident Evil и Exodus: что ждать на The Game Awards 2026",
-     "fonte": "VK Play",
-     "url": "https://vkplay.ru/media/feat/vedmak-4-resident-evil-i-exodus-chto-zhdat-na-the-game-awards-2026/"
+     "titulo": "Robert Downey Jr. Addresses His Marvel Future, And Leaves His Return Possibility Wide Open",
+     "fonte": "The Direct",
+     "url": "https://thedirect.com/article/robert-downey-jr-marvel-future-return-wide-open"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 8,
-   "termo": "carmen martinez bordiu",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-11T00:30:00Z",
+   "termo": "supermercado",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2026-12-11T23:30:00Z",
    "noticias": [
     {
-     "titulo": "El plan de Carmen Martínez-Bordiú en Cáceres junto al vizconde de Torre Hidalgo: ruta por el casco histórico y visita al restaurante en el que comió hace dos décadas con su expareja, José Campos",
-     "fonte": "Semana",
-     "url": "https://www.semana.es/corazon/plan-carmen-martinez-bordiu-caceres-junto-vizconde-torre-hidalgo-ruta-por-casco-historico-visita-restaurante-que-comio-hace-dos-decadas-su-expareja-jose-campos_2823654"
+     "titulo": "El supermercado neerlandés que se expande por España y compite con Lidl y Carrefour",
+     "fonte": "Diario AS",
+     "url": "https://as.com/actualidad/sociedad/el-supermercado-neerlandes-que-se-expande-por-espana-y-compite-con-lidl-y-carrefour-f202612-n/"
     },
     {
-     "titulo": "Carmen Martínez-Bordiú, la nieta de Franco, vuelve a comer en el mismo restaurante de Cáceres 21 años después",
-     "fonte": "El Periódico Extremadura",
-     "url": "https://www.elperiodicoextremadura.com/caceres-local/2026/12/09/carmen-martinez-bordiu-nieta-franco-137303008.html"
+     "titulo": "Colas en la apertura de Action en el centro comercial de El Astillero",
+     "fonte": "El Diario Montañés",
+     "url": "https://www.eldiariomontanes.es/region/el-astillero/colas-apertura-action-centro-comercial-astillero-20261210200737-nt.html"
     },
     {
-     "titulo": "Carmen Martínez-Bordiú reaparece por sorpresa en España con sus amigos: los detalles de su escapada a Cáceres",
-     "fonte": "HOLA",
-     "url": "https://www.hola.com/actualidad/20261209939867/carmen-martinez-bordiu-reaparece-sorpresa-espana-amigos-caceres/"
+     "titulo": "Doblete de estrenos en el nuevo centro comercial de Zaragoza junto a Utebo",
+     "fonte": "Heraldo de Aragón",
+     "url": "https://www.heraldo.es/noticias/aragon/zaragoza/2026/12/10/action-centro-comercial-abre-tienda-utebo-2075830.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 9,
-   "termo": "76ers - pistons",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-11T00:20:00Z",
+   "termo": "blanca portillo",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2026-12-11T23:20:00Z",
    "noticias": [
     {
-     "titulo": "Pistons 110-93 76ers (Dec 10, 2026) Game Recap",
-     "fonte": "ESPN",
-     "url": "https://www.espn.com/nba/recap?gameId=401938680"
+     "titulo": "Blanca Portillo se convierte en Santa Teresa de Jesús: La película de Paula Ortiz sobre su duelo con un inquisidor",
+     "fonte": "RTVE.es",
+     "url": "https://www.rtve.es/play/noticias/20261211/blanca-portillo-santa-teresa-jesus-pelicula-paula-ortiz-duelo-inquisidor/17353290.shtml"
     },
     {
-     "titulo": "76ers - Pistons LIVE. NBA latest updates",
-     "fonte": "MARCA",
-     "url": "https://www.marca.com/en/basket/nba/76ers-pistons/2026/12/11/02_0202_20261211_7417_7410-live.html"
+     "titulo": "Ana Milán, Daniel Guzmán, Lolita, Xavier Sardà, Blanca Portillo y Carlos Bardem en El año en que naciste",
+     "fonte": "RTVE.es",
+     "url": "https://www.rtve.es/rtve/20261210/ana-milan-daniel-guzman-lolita-xavier-sarda-blanca-portillo-carlos-bardem-protagonistas-ano-naciste/17351288.shtml"
     },
     {
-     "titulo": "NBA: Detroit Pistons at Philadelphia 76ers",
-     "fonte": "Reuters Connect",
-     "url": "https://www.reutersconnect.com/item/nba-detroit-pistons-at-philadelphia-76ers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NjA1NzE"
+     "titulo": "RTVE triplica la emisión de 'El año en que naciste' una semana después de su estreno",
+     "fonte": "elDiario.es",
+     "url": "https://www.eldiario.es/vertele/noticias/rtve-triplica-emision-ano-naciste-semana-despues-estreno_1_13730861.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 10,
-   "termo": "terremoto sismo temblor hoy epicentro",
-   "trafego_aproximado": "500+",
-   "publicado_em": "2026-12-11T00:00:00Z",
-   "noticias": [],
+   "termo": "fury vs joshua hora españa",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-11T23:20:00Z",
+   "noticias": [
+    {
+     "titulo": "Fury vs Joshua hoy, en directo: combate de pesos pesados por el cinturón super de la AMB, en vivo",
+     "fonte": "Diario AS",
+     "url": "https://as.com/masdeporte/polideportivo/fury-vs-joshua-hoy-en-directo-combate-de-pesos-pesados-por-el-cinturon-super-de-la-amb-en-vivo-f202612-d/"
+    },
+    {
+     "titulo": "Tyson Fury vs Anthony Joshua: pronósticos de expertos y celebridades",
+     "fonte": "ESPN Deportes",
+     "url": "https://espndeportes.espn.com/boxeo/nota/_/id/17625444/tyson-fury-vs-anthony-joshua-pronosticos-expertos"
+    },
+    {
+     "titulo": "Freebet de hasta 300 € con la promoción de 1xBet para el combate Tyson Fury vs Anthony Joshua",
+     "fonte": "MARCA",
+     "url": "https://www.marca.com/apuestas-deportivas/predicciones/2026/12/11/freebet-300-promocion-1xbet-combate-tyson-fury-vs-anthony-joshua.html"
+    }
+   ],
    "cita_ator": false
   }
  ]
