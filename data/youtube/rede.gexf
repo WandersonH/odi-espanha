@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
-  <meta lastmodifieddate="2026-12-13">
+  <meta lastmodifieddate="2026-12-14">
     <creator>NetworkX 3.6.1</creator>
   </meta>
   <graph defaultedgetype="undirected" mode="static" name="">
@@ -16,7 +16,7 @@
       <node id="abascal" label="abascal">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="58.2" />
-        <viz:position x="402.8" y="-542.3" z="0.0" />
+        <viz:position x="444.0" y="-428.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="351" />
           <attvalue for="1" value="Vox" />
@@ -29,7 +29,7 @@
       <node id="santiago" label="santiago">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="54.48" />
-        <viz:position x="435.0" y="-502.3" z="0.0" />
+        <viz:position x="491.0" y="-413.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="306" />
           <attvalue for="1" value="Vox" />
@@ -42,7 +42,7 @@
       <node id="sanchez" label="sanchez">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="50.84" />
-        <viz:position x="260.9" y="-599.9" z="0.0" />
+        <viz:position x="281.4" y="-399.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="265" />
           <attvalue for="1" value="Vox" />
@@ -55,7 +55,7 @@
       <node id="espana" label="espana">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="47.5" />
-        <viz:position x="449.5" y="-593.3" z="0.0" />
+        <viz:position x="454.1" y="-502.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="230" />
           <attvalue for="1" value="Vox" />
@@ -68,7 +68,7 @@
       <node id="espanoles" label="espanoles">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="35.54" />
-        <viz:position x="542.7" y="-623.8" z="0.0" />
+        <viz:position x="522.1" y="-593.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="125" />
           <attvalue for="1" value="Vox" />
@@ -81,7 +81,7 @@
       <node id="gran" label="gran">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="31.09" />
-        <viz:position x="437.7" y="-555.7" z="0.0" />
+        <viz:position x="449.4" y="-459.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="94" />
           <attvalue for="1" value="Vox" />
@@ -93,12 +93,12 @@
       </node>
       <node id="nacional" label="nacional">
         <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="30.77" />
-        <viz:position x="540.6" y="-568.3" z="0.0" />
+        <viz:size value="30.93" />
+        <viz:position x="552.5" y="-543.8" z="0.0" />
         <attvalues>
-          <attvalue for="0" value="92" />
+          <attvalue for="0" value="93" />
           <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.87" />
+          <attvalue for="2" value="0.871" />
           <attvalue for="3" value="1" />
           <attvalue for="4" value="38" />
           <attvalue for="5" value="0.0161" />
@@ -107,7 +107,7 @@
       <node id="acto" label="acto">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="29.33" />
-        <viz:position x="435.3" y="-551.1" z="0.0" />
+        <viz:position x="459.6" y="-445.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="83" />
           <attvalue for="1" value="Vox" />
@@ -120,7 +120,7 @@
       <node id="presentar" label="presentar">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="28.83" />
-        <viz:position x="406.7" y="-525.0" z="0.0" />
+        <viz:position x="493.1" y="-407.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="80" />
           <attvalue for="1" value="Vox" />
@@ -133,7 +133,7 @@
       <node id="publico" label="publico">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="28.15" />
-        <viz:position x="441.4" y="-554.9" z="0.0" />
+        <viz:position x="489.1" y="-470.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="76" />
           <attvalue for="1" value="Vox" />
@@ -146,7 +146,7 @@
       <node id="plaza" label="plaza">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="26.19" />
-        <viz:position x="435.3" y="-533.8" z="0.0" />
+        <viz:position x="461.6" y="-466.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="65" />
           <attvalue for="1" value="Vox" />
@@ -158,12 +158,12 @@
       </node>
       <node id="cambio" label="cambio">
         <viz:color r="47" g="125" b="91" a="1.0" />
-        <viz:size value="25.81" />
-        <viz:position x="441.4" y="-555.0" z="0.0" />
+        <viz:size value="26.0" />
+        <viz:position x="486.1" y="-458.0" z="0.0" />
         <attvalues>
-          <attvalue for="0" value="63" />
+          <attvalue for="0" value="64" />
           <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.968" />
+          <attvalue for="2" value="0.969" />
           <attvalue for="3" value="3" />
           <attvalue for="4" value="17" />
           <attvalue for="5" value="0.0014" />
@@ -172,7 +172,7 @@
       <node id="ceuta" label="ceuta">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="25.81" />
-        <viz:position x="303.8" y="-536.8" z="0.0" />
+        <viz:position x="323.2" y="-487.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="63" />
           <attvalue for="1" value="Vox" />
@@ -185,7 +185,7 @@
       <node id="gobierno" label="gobierno">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="25.81" />
-        <viz:position x="290.5" y="-437.0" z="0.0" />
+        <viz:position x="396.9" y="-277.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="63" />
           <attvalue for="1" value="Vox" />
@@ -198,7 +198,7 @@
       <node id="medios" label="medios">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="25.62" />
-        <viz:position x="399.0" y="-502.1" z="0.0" />
+        <viz:position x="449.7" y="-399.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="62" />
           <attvalue for="1" value="Vox" />
@@ -211,7 +211,7 @@
       <node id="gracias" label="gracias">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="25.43" />
-        <viz:position x="489.3" y="-686.3" z="0.0" />
+        <viz:position x="426.0" y="-611.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="61" />
           <attvalue for="1" value="Vox" />
@@ -224,7 +224,7 @@
       <node id="politica" label="politica">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="25.43" />
-        <viz:position x="393.3" y="-503.9" z="0.0" />
+        <viz:position x="459.2" y="-398.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="61" />
           <attvalue for="1" value="Vox" />
@@ -237,7 +237,7 @@
       <node id="declaracion" label="declaracion">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="24.85" />
-        <viz:position x="387.8" y="-494.5" z="0.0" />
+        <viz:position x="447.0" y="-381.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="58" />
           <attvalue for="1" value="Vox" />
@@ -250,7 +250,7 @@
       <node id="pedro" label="pedro">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="24.85" />
-        <viz:position x="262.6" y="-570.5" z="0.0" />
+        <viz:position x="308.9" y="-363.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="58" />
           <attvalue for="1" value="Vox" />
@@ -263,7 +263,7 @@
       <node id="andalucia" label="andalucia">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="24.65" />
-        <viz:position x="451.0" y="-531.8" z="0.0" />
+        <viz:position x="476.9" y="-473.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="57" />
           <attvalue for="1" value="Vox" />
@@ -276,7 +276,7 @@
       <node id="castilla" label="castilla">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="24.45" />
-        <viz:position x="417.2" y="-494.7" z="0.0" />
+        <viz:position x="478.4" y="-405.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="56" />
           <attvalue for="1" value="Vox" />
@@ -286,10 +286,23 @@
           <attvalue for="5" value="0.0002" />
         </attvalues>
       </node>
+      <node id="prioridad" label="prioridad">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="24.05" />
+        <viz:position x="560.2" y="-595.0" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="54" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="0.889" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="16" />
+          <attvalue for="5" value="0.0051" />
+        </attvalues>
+      </node>
       <node id="leon" label="leon">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="23.84" />
-        <viz:position x="417.3" y="-507.9" z="0.0" />
+        <viz:position x="486.2" y="-408.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="53" />
           <attvalue for="1" value="Vox" />
@@ -299,23 +312,10 @@
           <attvalue for="5" value="0.0005" />
         </attvalues>
       </node>
-      <node id="prioridad" label="prioridad">
-        <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="23.84" />
-        <viz:position x="575.0" y="-605.8" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="53" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.887" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="16" />
-          <attvalue for="5" value="0.0051" />
-        </attvalues>
-      </node>
       <node id="situacion" label="situacion">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="23.63" />
-        <viz:position x="381.1" y="-508.9" z="0.0" />
+        <viz:position x="474.1" y="-391.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="52" />
           <attvalue for="1" value="Vox" />
@@ -328,7 +328,7 @@
       <node id="sentido" label="sentido">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="23.42" />
-        <viz:position x="512.6" y="-665.0" z="0.0" />
+        <viz:position x="452.1" y="-620.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="51" />
           <attvalue for="1" value="Vox" />
@@ -341,7 +341,7 @@
       <node id="comun" label="comun">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="23.21" />
-        <viz:position x="508.6" y="-677.9" z="0.0" />
+        <viz:position x="461.3" y="-614.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="50" />
           <attvalue for="1" value="Vox" />
@@ -354,7 +354,7 @@
       <node id="elecciones" label="elecciones">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="23.21" />
-        <viz:position x="263.8" y="-651.3" z="0.0" />
+        <viz:position x="256.7" y="-348.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="50" />
           <attvalue for="1" value="Vox" />
@@ -367,7 +367,7 @@
       <node id="presidente" label="presidente">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="22.78" />
-        <viz:position x="415.1" y="-364.1" z="0.0" />
+        <viz:position x="550.4" y="-275.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="48" />
           <attvalue for="1" value="Vox" />
@@ -380,7 +380,7 @@
       <node id="comunicacion" label="comunicacion">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="22.35" />
-        <viz:position x="391.8" y="-501.6" z="0.0" />
+        <viz:position x="453.8" y="-377.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="46" />
           <attvalue for="1" value="Vox" />
@@ -393,7 +393,7 @@
       <node id="propuestas" label="propuestas">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="22.35" />
-        <viz:position x="394.5" y="-507.0" z="0.0" />
+        <viz:position x="477.4" y="-392.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="46" />
           <attvalue for="1" value="Vox" />
@@ -406,7 +406,7 @@
       <node id="analizar" label="analizar">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="21.9" />
-        <viz:position x="395.3" y="-496.5" z="0.0" />
+        <viz:position x="459.1" y="-373.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="44" />
           <attvalue for="1" value="Vox" />
@@ -419,7 +419,7 @@
       <node id="politico" label="politico">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="21.9" />
-        <viz:position x="436.9" y="-553.8" z="0.0" />
+        <viz:position x="457.2" y="-493.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="44" />
           <attvalue for="1" value="Vox" />
@@ -432,7 +432,7 @@
       <node id="ofrece" label="ofrece">
         <viz:color r="122" g="79" b="176" a="1.0" />
         <viz:size value="21.67" />
-        <viz:position x="389.5" y="-512.8" z="0.0" />
+        <viz:position x="481.1" y="-411.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="43" />
           <attvalue for="1" value="Vox" />
@@ -445,7 +445,7 @@
       <node id="psoe" label="psoe">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="21.44" />
-        <viz:position x="187.1" y="-592.1" z="0.0" />
+        <viz:position x="238.6" y="-300.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="42" />
           <attvalue for="1" value="Vox" />
@@ -458,7 +458,7 @@
       <node id="proyecto" label="proyecto">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="21.21" />
-        <viz:position x="439.6" y="-558.3" z="0.0" />
+        <viz:position x="489.6" y="-470.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="41" />
           <attvalue for="1" value="Vox" />
@@ -471,7 +471,7 @@
       <node id="real" label="real">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="21.21" />
-        <viz:position x="441.7" y="-552.2" z="0.0" />
+        <viz:position x="459.3" y="-465.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="41" />
           <attvalue for="1" value="Vox" />
@@ -484,7 +484,7 @@
       <node id="participa" label="participa">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="20.73" />
-        <viz:position x="438.6" y="-554.0" z="0.0" />
+        <viz:position x="492.2" y="-463.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="39" />
           <attvalue for="1" value="Vox" />
@@ -497,7 +497,7 @@
       <node id="reivindicar" label="reivindicar">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="20.0" />
-        <viz:position x="433.2" y="-563.3" z="0.0" />
+        <viz:position x="451.0" y="-484.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="36" />
           <attvalue for="1" value="Vox" />
@@ -510,7 +510,7 @@
       <node id="moreno" label="moreno">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="19.49" />
-        <viz:position x="717.5" y="-841.4" z="0.0" />
+        <viz:position x="669.3" y="-829.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="34" />
           <attvalue for="1" value="Vox" />
@@ -523,7 +523,7 @@
       <node id="campana" label="campana">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="18.7" />
-        <viz:position x="465.3" y="-650.9" z="0.0" />
+        <viz:position x="433.1" y="-576.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="31" />
           <attvalue for="1" value="Vox" />
@@ -536,7 +536,7 @@
       <node id="encuentro" label="encuentro">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="18.7" />
-        <viz:position x="576.8" y="-125.1" z="0.0" />
+        <viz:position x="815.8" y="-112.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="31" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -549,7 +549,7 @@
       <node id="marruecos" label="marruecos">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="18.7" />
-        <viz:position x="244.8" y="-556.0" z="0.0" />
+        <viz:position x="284.3" y="-425.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="31" />
           <attvalue for="1" value="Vox" />
@@ -562,7 +562,7 @@
       <node id="bonilla" label="bonilla">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="18.16" />
-        <viz:position x="717.9" y="-843.1" z="0.0" />
+        <viz:position x="666.9" y="-819.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="29" />
           <attvalue for="1" value="Vox" />
@@ -575,7 +575,7 @@
       <node id="chile" label="chile">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="18.16" />
-        <viz:position x="572.8" y="-114.9" z="0.0" />
+        <viz:position x="820.2" y="-117.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="29" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -588,7 +588,7 @@
       <node id="corrupcion" label="corrupcion">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="18.16" />
-        <viz:position x="161.4" y="-549.3" z="0.0" />
+        <viz:position x="237.7" y="-263.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="29" />
           <attvalue for="1" value="Vox" />
@@ -601,7 +601,7 @@
       <node id="inmigracion" label="inmigracion">
         <viz:color r="61" g="111" b="142" a="1.0" />
         <viz:size value="18.16" />
-        <viz:position x="949.2" y="-559.0" z="0.0" />
+        <viz:position x="947.6" y="-754.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="29" />
           <attvalue for="1" value="Vox" />
@@ -614,7 +614,7 @@
       <node id="partido" label="partido">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="17.87" />
-        <viz:position x="512.7" y="-483.1" z="0.0" />
+        <viz:position x="579.5" y="-425.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="28" />
           <attvalue for="1" value="Vox" />
@@ -627,7 +627,7 @@
       <node id="vivienda" label="vivienda">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="17.59" />
-        <viz:position x="687.3" y="-748.7" z="0.0" />
+        <viz:position x="567.6" y="-792.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="27" />
           <attvalue for="1" value="Vox" />
@@ -640,7 +640,7 @@
       <node id="queremos" label="queremos">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="17.3" />
-        <viz:position x="617.3" y="-607.9" z="0.0" />
+        <viz:position x="599.3" y="-624.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="26" />
           <attvalue for="1" value="Vox" />
@@ -653,7 +653,7 @@
       <node id="regional" label="regional">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="17.3" />
-        <viz:position x="561.0" y="-124.9" z="0.0" />
+        <viz:position x="809.9" y="-123.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="26" />
           <attvalue for="1" value="Foro Madrid" />
@@ -666,7 +666,7 @@
       <node id="garriga" label="garriga">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="17.0" />
-        <viz:position x="669.0" y="-161.4" z="0.0" />
+        <viz:position x="865.2" y="-187.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="25" />
           <attvalue for="1" value="Vox" />
@@ -679,7 +679,7 @@
       <node id="invasion" label="invasion">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="17.0" />
-        <viz:position x="237.2" y="-515.0" z="0.0" />
+        <viz:position x="270.5" y="-493.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="25" />
           <attvalue for="1" value="Vox" />
@@ -692,7 +692,7 @@
       <node id="mafia" label="mafia">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="17.0" />
-        <viz:position x="297.0" y="-739.9" z="0.0" />
+        <viz:position x="220.9" y="-533.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="25" />
           <attvalue for="1" value="Vox" />
@@ -705,7 +705,7 @@
       <node id="ignacio" label="ignacio">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="16.7" />
-        <viz:position x="660.2" y="-156.8" z="0.0" />
+        <viz:position x="915.0" y="-195.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="24" />
           <attvalue for="1" value="Vox" />
@@ -718,7 +718,7 @@
       <node id="jose" label="jose">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="16.7" />
-        <viz:position x="581.9" y="-225.2" z="0.0" />
+        <viz:position x="780.1" y="-215.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="24" />
           <attvalue for="1" value="Vox" />
@@ -731,7 +731,7 @@
       <node id="habla" label="habla">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="16.39" />
-        <viz:position x="559.8" y="-687.2" z="0.0" />
+        <viz:position x="502.1" y="-654.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="23" />
           <attvalue for="1" value="Vox" />
@@ -744,7 +744,7 @@
       <node id="madrid" label="madrid">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="16.39" />
-        <viz:position x="538.7" y="-127.8" z="0.0" />
+        <viz:position x="809.0" y="-106.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="23" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -757,7 +757,7 @@
       <node id="estado" label="estado">
         <viz:color r="61" g="111" b="142" a="1.0" />
         <viz:size value="16.07" />
-        <viz:position x="979.0" y="-553.3" z="0.0" />
+        <viz:position x="983.5" y="-749.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="22" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -770,7 +770,7 @@
       <node id="mujeres" label="mujeres">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="16.07" />
-        <viz:position x="161.8" y="-642.1" z="0.0" />
+        <viz:position x="170.0" y="-357.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="22" />
           <attvalue for="1" value="Vox" />
@@ -783,7 +783,7 @@
       <node id="personas" label="personas">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="16.07" />
-        <viz:position x="366.0" y="-708.8" z="0.0" />
+        <viz:position x="304.0" y="-578.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="22" />
           <attvalue for="1" value="Vox" />
@@ -796,7 +796,7 @@
       <node id="vota" label="vota">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="16.07" />
-        <viz:position x="511.7" y="-698.9" z="0.0" />
+        <viz:position x="440.1" y="-650.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="22" />
           <attvalue for="1" value="Vox" />
@@ -809,7 +809,7 @@
       <node id="voto" label="voto">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="16.07" />
-        <viz:position x="439.1" y="-737.2" z="0.0" />
+        <viz:position x="354.8" y="-638.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="22" />
           <attvalue for="1" value="Vox" />
@@ -822,7 +822,7 @@
       <node id="congreso" label="congreso">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.75" />
-        <viz:position x="335.1" y="-344.7" z="0.0" />
+        <viz:position x="469.1" y="-217.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="21" />
           <attvalue for="1" value="Vox" />
@@ -835,7 +835,7 @@
       <node id="entrevista" label="entrevista">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.75" />
-        <viz:position x="471.8" y="-385.8" z="0.0" />
+        <viz:position x="576.9" y="-312.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="21" />
           <attvalue for="1" value="Vox" />
@@ -848,7 +848,7 @@
       <node id="fuera" label="fuera">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.75" />
-        <viz:position x="367.0" y="-689.8" z="0.0" />
+        <viz:position x="332.5" y="-576.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="21" />
           <attvalue for="1" value="Vox" />
@@ -861,7 +861,7 @@
       <node id="primero" label="primero">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.75" />
-        <viz:position x="590.1" y="-628.2" z="0.0" />
+        <viz:position x="560.1" y="-624.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="21" />
           <attvalue for="1" value="Vox" />
@@ -874,7 +874,7 @@
       <node id="votar" label="votar">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.75" />
-        <viz:position x="435.9" y="-711.3" z="0.0" />
+        <viz:position x="371.8" y="-611.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="21" />
           <attvalue for="1" value="Vox" />
@@ -887,7 +887,7 @@
       <node id="maria" label="maria">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="15.42" />
-        <viz:position x="588.8" y="-238.4" z="0.0" />
+        <viz:position x="783.1" y="-243.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="20" />
           <attvalue for="1" value="Vox" />
@@ -900,7 +900,7 @@
       <node id="movilizacion" label="movilizacion">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.42" />
-        <viz:position x="383.5" y="-681.1" z="0.0" />
+        <viz:position x="342.4" y="-554.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="20" />
           <attvalue for="1" value="Vox" />
@@ -913,7 +913,7 @@
       <node id="quiere" label="quiere">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.42" />
-        <viz:position x="221.7" y="-616.0" z="0.0" />
+        <viz:position x="305.1" y="-307.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="20" />
           <attvalue for="1" value="Vox" />
@@ -926,7 +926,7 @@
       <node id="electoral" label="electoral">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.08" />
-        <viz:position x="243.4" y="-680.2" z="0.0" />
+        <viz:position x="220.3" y="-399.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="19" />
           <attvalue for="1" value="Vox" />
@@ -939,7 +939,7 @@
       <node id="intervencion" label="intervencion">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.08" />
-        <viz:position x="339.4" y="-371.5" z="0.0" />
+        <viz:position x="481.1" y="-253.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="19" />
           <attvalue for="1" value="Vox" />
@@ -952,7 +952,7 @@
       <node id="ley" label="ley">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="15.08" />
-        <viz:position x="202.5" y="-357.7" z="0.0" />
+        <viz:position x="365.5" y="-145.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="19" />
           <attvalue for="1" value="Vox" />
@@ -965,7 +965,7 @@
       <node id="#29n" label="#29n">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.73" />
-        <viz:position x="418.5" y="-664.9" z="0.0" />
+        <viz:position x="375.7" y="-533.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="18" />
           <attvalue for="1" value="Vox" />
@@ -978,7 +978,7 @@
       <node id="alternativa" label="alternativa">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.73" />
-        <viz:position x="573.8" y="-506.7" z="0.0" />
+        <viz:position x="621.1" y="-505.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="18" />
           <attvalue for="1" value="Vox" />
@@ -991,7 +991,7 @@
       <node id="desregulacion" label="desregulacion">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.73" />
-        <viz:position x="674.6" y="-479.1" z="0.0" />
+        <viz:position x="740.1" y="-546.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="18" />
           <attvalue for="1" value="Vox" />
@@ -1004,7 +1004,7 @@
       <node id="jorge" label="jorge">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="14.73" />
-        <viz:position x="613.6" y="-4.5" z="0.0" />
+        <viz:position x="913.8" y="-0.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="18" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1017,7 +1017,7 @@
       <node id="presentacion" label="presentacion">
         <viz:color r="61" g="111" b="142" a="1.0" />
         <viz:size value="14.73" />
-        <viz:position x="969.1" y="-547.0" z="0.0" />
+        <viz:position x="976.4" y="-758.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="18" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1030,7 +1030,7 @@
       <node id="29n" label="29n">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="319.0" y="-709.6" z="0.0" />
+        <viz:position x="268.5" y="-528.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1043,7 +1043,7 @@
       <node id="contesta" label="contesta">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="330.1" y="-560.6" z="0.0" />
+        <viz:position x="371.7" y="-379.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1056,7 +1056,7 @@
       <node id="denuncia" label="denuncia">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="157.8" y="-408.0" z="0.0" />
+        <viz:position x="297.2" y="-165.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1069,7 +1069,7 @@
       <node id="economico" label="economico">
         <viz:color r="61" g="111" b="142" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="978.3" y="-525.3" z="0.0" />
+        <viz:position x="1000.0" y="-741.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1082,7 +1082,7 @@
       <node id="feijoo" label="feijoo">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="309.4" y="-628.7" z="0.0" />
+        <viz:position x="316.5" y="-435.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1095,7 +1095,7 @@
       <node id="libertad" label="libertad">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="406.4" y="-142.7" z="0.0" />
+        <viz:position x="655.8" y="-52.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1108,7 +1108,7 @@
       <node id="masiva" label="masiva">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="410.0" y="-689.6" z="0.0" />
+        <viz:position x="363.2" y="-567.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1121,7 +1121,7 @@
       <node id="poder" label="poder">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="229.1" y="-739.4" z="0.0" />
+        <viz:position x="161.6" y="-440.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1134,7 +1134,7 @@
       <node id="remigracion" label="remigracion">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="650.3" y="-543.7" z="0.0" />
+        <viz:position x="668.5" y="-585.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1147,7 +1147,7 @@
       <node id="tenemos" label="tenemos">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="739.2" y="-446.2" z="0.0" />
+        <viz:position x="806.3" y="-545.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1160,7 +1160,7 @@
       <node id="verdad" label="verdad">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="865.2" y="-420.3" z="0.0" />
+        <viz:position x="922.5" y="-604.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Vox" />
@@ -1173,7 +1173,7 @@
       <node id="vox" label="vox">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="14.37" />
-        <viz:position x="632.8" y="-58.9" z="0.0" />
+        <viz:position x="906.8" y="-79.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="17" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1186,7 +1186,7 @@
       <node id="candidato" label="candidato">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="79.1" y="-662.4" z="0.0" />
+        <viz:position x="93.9" y="-308.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Vox" />
@@ -1199,7 +1199,7 @@
       <node id="celebrado" label="celebrado">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="574.3" y="-141.0" z="0.0" />
+        <viz:position x="803.4" y="-121.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1212,7 +1212,7 @@
       <node id="crecimiento" label="crecimiento">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="640.8" y="-459.9" z="0.0" />
+        <viz:position x="732.3" y="-514.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Vox" />
@@ -1225,7 +1225,7 @@
       <node id="discurso" label="discurso">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="520.4" y="-513.2" z="0.0" />
+        <viz:position x="576.0" y="-475.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Vox" />
@@ -1238,7 +1238,7 @@
       <node id="extremadura" label="extremadura">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="818.3" y="-344.5" z="0.0" />
+        <viz:position x="941.8" y="-485.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Vox" />
@@ -1251,7 +1251,7 @@
       <node id="gente" label="gente">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="186.9" y="-907.3" z="0.0" />
+        <viz:position x="6.1" y="-575.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Vox" />
@@ -1264,7 +1264,7 @@
       <node id="peor" label="peor">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="144.0" y="-605.4" z="0.0" />
+        <viz:position x="189.1" y="-303.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Vox" />
@@ -1277,7 +1277,7 @@
       <node id="politicas" label="politicas">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="149.9" y="-721.6" z="0.0" />
+        <viz:position x="99.6" y="-406.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Vox" />
@@ -1290,7 +1290,7 @@
       <node id="recuperar" label="recuperar">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="14.0" />
-        <viz:position x="634.6" y="-665.0" z="0.0" />
+        <viz:position x="444.2" y="-708.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="16" />
           <attvalue for="1" value="Vox" />
@@ -1303,7 +1303,7 @@
       <node id="ayudas" label="ayudas">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="672.3" y="-762.2" z="0.0" />
+        <viz:position x="592.8" y="-769.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1316,7 +1316,7 @@
       <node id="bienestar" label="bienestar">
         <viz:color r="61" g="111" b="142" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="986.8" y="-543.3" z="0.0" />
+        <viz:position x="981.7" y="-767.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1329,7 +1329,7 @@
       <node id="criminal" label="criminal">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="160.8" y="-750.8" z="0.0" />
+        <viz:position x="94.6" y="-444.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1342,7 +1342,7 @@
       <node id="deja" label="deja">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="157.4" y="-489.8" z="0.0" />
+        <viz:position x="295.3" y="-243.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1355,7 +1355,7 @@
       <node id="diputados" label="diputados">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="328.1" y="-355.3" z="0.0" />
+        <viz:position x="504.6" y="-235.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1368,7 +1368,7 @@
       <node id="historia" label="historia">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="481.8" y="-917.9" z="0.0" />
+        <viz:position x="320.4" y="-840.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1381,7 +1381,7 @@
       <node id="impacto" label="impacto">
         <viz:color r="61" g="111" b="142" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="977.7" y="-542.5" z="0.0" />
+        <viz:position x="989.4" y="-756.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1394,7 +1394,7 @@
       <node id="impuestos" label="impuestos">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="395.0" y="-233.9" z="0.0" />
+        <viz:position x="845.8" y="-471.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1407,7 +1407,7 @@
       <node id="martin" label="martin">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="607.3" y="-7.6" z="0.0" />
+        <viz:position x="890.8" y="-46.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1420,7 +1420,7 @@
       <node id="publica" label="publica">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="619.8" y="-319.0" z="0.0" />
+        <viz:position x="762.4" y="-332.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1433,7 +1433,7 @@
       <node id="unico" label="unico">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.62" />
-        <viz:position x="129.1" y="-714.7" z="0.0" />
+        <viz:position x="96.9" y="-381.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="15" />
           <attvalue for="1" value="Vox" />
@@ -1446,7 +1446,7 @@
       <node id="decir" label="decir">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="845.8" y="-380.4" z="0.0" />
+        <viz:position x="941.2" y="-542.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Vox" />
@@ -1459,7 +1459,7 @@
       <node id="espanol" label="espanol">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="442.0" y="-819.9" z="0.0" />
+        <viz:position x="307.2" y="-716.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Vox" />
@@ -1472,7 +1472,7 @@
       <node id="frias" label="frias">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="606.9" y="-0.0" z="0.0" />
+        <viz:position x="937.9" y="-0.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1485,7 +1485,7 @@
       <node id="nadie" label="nadie">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="544.5" y="-787.4" z="0.0" />
+        <viz:position x="478.8" y="-745.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Vox" />
@@ -1498,7 +1498,7 @@
       <node id="papel" label="papel">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="551.2" y="-895.4" z="0.0" />
+        <viz:position x="425.6" y="-863.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1511,7 +1511,7 @@
       <node id="participo" label="participo">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="562.2" y="-135.4" z="0.0" />
+        <viz:position x="798.9" y="-118.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Foro Madrid" />
@@ -1521,10 +1521,23 @@
           <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
+      <node id="responde" label="responde">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="13.22" />
+        <viz:position x="167.1" y="-517.6" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="14" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="1.0" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="6" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
       <node id="traicion" label="traicion">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="236.5" y="-481.7" z="0.0" />
+        <viz:position x="243.6" y="-466.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Vox" />
@@ -1537,7 +1550,7 @@
       <node id="zapatero" label="zapatero">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="13.22" />
-        <viz:position x="188.3" y="-634.5" z="0.0" />
+        <viz:position x="194.9" y="-376.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="14" />
           <attvalue for="1" value="Vox" />
@@ -1550,7 +1563,7 @@
       <node id="declaraciones" label="declaraciones">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.82" />
-        <viz:position x="221.1" y="-643.4" z="0.0" />
+        <viz:position x="225.8" y="-364.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="13" />
           <attvalue for="1" value="Vox" />
@@ -1563,7 +1576,7 @@
       <node id="foro" label="foro">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="12.82" />
-        <viz:position x="557.5" y="-117.2" z="0.0" />
+        <viz:position x="797.5" y="-111.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="13" />
           <attvalue for="1" value="Fundación Disenso" />
@@ -1576,7 +1589,7 @@
       <node id="llegado" label="llegado">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.82" />
-        <viz:position x="122.6" y="-608.7" z="0.0" />
+        <viz:position x="165.4" y="-285.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="13" />
           <attvalue for="1" value="Vox" />
@@ -1589,7 +1602,7 @@
       <node id="migratoria" label="migratoria">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.82" />
-        <viz:position x="206.1" y="-516.4" z="0.0" />
+        <viz:position x="222.3" y="-573.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="13" />
           <attvalue for="1" value="Vox" />
@@ -1602,7 +1615,7 @@
       <node id="portavoz" label="portavoz">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.82" />
-        <viz:position x="771.9" y="-684.6" z="0.0" />
+        <viz:position x="649.2" y="-793.0" z="0.0" />
         <attvalues>
           <attvalue for="0" value="13" />
           <attvalue for="1" value="Vox" />
@@ -1615,7 +1628,7 @@
       <node id="prensa" label="prensa">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="12.82" />
-        <viz:position x="673.5" y="-227.1" z="0.0" />
+        <viz:position x="866.0" y="-256.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="13" />
           <attvalue for="1" value="Vox" />
@@ -1628,7 +1641,7 @@
       <node id="problema" label="problema">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.82" />
-        <viz:position x="301.4" y="-828.2" z="0.0" />
+        <viz:position x="132.4" y="-549.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="13" />
           <attvalue for="1" value="Vox" />
@@ -1638,23 +1651,10 @@
           <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
-      <node id="responde" label="responde">
-        <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="12.82" />
-        <viz:position x="120.8" y="-532.3" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="13" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="1.0" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="6" />
-          <attvalue for="5" value="0.0" />
-        </attvalues>
-      </node>
       <node id="calle" label="calle">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="554.2" y="-456.1" z="0.0" />
+        <viz:position x="632.7" y="-448.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1667,7 +1667,7 @@
       <node id="claro" label="claro">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="168.5" y="-474.4" z="0.0" />
+        <viz:position x="316.0" y="-231.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1680,7 +1680,7 @@
       <node id="completa" label="completa">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="488.1" y="-391.8" z="0.0" />
+        <viz:position x="585.7" y="-318.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1690,10 +1690,23 @@
           <attvalue for="5" value="0.001" />
         </attvalues>
       </node>
+      <node id="debe" label="debe">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="12.39" />
+        <viz:position x="0.0" y="-259.8" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="0.917" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
       <node id="espanola" label="espanola">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="615.4" y="-843.4" z="0.0" />
+        <viz:position x="357.4" y="-813.4" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1703,10 +1716,23 @@
           <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
+      <node id="europa" label="europa">
+        <viz:color r="22" g="94" b="189" a="1.0" />
+        <viz:size value="12.39" />
+        <viz:position x="616.6" y="-358.3" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="12" />
+          <attvalue for="1" value="Vox" />
+          <attvalue for="2" value="0.917" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="0.0" />
+        </attvalues>
+      </node>
       <node id="falta" label="falta">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="353.4" y="-753.7" z="0.0" />
+        <viz:position x="262.0" y="-583.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1719,7 +1745,7 @@
       <node id="figaredo" label="figaredo">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="600.9" y="-236.7" z="0.0" />
+        <viz:position x="789.7" y="-243.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1732,7 +1758,7 @@
       <node id="frente" label="frente">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="134.7" y="-376.0" z="0.0" />
+        <viz:position x="291.6" y="-124.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1745,7 +1771,7 @@
       <node id="general" label="general">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="640.0" y="-86.2" z="0.0" />
+        <viz:position x="903.3" y="-115.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1758,7 +1784,7 @@
       <node id="mayoria" label="mayoria">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="574.9" y="-647.9" z="0.0" />
+        <viz:position x="538.4" y="-631.7" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1771,7 +1797,7 @@
       <node id="mejor" label="mejor">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="227.0" y="-830.8" z="0.0" />
+        <viz:position x="123.9" y="-623.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1784,7 +1810,7 @@
       <node id="primera" label="primera">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="438.9" y="-1000.0" z="0.0" />
+        <viz:position x="237.9" y="-898.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1797,7 +1823,7 @@
       <node id="programa" label="programa">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="550.1" y="-337.7" z="0.0" />
+        <viz:position x="687.7" y="-314.8" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1810,7 +1836,7 @@
       <node id="sanidad" label="sanidad">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="774.4" y="-528.9" z="0.0" />
+        <viz:position x="792.0" y="-636.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1823,7 +1849,7 @@
       <node id="sociales" label="sociales">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="691.9" y="-780.9" z="0.0" />
+        <viz:position x="601.6" y="-793.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1836,7 +1862,7 @@
       <node id="somos" label="somos">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="12.39" />
-        <viz:position x="277.1" y="-791.0" z="0.0" />
+        <viz:position x="184.4" y="-608.1" z="0.0" />
         <attvalues>
           <attvalue for="0" value="12" />
           <attvalue for="1" value="Vox" />
@@ -1849,7 +1875,7 @@
       <node id="#espana" label="#espana">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="276.1" y="-378.8" z="0.0" />
+        <viz:position x="416.3" y="-213.5" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
@@ -1862,7 +1888,7 @@
       <node id="ahora" label="ahora">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="212.1" y="-441.7" z="0.0" />
+        <viz:position x="257.3" y="-225.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
@@ -1875,7 +1901,7 @@
       <node id="andaluces" label="andaluces">
         <viz:color r="168" g="116" b="26" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="761.7" y="-883.6" z="0.0" />
+        <viz:position x="683.9" y="-904.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
@@ -1888,7 +1914,7 @@
       <node id="carlos" label="carlos">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="762.3" y="-749.4" z="0.0" />
+        <viz:position x="601.7" y="-852.6" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
@@ -1901,7 +1927,7 @@
       <node id="debate" label="debate">
         <viz:color r="47" g="125" b="91" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="544.0" y="-875.8" z="0.0" />
+        <viz:position x="442.0" y="-843.2" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
@@ -1911,23 +1937,10 @@
           <attvalue for="5" value="0.0011" />
         </attvalues>
       </node>
-      <node id="debe" label="debe">
-        <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="11.95" />
-        <viz:position x="0.0" y="-728.0" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="11" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.909" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="3" />
-          <attvalue for="5" value="0.0" />
-        </attvalues>
-      </node>
       <node id="defender" label="defender">
         <viz:color r="22" g="94" b="189" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="163.8" y="-252.1" z="0.0" />
+        <viz:position x="387.7" y="-28.3" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Vox" />
@@ -1940,7 +1953,7 @@
       <node id="director" label="director">
         <viz:color r="180" g="71" b="43" a="1.0" />
         <viz:size value="11.95" />
-        <viz:position x="598.7" y="-42.5" z="0.0" />
+        <viz:position x="886.8" y="-51.9" z="0.0" />
         <attvalues>
           <attvalue for="0" value="11" />
           <attvalue for="1" value="Foro Madrid" />
@@ -1948,19 +1961,6 @@
           <attvalue for="3" value="2" />
           <attvalue for="4" value="10" />
           <attvalue for="5" value="0.0003" />
-        </attvalues>
-      </node>
-      <node id="europa" label="europa">
-        <viz:color r="22" g="94" b="189" a="1.0" />
-        <viz:size value="11.95" />
-        <viz:position x="441.6" y="-385.7" z="0.0" />
-        <attvalues>
-          <attvalue for="0" value="11" />
-          <attvalue for="1" value="Vox" />
-          <attvalue for="2" value="0.909" />
-          <attvalue for="3" value="1" />
-          <attvalue for="4" value="4" />
-          <attvalue for="5" value="0.0" />
         </attvalues>
       </node>
     </nodes>
@@ -2428,7 +2428,7 @@
       <edge source="nacional" target="portavoz" id="460" weight="9" />
       <edge source="nacional" target="presidente" id="461" weight="23" />
       <edge source="nacional" target="primero" id="462" weight="6" />
-      <edge source="nacional" target="prioridad" id="463" weight="46" />
+      <edge source="nacional" target="prioridad" id="463" weight="47" />
       <edge source="nacional" target="publica" id="464" weight="4" />
       <edge source="nacional" target="quiere" id="465" weight="3" />
       <edge source="nacional" target="remigracion" id="466" weight="7" />
@@ -2566,21 +2566,21 @@
       <edge source="castilla" target="comunicacion" id="598" weight="23" />
       <edge source="castilla" target="discurso" id="599" weight="4" />
       <edge source="castilla" target="leon" id="600" weight="51" />
-      <edge source="leon" target="analizar" id="601" weight="19" />
-      <edge source="leon" target="comunicacion" id="602" weight="19" />
-      <edge source="leon" target="discurso" id="603" weight="6" />
-      <edge source="leon" target="proyecto" id="604" weight="20" />
-      <edge source="prioridad" target="ayudas" id="605" weight="6" />
-      <edge source="prioridad" target="comun" id="606" weight="9" />
-      <edge source="prioridad" target="debe" id="607" weight="3" />
-      <edge source="prioridad" target="desregulacion" id="608" weight="8" />
-      <edge source="prioridad" target="moreno" id="609" weight="3" />
-      <edge source="prioridad" target="primero" id="610" weight="6" />
-      <edge source="prioridad" target="queremos" id="611" weight="3" />
-      <edge source="prioridad" target="remigracion" id="612" weight="7" />
-      <edge source="prioridad" target="responde" id="613" weight="3" />
-      <edge source="prioridad" target="sentido" id="614" weight="9" />
-      <edge source="prioridad" target="sociales" id="615" weight="4" />
+      <edge source="prioridad" target="ayudas" id="601" weight="6" />
+      <edge source="prioridad" target="comun" id="602" weight="9" />
+      <edge source="prioridad" target="debe" id="603" weight="3" />
+      <edge source="prioridad" target="desregulacion" id="604" weight="8" />
+      <edge source="prioridad" target="moreno" id="605" weight="3" />
+      <edge source="prioridad" target="primero" id="606" weight="6" />
+      <edge source="prioridad" target="queremos" id="607" weight="3" />
+      <edge source="prioridad" target="remigracion" id="608" weight="7" />
+      <edge source="prioridad" target="responde" id="609" weight="3" />
+      <edge source="prioridad" target="sentido" id="610" weight="9" />
+      <edge source="prioridad" target="sociales" id="611" weight="4" />
+      <edge source="leon" target="analizar" id="612" weight="19" />
+      <edge source="leon" target="comunicacion" id="613" weight="19" />
+      <edge source="leon" target="discurso" id="614" weight="6" />
+      <edge source="leon" target="proyecto" id="615" weight="20" />
       <edge source="situacion" target="analizar" id="616" weight="44" />
       <edge source="situacion" target="comunicacion" id="617" weight="42" />
       <edge source="situacion" target="propuestas" id="618" weight="43" />

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "gerado_em_utc": "2026-12-13T19:35:54Z",
+ "gerado_em_utc": "2026-12-14T21:46:05Z",
  "titulo": "Brasil, Lula e a família Bolsonaro nas fontes do Atlas",
  "periodo": {
   "desde": "2026-02-16",
@@ -19,48 +19,48 @@
    "lidos": 2515,
    "citam": 4,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-13T19:35:54Z"
+   "lido_em": "2026-12-14T21:46:05Z"
   },
   "x": {
    "rotulo": "X · publicações",
    "lidos": 3887,
    "citam": 15,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-13T19:35:54Z"
+   "lido_em": "2026-12-14T21:46:05Z"
   },
   "facebook": {
    "rotulo": "Facebook · publicações",
    "lidos": 823,
    "citam": 4,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-13T19:35:54Z"
+   "lido_em": "2026-12-14T21:46:05Z"
   },
   "youtube": {
    "rotulo": "YouTube · publicações",
-   "lidos": 1459,
+   "lidos": 1463,
    "citam": 0,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-13T19:35:54Z"
+   "lido_em": "2026-12-14T21:46:05Z"
   },
   "telegram": {
    "rotulo": "Telegram · publicações",
    "lidos": 140,
    "citam": 2,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-13T19:35:54Z"
+   "lido_em": "2026-12-14T21:46:05Z"
   },
   "sites": {
    "rotulo": "Sites oficiais · artigos",
-   "lidos": 162,
+   "lidos": 164,
    "citam": 14,
-   "lido_em": "2026-12-13T19:35:54Z",
-   "universo_nota": "artigos do período; 162 lidos no texto integral, 0 só pelo título"
+   "lido_em": "2026-12-14T21:46:05Z",
+   "universo_nota": "artigos do período; 164 lidos no texto integral, 0 só pelo título"
   },
   "comentarios_youtube": {
    "rotulo": "YouTube · comentários do público",
-   "lidos": 247156,
+   "lidos": 247210,
    "citam": 325,
-   "lido_em": "2026-12-13T19:35:54Z",
+   "lido_em": "2026-12-14T21:46:05Z",
    "universo_nota": "todos os comentários e respostas dos vídeos do acervo; texto e autor só no repositório privado"
   }
  },
@@ -87,11 +87,11 @@
     "citam": 0
    },
    "youtube": {
-    "lidos": 1311,
+    "lidos": 1315,
     "citam": 0
    },
    "comentarios_youtube": {
-    "lidos": 243278,
+    "lidos": 243332,
     "citam": 321
    }
   },
@@ -157,7 +157,7 @@
     "citam": 2
    },
    "sites": {
-    "lidos": 141,
+    "lidos": 143,
     "citam": 10
    },
    "comentarios_youtube": {
