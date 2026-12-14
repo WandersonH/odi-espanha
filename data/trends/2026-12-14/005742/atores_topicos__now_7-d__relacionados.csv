@@ -1,0 +1,28 @@
+termo;tipo;lista;posicao;texto;tipo_assunto;valor;valor_formatado
+Vox;consultas;principais;1;vox;;100;100
+Vox;consultas;principais;2;pp;;25;25
+Vox;consultas;principais;3;pp vox;;22;22
+Vox;consultas;principais;4;vox y pp;;14;14
+Vox;consultas;principais;5;vox españa;;4;4
+Vox;consultas;principais;6;ministerios vox;;3;3
+Vox;consultas;principais;7;vox populi;;2;2
+Vox;consultas;principais;8;gobierno pp vox;;2;2
+Vox;consultas;principais;9;vox pensiones;;2;2
+Vox;consultas;principais;10;psoe;;2;2
+Vox;consultas;principais;11;abascal;;2;2
+Vox;consultas;principais;12;figaredo;;1;1
+Vox;consultas;principais;13;figaredo vox;;1;1
+Vox;consultas;principais;14;ainhoa garcia vox;;1;1
+Vox;consultas;principais;15;calculadora vox;;1;1
+Vox;consultas;principais;16;programa electoral vox;;1;1
+Vox;consultas;principais;17;que significa vox;;1;1
+Vox;consultas;principais;18;simulador sueldo vox;;0;<1
+Vox;consultas;principais;19;sueldovox;;0;<1
+Vox;consultas;em_alta;1;sueldovox;;950;+950 %
+Vox;consultas;em_alta;2;simulador sueldo vox;;750;+750 %
+Vox;consultas;em_alta;3;vox pensiones;;200;+200 %
+Vox;consultas;em_alta;4;vox populi;;180;+180 %
+Vox;consultas;em_alta;5;ainhoa garcia vox;;150;+150 %
+Vox;consultas;em_alta;6;calculadora vox;;130;+130 %
+Vox;consultas;em_alta;7;figaredo vox;;80;+80 %
+Vox;consultas;em_alta;8;figaredo;;80;+80 %

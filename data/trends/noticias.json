@@ -1,5 +1,5 @@
 {
- "coletado_em_utc": "2026-12-13T01:16:16Z",
+ "coletado_em_utc": "2026-12-14T01:01:23Z",
  "geo": "ES",
  "fonte": "Google Notícias · busca por termo (RSS público)",
  "nota": "Os 5 primeiros resultados de cada termo na ordem do Google Notícias na hora da leitura. O Google não informa quantas notícias existem ao todo sobre o termo.",
@@ -7,91 +7,54 @@
   "Vox": [
    {
     "pos": 1,
-    "titulo": "Abascal sopesa sus opciones para encajar en un gobierno presidido por Feijóo sin desgastarse",
-    "fonte": "EL PAÍS",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOG9aQzMyeV9YV19DVGlmd2hUWm11dzRVdzlkUVBSZ01JXzJybF9hWFh1R1RVY1NsdXRyYXB0VkdEaTFPdXJtTzlmcGZORUZCQmUxQmtWSGtEMFBVWDBkTjJqZTUzSlNkVEdrRTNoLWlkX0lCY2pFdG9TUmFKZkVsTTFUbDBzZnphaFNCSlZsNlowN0VlUVQwRVZmZnAzOVJMSFVBSXRuU1FMcXdVTy1OaE05VDZORHVXMkM2eTVRQmZ2WXlWVHdkazBZMXlJZlRSRWZNMU1udTRZMXhNeU5RWFlXaXpzNnpyZ1g40gH_AUFVX3lxTE1RcmxyQjVyd09fZXhUc0R3RXlvaHNrelpPUjMxcHdub1VNNFVPYXFvbmFVay1tWmRtaFpLbldzaWdpalJuVjZYbTVOU013djNpeXZPV3VoNzZjT184SXZhbnAxR3M0YXRXenJWNGdyY3JwTUZ2RnVtS0tKNkY0SVZfNTNEcl80VFNoVEhpUmZfWld3bnZLUUY3QUZxSUFxc2pINWNTcWJRcHNIdjJDV3g2Z29VNm1LZ1cyU01LUUVXN21tdVVXc2Y4UDZ5VVpBMVRWOFNLY0VHRzdsZmgxRHgxT2s1ODdXQTZzV1FSajJENHBLTWZONjZoUGVRdFk5MA?oc=5",
-    "publicado_em": "2026-12-12T04:30:01Z"
+    "titulo": "Última hora de la actualidad política, en directo | PP y Vox aceleran las negociaciones para intentar cerrar acuerdos concretos esta semana",
+    "fonte": "El Mundo",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPenNtTWdNeHNieVZuaXZWeTZHZ01wSTNoemQ0eFFtcXZXYU5DcnVINzNORV9NbktpS0dvSlVmcnlEQnRBU1FBNWgxdVVodGVHRFNCak04NWd5bnNiTzRKNWg1MW13MW54dkNlaVhhZGhtQWxyNGF3VTJhQjBGbXo3TUpzbmPSAYQBQVVfeXFMTVBlczdPNDhEaHlub2hsWVVabTRNazl4bWRHNld6aGl2REJ1VHNjaFgweDFCUy1LcmJGelppa3drU3pPX0t5MWJzY2N5bnkzZ1lNWFg3X2NZX2dKTjdFNUFETXgydUxLZnV6MkpFWUYxNXFUaFE2X2tvWWpZMDFsejhEYnhD?oc=5",
+    "publicado_em": "2026-12-13T16:45:33Z"
    },
    {
     "pos": 2,
-    "titulo": "El control de la política exterior irrumpe en la negociación de PP y Vox para un Gobierno",
-    "fonte": "elDiario.es",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS056RGk0M2k4eHYwejlXWk1UOWtrNUY5TGdhYjBibVowUC1NZjdWWWkyS2FpeE5VMU5zdWx5NVFVZ3ZUR3NuNENZdkFtMVVwb1FwdHhwN0NFSHBOckp3eVVpV3BJZWRqWjEzOWtUZjlBQUZOUlFxTzJERmJjTFJRLU5jYUgxT2dsNlNLNkh5QkcwNjBKWkNPZkFQVlpSd0hIMWQ4MC1Zc3BTek1lNlFn0gG0AUFVX3lxTE9nSmRCZE5HTXhhVVlFYkprTVEzZS12d013RzVJck52dHRIV0VvYmR1Y0picDhGYTBoNWFoWlNWZTgyYWtjNEFHU1pxLWlpU3RkOUxiMTU1dld2T1YyWlh0UzJEU0MtUUZNRk0zMlI4eXRvTEd1RXEtVHVUbzdXazhQMWtYMU0xLWRKUEpaUk9mYUhWN3EwRE5KcVJjaG1rTUozWlUyN0UxdzVEREhuVVYxMHdsbA?oc=5",
-    "publicado_em": "2026-12-11T20:23:48Z"
-   },
-   {
-    "pos": 3,
-    "titulo": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
-    "fonte": "El Mundo",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qVzVFN2RRamlpZE5WZ0R5WnhVVVlfWkNHUkNEQ2Z2b0FtUFdscGpuRzRtaWx1TUFzUUFtWng3UjNwazRacEpZVUpQZkVDd2ZMelVqMzh0WW1oRzZFMWMyTkNwMENYSF9IZmdsS0FhdEdIMkNtaU9saS1n0gF6QVVfeXFMUDhSQlBQRVgwZEM2MHlPcWE0TzZoNjBEVmlLNHlxUTZtQ0tSNVM4Q0cyUTZWc1FYbndhYzcxSjYzVjN4azdEVTBYZUxta3V2bWs5YjdYWjRfb2V4T1k1eG9rc1BqZUZwU1YxMVcyc2hYanl0T05qcndPYkE?oc=5",
-    "publicado_em": "2026-12-13T00:23:46Z"
-   },
-   {
-    "pos": 4,
-    "titulo": "El PP y Vox cargan contra el regreso de Puigdemont y la Ley de Amnistía",
-    "fonte": "La Vanguardia",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPclhFbGhUeGpxbTBGVnlvZGZGQVE5TkpSYWx6bkdaWG9rMU5JV0EwUmtBZmNJNEgycm9KVmh6VkRzLUJkNXMyWWllYldnRmExRUd4X1hUOVF5NHNlNFZOT1B4S1FUVkR6NkQ1bXhWVnZJeUgwczAyR3gwQjlyT0NtMGtwMHBOdWFxZEJEbzcwdW93UFBIYWhmaHNZcVY5eVB3M3d5OGx3TlhSUdIBrwFBVV95cUxQZWpESEIxeHFEYjgxSDBxQWI4T3JDVk9UNUowb0MtOThNaXFseThLSHpxN0pvUU4tUC1aZXc1RHk2WEFpUWNPVnJkNGNBVnFZT3NhblF3V3AzellicXpjTi0zdUlFa0N2RUJrcTdkb2JEMGdYUEx2VVgxZHZLMl9TbmFMbjZFUHp6dFlfZERJSDRSclo4NzNWMF9ldG5xaDQzWGlocnFFSEhFR1hjQW9r?oc=5",
-    "publicado_em": "2026-12-12T14:21:30Z"
-   },
-   {
-    "pos": 5,
-    "titulo": "El Parlamento andaluz aprueba 35 medidas de vivienda de PP y Vox y rechaza las más de 100 de la izquierda",
-    "fonte": "Idealista",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObXAxbUNpZy1hRFlTNWlFamhJSFFrWWZxei1FOGdxajNWZ09FaGh4c01oMkxSX0w5NWkyMlM3Q3dYSDl6V2hoMlhSQmlXZlhQUWRYUGZRR3JmUzRCakxFTk1sdDRjLWllRjdaVUNVNVhMZEpTc2NDNWEwZmRjekhQT2doazdmN0dHc05HdFk5TUdCbFlNdXFQNDR0dkphXzZZQkhhSEJ5M3lZT3hHU0JkRzgyYnk5am5RLUVFaU9jWjFuN1VZQm5MbHc0OGotc1I3SU00QjNSTWV3Z3VoVlRJRlBqYTBiM3Ji?oc=5",
-    "publicado_em": "2026-12-11T12:08:21Z"
-   }
-  ],
-  "Santiago Abascal": [
-   {
-    "pos": 1,
-    "titulo": "Abascal sopesa sus opciones para encajar en un gobierno presidido por Feijóo sin desgastarse",
+    "titulo": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno",
     "fonte": "EL PAÍS",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOG9aQzMyeV9YV19DVGlmd2hUWm11dzRVdzlkUVBSZ01JXzJybF9hWFh1R1RVY1NsdXRyYXB0VkdEaTFPdXJtTzlmcGZORUZCQmUxQmtWSGtEMFBVWDBkTjJqZTUzSlNkVEdrRTNoLWlkX0lCY2pFdG9TUmFKZkVsTTFUbDBzZnphaFNCSlZsNlowN0VlUVQwRVZmZnAzOVJMSFVBSXRuU1FMcXdVTy1OaE05VDZORHVXMkM2eTVRQmZ2WXlWVHdkazBZMXlJZlRSRWZNMU1udTRZMXhNeU5RWFlXaXpzNnpyZ1g40gH_AUFVX3lxTE1RcmxyQjVyd09fZXhUc0R3RXlvaHNrelpPUjMxcHdub1VNNFVPYXFvbmFVay1tWmRtaFpLbldzaWdpalJuVjZYbTVOU013djNpeXZPV3VoNzZjT184SXZhbnAxR3M0YXRXenJWNGdyY3JwTUZ2RnVtS0tKNkY0SVZfNTNEcl80VFNoVEhpUmZfWld3bnZLUUY3QUZxSUFxc2pINWNTcWJRcHNIdjJDV3g2Z29VNm1LZ1cyU01LUUVXN21tdVVXc2Y4UDZ5VVpBMVRWOFNLY0VHRzdsZmgxRHgxT2s1ODdXQTZzV1FSajJENHBLTWZONjZoUGVRdFk5MA?oc=5",
-    "publicado_em": "2026-12-12T04:30:01Z"
-   },
-   {
-    "pos": 2,
-    "titulo": "Los ministrables de Feijóo para el Gobierno de coalición con Santiago Abascal",
-    "fonte": "El Independiente",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbnVrR2IyY2dGOUtIZHQ2VDJfNXh3dzBfTFpvNE5GZ24xVXVNcnVuS3F6NXNKZlVDck9kM1gxVGlYNVZfQnJIbTJzdjh4dmd5eEk0YkFOX1BRbDdaVUJRMk5IcFpLWkZKdGI1MktYM3RJTkNoMHVpYnVEakQwYk1WMHphUURqZWlXV1prTWIzRDcybElxRGdCNlVXYi00R1ROdkx2dzNjNElFeE0yNkJBdmxnSVJpR1AxRmg5YV9yTkFGaEFUSDBZ?oc=5",
-    "publicado_em": "2026-12-11T23:05:26Z"
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYk91ZFdXYThxcE9tZnBBbXpidTNyNkpNdy1xSDZqZHVDb3RmNENRNlVmdlRMN0FWaGQ3aU5DRGhTQVE3N08zZEhFWXZ6QU02Z3M3cnZNQ3dzWnFTY0hsZVl5V01CczhYelpYbGh0MFhRUzlkNG92YVJxeDFEdWVROGNkQjZfNmdCdjNPRkZjbWw1ejUzTGdSd0Yzd3k4c0w2VXNKTjdVVUo0VUMwMkZfWWFLZ2FBTkRGSWcwSWRCSmI4N2dSa0pHakRGcnnSAeABQVVfeXFMT1A4WFROTFpMNzhROXhpWG9MRTY3WWszVUlpMlROVnVsaHFZYUpyckttUC1faEttVFZJSHRvTVZJV0lhSTdSdERtSW52LUFfeDUzVHkzMlhaWHdGZDdYWWZ4dS1KZ01maE51YlA0TzNqSm5DVUpxTmpBeDBtWVBtZFZuZWU1N21rVG5ET3JUZlV4eGtNVlByaVBiaEw1MUxwcHJUVUZhV0tzRTNBaTN4V19XT1Fsa3NhRU5QS01tOVlQcG1MeDNiOUNON2llUHA1ck9NQkUwSDNlZElqaXQ4dVE?oc=5",
+    "publicado_em": "2026-12-13T04:30:01Z"
    },
    {
     "pos": 3,
-    "titulo": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
-    "fonte": "El Mundo",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qVzVFN2RRamlpZE5WZ0R5WnhVVVlfWkNHUkNEQ2Z2b0FtUFdscGpuRzRtaWx1TUFzUUFtWng3UjNwazRacEpZVUpQZkVDd2ZMelVqMzh0WW1oRzZFMWMyTkNwMENYSF9IZmdsS0FhdEdIMkNtaU9saS1n0gF6QVVfeXFMUDhSQlBQRVgwZEM2MHlPcWE0TzZoNjBEVmlLNHlxUTZtQ0tSNVM4Q0cyUTZWc1FYbndhYzcxSjYzVjN4azdEVTBYZUxta3V2bWs5YjdYWjRfb2V4T1k1eG9rc1BqZUZwU1YxMVcyc2hYanl0T05qcndPYkE?oc=5",
-    "publicado_em": "2026-12-13T00:23:46Z"
+    "titulo": "El semáforo de las medidas fiscales que traen PP y Vox: ¿cuáles llegarán al BOE?",
+    "fonte": "Expansión",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaFZ3VWhnekQxQmxNRmV4Rk45WlFKc2tsRnZGVWhkcnVNTEVvYUZlaDBsYzdqMHJsa2gyNzFTQ1FvMEJEak9ESUdVUlEtam5EUzVDLVhvMEJtZEVXQVRLTE9tV0pRcktPNWdfd3VUZjlPRTE0emtuakp6dGU2c0h5TGlWQUtDbFFnSmZWUkFCeXJtb1FXNkUyLXBwZWZWd3JTMm5DcNIBpAFBVV95cUxPdDJaYUdHYi1memJkdDRGMGV6a0VKbHNDbUJ2Mk9iQWVHYXhzREdhMkd4c1FLVDdsb3JROFlvWmpuZXdOZWVVeER6NkRYS2h0bXVyTEVBMFA1VmsweDNOMll1bmxMcEU4LVFzekxSVVg5dUkzRzZ2M28xWkRPUTZGNHRrRHlETkdIcXFjU1p6NldsVW9FaFNmV0VSMmgwS3hUOGw3aw?oc=5",
+    "publicado_em": "2026-12-13T23:18:00Z"
    },
    {
     "pos": 4,
-    "titulo": "Atreju, la fiesta de la ultraderecha italiana donde se dan cita Meloni, Le Pen y Abascal",
-    "fonte": "RTVE.es",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQmRweHRmaDBGZUJETDI1UVpKZ1AyeDBjMVllZ0pyc1Y5Qk1hSDByRG1HaWc1dzAyTXJIZ0g4YjN2N2lOcEI2dXVDNi1rZGJvM3RHSVQ2WVM3SUNmRGVFUElLVWVVbTdrQ3Y5Wlo0TlRJVmVieUN6Uk9SQ0FYRnRBcHBId2ltbWZRRGZOYUd3YjExRU5XZlFXNnk4Nk5aY1pEb01ZMThxbFhJVWtk?oc=5",
-    "publicado_em": "2026-12-12T08:18:28Z"
+    "titulo": "Última hora de la actualidad política, en directo: negociaciones PP-Vox, posibles ministros de Feijóo...",
+    "fonte": "Diario AS",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSExmU1VuYnhkWXlsbHNab2N5d1V0cnVjM2VmeEhYV0FCYnVIVHVvNDFfZEl1dWtlLUNxSDJIeG9iS3V3NE9zc0JRbmY1Z0k1NGZqSXFVRHJUWFRIMzdaWjFqYVNFaTNXZU1pWXBwc0NuNFY1aGpRZUtORExLNlVLQWxGQnBWeUE5TnBOY29BV01HOXZObU5EUGRzSTg4RUk4S1lNalNReGFWNDQ5NnliYm1nUkEzZWdSUlpSRHVQMWM4S2RCVjQzaEV2aHVXdWFrNThRT0hVUGVqOHBNOWtJ0gHzAUFVX3lxTE5HWEdHcTdjakJ2b3JncDFhOEExSVpLWkprMUhOMzlQNkhsNUo3WkEyNk11VE1vRmFsUzNlUEF1c3B0SWlRU3RzNGl4RXdPTmt3bXpwZk1hMUNxVnVVckowbW1hRzlGX0VYeWhDSk5hMW1ldDJoZFRsN1dteXJ5UDRxZnZzd3hzN2o1LXR4RTRBTjlLUTd2UzJFOHU3amxpMlpDVnJEeTQzblhydEhYa043ZW5SODIxallSRHpWOVg3UTJtY1p0VnFXOEJURmpnUnQwdmtINjVLTjJTbzN2NHVNcXR0aEhYc3BTdTdKdTA2N0NhNA?oc=5",
+    "publicado_em": "2026-12-13T20:23:45Z"
    },
    {
     "pos": 5,
-    "titulo": "Abascal invoca un eje Roma-Madrid-París para refundar Europa",
-    "fonte": "La Vanguardia",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOelF2aXJ0WnFUV2tfWDFxNVk0aVo2LUpCeUNJTWxMX1QzU3p1UVNRaXpZRV9GXy15TUVIOWhrYmsxaTA0enhobUk0RzdEMFRuQjJWZlEtZW1jeWszbGtNNm1MbmtHQldIS3NRcjMxNVQ0R002bFgwWTY2RlRidTFkdmxaMHlaNHVnZ1QtQU1qeXhzRk9OMFpCQ0dpMlNJTGVfMk4yZDJ3eFZMOUNIb3RIc3B1WFNNMVM1YXfSAb8BQVVfeXFMTVZjWjZyeXBraTlBeDR6Y3VtazFHY2R3ZFNkZnIzcUxaZlgyejJ2MERQZUpOdXhxUFBuN21QYW40M0RUbE9OemR4V2N3Q29RTV91SEkySWlkOW16aTlJVGpyQmpqX3kzSFFxVkFTWmJWSy1ud2NVcHZXXzZMUnNtNWtCazQzTk1uWEZyWFF0N3F2Q0I2bHd2UTktMVpvbzZQMnBOMlVmeHUyVlQ4NjYteGxQeVRJbXpXRnJjcllkWWM?oc=5",
-    "publicado_em": "2026-12-12T19:46:07Z"
+    "titulo": "IA, encuestas, asesores, dinero y mucho trabajo: así derrotaron PP y Vox al 'perro sanxe' el 29-N",
+    "fonte": "El Confidencial",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa0MwYXptRnluUlZndk5keFZxTXl5bTE0LUd1OGk3cDZsbm1OdEpkV1VrcEV0VXM5aVZST3VrMlZvckhFUE5vU19mbU5CUWFTV1dFckgyYTBnNVhfZjdtRGtibDRyMThub080MUExdUdDb1N2bFduZGVEbllIOTFRdmhyYVpTZk1RcE03aWxZaUF4c2dSYzB5REhsb1Q5YzRDc3pPRjdpVUZ1b05CNVVpczMta0JQTFBLZnZXZnNnX18wTTdqQU9SMlBzOEZfcWE1blJ1LU9ZdzRfanRxRGNhaXNLWFVJYVh3eDdJcmdWZ2JsWkJhVktBSWYwNA?oc=5",
+    "publicado_em": "2026-12-13T04:00:00Z"
    }
   ],
   "Fundación Disenso": [
    {
     "pos": 1,
-    "titulo": "La fundación de Abascal anticipa que Vox entrará en el Gobierno de coalición con el PP",
-    "fonte": "EL PAÍS",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeENyUWFhNWxOLXlXYTBqN1Q5clFFRlBzSndXY1RBQk1ydTVRa1pWV2d3VHJFNXhVa2FIb0x4RjIzeVZ4TXYwbzJQSENmN3FKSUlLa20xWS1RcHQ4elE5bnNSV3BMOUNOaUZCN0lyclF0Y05RaWN1aDdQUkNxdUZYMmR3enN3MzZ0bXJpLXRZamJGN241TmctY1pWRUVUWGtmNndTa2FjQlNLZ2VES2RERGZqNlE1eUlxMEJqWXFYVVNLVDFySl800gHbAUFVX3lxTE5kakRlaDZ0cXhUZ3Iwb2N0NFd5cmhuMS1zYlRYRzVfMU9IOGtVLUg0TzlmdUNhdUFCd2lKVjZSV0U0c2liWHIwTzFhWG1wU3ByMXhkVjg2OUd1QklKeVdvZ3dYVnNJUktLVFg1UE4td3dFc3IwOTB4TUZCMFFzeF9CQXc5c2tEZTl5NFFvd0Vra2tMOTRSZFhueUFud21RWjRYSlRiLW96c20zMnZuejc4TjdLQ0g3Y05fM0JULVVNbGdmMUVsX3NGNmpFdDFySHh3amVaVno2aXl0SQ?oc=5",
-    "publicado_em": "2026-12-09T15:47:32Z"
+    "titulo": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
+    "fonte": "El Mundo",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qVzVFN2RRamlpZE5WZ0R5WnhVVVlfWkNHUkNEQ2Z2b0FtUFdscGpuRzRtaWx1TUFzUUFtWng3UjNwazRacEpZVUpQZkVDd2ZMelVqMzh0WW1oRzZFMWMyTkNwMENYSF9IZmdsS0FhdEdIMkNtaU9saS1n0gF6QVVfeXFMUDhSQlBQRVgwZEM2MHlPcWE0TzZoNjBEVmlLNHlxUTZtQ0tSNVM4Q0cyUTZWc1FYbndhYzcxSjYzVjN4azdEVTBYZUxta3V2bWs5YjdYWjRfb2V4T1k1eG9rc1BqZUZwU1YxMVcyc2hYanl0T05qcndPYkE?oc=5",
+    "publicado_em": "2026-12-13T00:23:46Z"
    },
    {
     "pos": 2,
-    "titulo": "Disenso y los altavoces mediáticos de la derecha empujan a Abascal a entrar en el Gobierno de Feijóo",
-    "fonte": "infoLibre",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYTMzSTN3RmRRZDZkSTRTejdQRFBYWjh6ZEhpaVJFTjJfLW9CeGE2VFc2bUJiM1Q1VVBtakhBN201U2Q1c0FmN0ZCUnh0M00ySHF5X0ZuYzFwZV9odHYxRG1XV1AwOWxPOE04MjVZMFlKakFsMzViS2w0SU4tYVhxQmE1WFdLQ25raF9CdTFZdzhvM3VHZHNXRmx3aXJxb3lnMi1oUFd0T3RvZzQ4SGF1dTA4X3lLeDgwb25PYlBFNm9sUQ?oc=5",
-    "publicado_em": "2026-12-11T18:08:43Z"
+    "titulo": "FAES vs. Disenso: los 'think tank' ultraconservadores que marcarán al próximo gobierno",
+    "fonte": "elDiario.es",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbk1md1cwbU5mdjl3NlhxRTh3RmJnaWw0RG1QTHF0azRCR3BWU3M2NWtKN0VzQmdheHUyc1B3dnpMcnRrZFlocVoya1BpWmJHTC1Db0txejQzVjdTcHJQTHNUUC0xTVJ4UW8wMVJMNklCVF8zVWxiWmEtM2JZdlFuajhBR09KZjJxeU1Hd1lUOHAxV0hndm9FX1lvcGY0U1Qxc1FQWS1EcE1XdTFoRU1DZXlRWm1VVjlyMDVodtIBwgFBVV95cUxOY0tqWGlTV3UybGxuVEpUUklxNkFrc3JaVlZPTGFsdl82bXFmeV9VY0xQM3B1N205M25NSlJjNUNyMmxibzl4dmhua05KR01IMk44VG81U0tuY3JhcXhOVmlLd3J4RmxoUlNHaGszdVpEYzNVX2tCYnI3Y0xwVC1XREZ6VGRDVVd4ZWh3WmxIbG9DbG00S2pfcTBGdkdJZzFxTm5ZN2diZGd3S1lCZU8wOE8yLWp5b3VvT0s3VFJWVUpnQQ?oc=5",
+    "publicado_em": "2026-12-12T20:53:24Z"
    },
    {
     "pos": 3,
@@ -102,56 +65,22 @@
    },
    {
     "pos": 4,
-    "titulo": "La fundación Disenso, que preside Santiago Abascal, apuesta por un gobierno de coalición PP-Vox",
-    "fonte": "RTVE.es",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQm1OYXYzMUI3UldNa1ctUXBzS3h3ZDhta2xlQUtnNVNtOXRIVXhQdzJNU2VXbGJHUmUwOTZZZkVPeFZBSEhlajctNVBHUDM2TlhEYzdyTUxvUGhPRGVMQ0JwM0dTSlBYNmxRVEJRTlV6WE15MnM0YXktNWx3N2ktcS1jaUtqa3RoNHlMT2RrbWpGbFhFLXNJRnZETllXOGhaOVFKNEN6QzI?oc=5",
-    "publicado_em": "2026-12-09T21:41:14Z"
+    "titulo": "Disenso y los altavoces mediáticos de la derecha empujan a Abascal a entrar en el Gobierno de Feijóo",
+    "fonte": "infoLibre",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYTMzSTN3RmRRZDZkSTRTejdQRFBYWjh6ZEhpaVJFTjJfLW9CeGE2VFc2bUJiM1Q1VVBtakhBN201U2Q1c0FmN0ZCUnh0M00ySHF5X0ZuYzFwZV9odHYxRG1XV1AwOWxPOE04MjVZMFlKakFsMzViS2w0SU4tYVhxQmE1WFdLQ25raF9CdTFZdzhvM3VHZHNXRmx3aXJxb3lnMi1oUFd0T3RvZzQ4SGF1dTA4X3lLeDgwb25PYlBFNm9sUQ?oc=5",
+    "publicado_em": "2026-12-11T18:08:43Z"
    },
    {
     "pos": 5,
-    "titulo": "FAES vs. Disenso: los 'think tank' ultraconservadores que marcarán al próximo gobierno",
-    "fonte": "elDiario.es",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbk1md1cwbU5mdjl3NlhxRTh3RmJnaWw0RG1QTHF0azRCR3BWU3M2NWtKN0VzQmdheHUyc1B3dnpMcnRrZFlocVoya1BpWmJHTC1Db0txejQzVjdTcHJQTHNUUC0xTVJ4UW8wMVJMNklCVF8zVWxiWmEtM2JZdlFuajhBR09KZjJxeU1Hd1lUOHAxV0hndm9FX1lvcGY0U1Qxc1FQWS1EcE1XdTFoRU1DZXlRWm1VVjlyMDVodtIBwgFBVV95cUxOY0tqWGlTV3UybGxuVEpUUklxNkFrc3JaVlZPTGFsdl82bXFmeV9VY0xQM3B1N205M25NSlJjNUNyMmxibzl4dmhua05KR01IMk44VG81U0tuY3JhcXhOVmlLd3J4RmxoUlNHaGszdVpEYzNVX2tCYnI3Y0xwVC1XREZ6VGRDVVd4ZWh3WmxIbG9DbG00S2pfcTBGdkdJZzFxTm5ZN2diZGd3S1lCZU8wOE8yLWp5b3VvT0s3VFJWVUpnQQ?oc=5",
-    "publicado_em": "2026-12-12T20:53:24Z"
-   }
-  ],
-  "Foro Madrid": [
-   {
-    "pos": 1,
-    "titulo": "Segunda edicion del Madrid Foro Urbano Internacional",
-    "fonte": "Tectónica",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbkxJdWotRWJ1Y0hJaUVqaFlodnlQYmUzQUNMYWdJeTFuMUVmOFFoeHA4T1oyZ2tsUXdjVmsxbWE5Q0pkS19PMVFxTmtpUG1BUmdBNW1XNl94ckp1QXhySGdjYWd0dF9XUGdsc3h2ai00TElSMHhVbktiM1Q0SDRmVW5hX05zcUJYUk52NjNTdw?oc=5",
-    "publicado_em": "2026-12-11T17:13:11Z"
-   },
-   {
-    "pos": 2,
-    "titulo": "El COAM reúne a ‘think tanks’ internacionales en el 2º Madrid Foro Urbano Internacional",
-    "fonte": "Interempresas Media",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPazJCZ1VubkRWYm5fVVp2UkIyeEVSQmdGbENwamIzclZhckVaRGRIcUFjS2tJT1VPOWdKZHNzR0I1VXBXempqNXVlMzIxQVQ5UnpnZk91cDlfeVlMMmRocW8wRXBDS05raDZCcS00ZkhPeDFIdTNkTXBIVGxFSi1YMUE3Y3Y1VExobTl2QUROOG5idlFTWEp5TFhfNG5VaTd6NmtUandSdXUzRTBISm82M0pmRVlITmVfNkY5ZHRuTlk2VXFGcnplVW5HeVdObjNraDJfeEln?oc=5",
-    "publicado_em": "2026-12-10T09:49:32Z"
-   },
-   {
-    "pos": 3,
-    "titulo": "Madrid Foro Urbano Internacional 2026: el 14 y el 15 de diciembre os esperamos en el COAM para pensar las ciudades del futuro",
-    "fonte": "Xataka",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWUFTRno3QVkwWjktQ2dTLUg2UXJtY0Y1cS1aa2NrV3c3eXQ2emNnYXA5Wi1rc2h4VEtabDhJd3ZidmExSFRXSHN0M3hOTmQ1dldQbW1qc1A4dnJGM0F0M20tZEo1SmRBYTF0d3JwaFc3NVVYRG5hb3U1YW9TMU5oc3JzeE1nbkdidHpRMEl5U0pUZVk2VllCanlkVmxrc2g2YVBaQjJXcjBjN295THl0Q2RXVnhYZVdGMGJ0djBWMGNTM0Z2Tm95ZNIBzgFBVV95cUxOakJldldrZ01ZeDBWVkI2QUJXcmtsWDRLUXY5YmppUzNmemlIWGpiVGE2YkRvQUk0a096SmE5ZFJQWWlDT1BMWVVtRFZmdDFaZ1FWdFZBRlpDSU9tTkdfcmE1RGJFeEZjZFRMZnZYLWxHbmNWWHlYOGZBWjRKekhfcFdOSmFTb1pMT2Y0SFVndUNlTFlwRTBoZko2ZjFqREpiaDhGRi04QTFucC1hZmhQZTNfci1RNW1ac0ZYQ1lLbWxOVzg1azZCMFVLd2tKdw?oc=5",
-    "publicado_em": "2026-12-11T14:01:22Z"
-   },
-   {
-    "pos": 4,
-    "titulo": "Madrid acoge un foro internacional para pensar y mejorar las ciudades del futuro",
-    "fonte": "elDiario.es",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUjBNX2s4TWxxVlo0dmNVUFh0ZnlnbXYtc2xXakhJVmEwcTEzZ0picFg2T0ZpQ21aTDFvR3BjZnNGYzZQaWtkb1pvY1hycUVKX3duUl9lV1EtS3Juc3JyTklicDk1b3VYcEQwOVRQNTR3LTFVa2lGdHdxZzBQWkVOdGFqYVJ0azR1UGdnTHE0Z0pKSHJ6eHVMV2RFUU5yMGhOYmNTeUxRYktSWVhmZWpSNk1LZ9IBuAFBVV95cUxNNTZzaW5wWEFvUEhjRUR5M3pHbnRtUDN4bEFGay12MjlVVXJidnVFWjNmdHZzQkZEV09EandXVW8wZ2M1WUU0MTVjS1JuMVdUTGo2VU9ZREhTU0tBRERzZ1ZtdWxIT0NrOW9ONFdOUmNPMU9Eak9NV0J5RXdwR214RUhaZkp1QTJBMTROcDk4bHFBdUQ2UEhvdF84Tk44QWphRHhabTRlY2JSNk41V1ZkaVFXb0NMYUhi?oc=5",
-    "publicado_em": "2026-12-11T04:00:33Z"
-   },
-   {
-    "pos": 5,
-    "titulo": "MCA y Madrid Foro Empresarial reclaman suprimir el ‘bonus’ de Hacienda",
-    "fonte": "Interdiario",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZjdkMFN5RXFYdUR4c1FtN2VGUWFMcVFlR2s3WUxPcUF6ZzhzbXQzZmZDbnBPWkVIN05DeFh1bGg5NUtzUndfck82aFp2WnRGZkEyRzUzSEpfZnVEa1NFS0VUc0dLeHpnejhHWkwtZTBiaV9QM1M3c3M5NkVSX25OcVQ3QndRMmljbS1lYUxjbmdTRHZGWC13RlZmMTIyZXlTYlduNXdR?oc=5",
-    "publicado_em": "2026-12-10T09:08:00Z"
+    "titulo": "¿Qué implicaría que Exteriores estuviese en manos de Vox? El alcance real de la cartera que pretende Disenso",
+    "fonte": "Elplural.com",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaC1JTGdQb05kSmdUdlFidFpRUmtGZzhIU3VSMWtqMFdFVEFOYjhySTk1ZVUzVzUwQnJYSzhreUxNTjI4cEtRN0F2ajZjT1ZVa090RHZkV2tJMHFoNHB2VEp6QzBrVFpmTmdmMDV4T2ljWVFJQlF0ZzQ3TkxKNnAtcmkyU1JsZ1hFZmJQRVY3dDB5TFpKOGxnSUNYOHRMUnBsRFY0NDZ6TS12YktZbnlVWFM4OU9DTjJfczY4OHFWbkg5cWE2N3hyUEVzLXBmaGfSAdQBQVVfeXFMTll5MDdQcDZ2RW5lQjhiVi1vWUg3NDlLcmd5Y3RXZTU2Z0hmY29Lb3UwZndMSnZoZVlQV09rbmwtbW9NU3B3Y3FHMWNWX3Nkb2FwYXI1LW85cXp3RlV5UVJva2dGcldWSWxhdG1oSWl2VGlYU01kdVRQLXc5QUZZSUxRbUpBY0YyME5uRll6UjBOcHJoVWEzX2hWYlJRQlpHRk1maDM5Z244aFFWZVh4WTRsZWxDSFd2WlNfRjE4QXN4ZGpYRFBMbmVGekdjNEl4OVc3Umo?oc=5",
+    "publicado_em": "2026-12-12T05:00:00Z"
    }
   ]
  },
- "erros": []
+ "erros": [
+  "Santiago Abascal: HTTPError",
+  "Foro Madrid: HTTPError"
+ ]
 }
