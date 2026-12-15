@@ -1,229 +1,245 @@
 {
- "coletado_em_utc": "2026-12-14T01:01:23Z",
+ "coletado_em_utc": "2026-12-15T06:45:13Z",
  "geo": "ES",
  "fonte": "Google Trends · Em alta agora (RSS público)",
  "nota": "Lista que o Google publica no momento da leitura, na ordem dele. O volume é a faixa aproximada que o Google informa, não uma contagem. Uma leitura por execução; a lista muda ao longo do dia.",
  "itens": [
   {
    "pos": 1,
-   "termo": "spurs - clippers",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-14T00:20:00Z",
+   "termo": "alta cuina oberta barcelona",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-12-15T06:30:00Z",
    "noticias": [
     {
-     "titulo": "It’s time for Basketball: San Antonio Spurs vs Los Angeles Clippers",
-     "fonte": "Pounding The Rock",
-     "url": "https://www.poundingtherock.com/spurs-discussion-threads/111900/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-clippers"
+     "titulo": "Menús de alta cocina a 45 euros, así es la campaña que busca acercar lo mejor de la gastronomía al público local",
+     "fonte": "La Vanguardia",
+     "url": "https://www.lavanguardia.com/comer/al-dia/20261214/11708021/menus-alta-cocina-45-euros-asi-campana-busca-acercar-mejor-gastronomia-publico-local.html"
     },
     {
-     "titulo": "San Antonio plays Los Angeles, aims for 6th straight home win",
-     "fonte": "FOX Sports",
-     "url": "https://www.foxsports.com/articles/nba/san-antonio-plays-los-angeles-aims-for-6th-straight-home-win"
+     "titulo": "Barcelona lanza Alta Cuina Oberta: una semana de menús cerrados a 45 euros en restaurantes de autor y destacados de la ciudad",
+     "fonte": "El Periódico",
+     "url": "https://www.elperiodico.com/es/barcelona/20261214/barcelona-lanza-alta-cuina-catalana-semana-menus-45-euros-precio-especial-cocina-autor-enero-2027-137456078"
     },
     {
-     "titulo": "Los Angeles Clippers at San Antonio Spurs - NBA Game Summary - Dec 13, 2026",
-     "fonte": "USA Today",
-     "url": "https://www.usatoday.com/sports/nba/event/2026/3019284/summary/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=5"
+     "titulo": "Los mejores restaurantes de Barcelona ofrecerán 36.000 menús a 45 euros",
+     "fonte": "Diari ARA",
+     "url": "https://es.ara.cat/comer/mejores-restaurantes-barcelona-ofreceran-36-000-menus-45-euros_1_5942820.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 2,
-   "termo": "mecánico",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-14T00:20:00Z",
+   "termo": "jalen green",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-12-15T06:20:00Z",
    "noticias": [
     {
-     "titulo": "David Vázquez, mecánico: “En el 2027 puede que hagan pruebas en la ITV para detectar coches que tienen el filtro de partículas anulado”",
-     "fonte": "El Confidencial",
-     "url": "https://www.elconfidencial.com/motor/2026-12-13/mecanico-puede-hagan-pruebas-itv-detectar-coches-1qrt_4483011/"
+     "titulo": "Southwest Notes: Green, Harris, Marshall, Stewart",
+     "fonte": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-green-harris-marshall-stewart.html"
     },
     {
-     "titulo": "David Vázquez, mecánico: \"En 2027 pueden que hagan pruebas en la ITV para detectar los coches que tienen filtro de partículas anulado\"",
-     "fonte": "El Economista",
-     "url": "https://www.eleconomista.es/motor/noticias/14035799/12/26/david-vazquez-mecanico-en-2027-pueden-que-hagan-pruebas-en-la-itv-para-detectar-los-coches-que-tienen-filtro-de-particulas-anulado.html"
+     "titulo": "Pelicans pumped about ex-Suns' player Jalen Green after strong debut",
+     "fonte": "azcentral.com and The Arizona Republic",
+     "url": "https://www.azcentral.com/story/sports/nba/suns/2026/12/08/former-phoenix-suns-guard-jalen-green-plays-well-in-pelicans-debut-warriors-stephen-curry/93140176007/"
     },
     {
-     "titulo": "Juan José Ebenezer, mecánico: “Aunque salgas despacio tras arrancar el coche, esperar 30 segundos puede marcar la diferencia para el motor”",
-     "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/motor/20261213/11705686/juan-jose-ebenezer-mecanico-salgas-despacio-arrancar-coche-esperar-30-segundos-marcar-diferencia-motor-epm.html"
+     "titulo": "RJ Barrett (hamstring) out Monday vs. Hornets",
+     "fonte": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/rj-barrett-hamstring-out-monday-vs-hornets"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 3,
-   "termo": "portugal",
+   "termo": "joseba asiron",
    "trafego_aproximado": "100+",
-   "publicado_em": "2026-12-14T00:00:00Z",
+   "publicado_em": "2026-12-15T06:10:00Z",
    "noticias": [
     {
-     "titulo": "Itália derrota a Espanha e conquista pela primeira vez o Mundial Sub-17",
-     "fonte": "O GLOBO",
-     "url": "https://oglobo.globo.com/esportes/noticia/2026/12/13/italia-derrota-a-espanha-e-conquista-pela-primeira-vez-o-mundial-sub-17.ghtml"
+     "titulo": "UPN reclama a Asiron que abone personalmente las costas de su demanda contra Vox",
+     "fonte": "Demócrata",
+     "url": "https://www.democrata.es/actualidad/upn-reclama-a-asiron-que-abone-personalmente-las-costas-de-su-demanda-contra-vox/"
     },
     {
-     "titulo": "Espanha x Itália: Guille Ponce, Marco Company e Yeremaiah Ramos buscam a final da Copa do Mundo Sub-17",
-     "fonte": "Real Madrid CF | Web Oficial",
-     "url": "https://www.realmadrid.com/pt-PT/noticias/futebol/futebol-formacao/atualidade/espana-italia-guille-ponce-marco-company-y-yeremaiah-ramos-a-por-la-final-del-mundial-sub-17-12-12-2026"
+     "titulo": "Asirón rima con gorrón: todos pagaremos su juicio",
+     "fonte": "Navarra.com",
+     "url": "https://navarra.okdiario.com/opinion/javier-ancin/asiron-rima-gorron/20261214124436671066.html"
     },
     {
-     "titulo": "Quem sucede a Portugal como campeão do Mundo?",
-     "fonte": "A Bola",
-     "url": "https://www.abola.pt/noticias/quem-sucede-a-portugal-como-campeao-do-mundo-2026121310495445299"
+     "titulo": "El alcalde de Pamplona, de Bildu, usará 5.400 euros de dinero público para pagar las costas tras perder un...",
+     "fonte": "La Gaceta de la Iberosfera",
+     "url": "https://gaceta.es/espana/el-alcalde-de-pamplona-de-bildu-usara-5-400-euros-de-dinero-publico-para-pagar-las-costas-tras-perder-un-juicio-contra-vox-20261214-1617/"
     }
    ],
-   "cita_ator": false
+   "cita_ator": true
   },
   {
    "pos": 4,
-   "termo": "santa fe - bucaramanga",
-   "trafego_aproximado": "1000+",
-   "publicado_em": "2026-12-13T23:30:00Z",
+   "termo": "diario de sevilla",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-12-15T06:00:00Z",
    "noticias": [
     {
-     "titulo": "Santa Fe – Bucaramanga en vivo online: Liga BetPlay, en directo",
-     "fonte": "AS Colombia",
-     "url": "https://colombia.as.com/futbol/santa-fe-bucaramanga-en-vivo-online-liga-betplay-en-directo-f202612-d/"
+     "titulo": "Diario de Sevilla estrena este martes 'La Semana Nazarena', su newsletter dedicada a Dos Hermanas",
+     "fonte": "Diario de Sevilla",
+     "url": "https://www.diariodesevilla.es/doshermanas/diario-sevilla-estrena-martes-semana_0_2008738756.html"
     },
     {
-     "titulo": "Hugo Rodallega vivió un momento especial con un hincha de Independiente Santa Fe antes de la final de ida de la Liga BetPlay DIMAYOR II-2026.",
-     "fonte": "Infobae",
-     "url": "https://www.infobae.com/video/deportes/hugo-rodallega-vivio-un-momento-especial-con-un-hincha-de-independiente-santa-fe-antes-de-la-final-de-ida-de-la-liga-betplay-dimayor-ii-2026/peLMp63y/"
+     "titulo": "El cambio de uso del aparcamiento de la Concordia amenaza las estrellas de 22 hoteles",
+     "fonte": "Diario de Sevilla",
+     "url": "https://www.diariodesevilla.es/sevilla/cambio-aparcamiento-concordia-amenaza-estrellas_0_2008738006.html"
     },
     {
-     "titulo": "Drones, helicóptero y más de 1.200 policías: así blindarán El Campín para la final del fútbol colombiano",
-     "fonte": "Revista Semana",
-     "url": "https://www.semana.com/nacion/bogota/articulo/drones-helicoptero-y-mas-de-1200-policias-asi-blindaran-el-campin-para-la-final-del-futbol-colombiano/202641/"
+     "titulo": "Los proyectos fallidos de aparcamientos en el entorno del Centro de Sevilla",
+     "fonte": "ABC",
+     "url": "https://www.abc.es/sevilla/ciudad/proyectos-fallidos-aparcamientos-entorno-casco-historico-sevilla-20261214070506-nts.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 5,
-   "termo": "colo colo",
-   "trafego_aproximado": "100+",
-   "publicado_em": "2026-12-13T23:30:00Z",
+   "termo": "jazz - timberwolves",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-15T05:50:00Z",
    "noticias": [
     {
-     "titulo": "U de Chile gana la Copa Chile con el argentino Fernando Gago en el banquillo",
-     "fonte": "EFE - Agencia de noticias",
-     "url": "https://efe.com/deportes/2026-12-14/universidad-chile-campeon-copa-chile-colo-colo/"
+     "titulo": "Jazz - Timberwolves LIVE. NBA latest updates",
+     "fonte": "MARCA",
+     "url": "https://www.marca.com/en/basket/nba/jazz-timberwolves/2026/12/15/02_0202_20261215_7432_7426-live.html"
     },
     {
-     "titulo": "Arturo Vidal metió un gol al minuto 100 y llevó la final a los penales",
-     "fonte": "Teletrece",
-     "url": "https://www.t13.cl/noticia/deportes13/arturo-vidal-metio-gol-al-minuto-100-llevo-final-penales-13-12-2026"
+     "titulo": "Timberwolves Jazz Basketball",
+     "fonte": "Corsicana Daily Sun",
+     "url": "https://www.corsicanadailysun.com/sports/national_sports/timberwolves-jazz-basketball/image_7c33bc12-575e-5141-a61f-7a0e775666b9.html"
     },
     {
-     "titulo": "¡Notable! Gabriel Castellón le contuvo un penal a Maxi Romero y mantuvo el cero",
-     "fonte": "ESPN Argentina",
-     "url": "https://www.espn.com.ar/futbol/chile/nota/_/id/17637554/gabriel-castellon-penal-atajado-en-colo-colo-vs-universidad-de-chile-final-copa-chile"
+     "titulo": "Game Recap: Timberwolves 119, Jazz 115 (Dec. 14)",
+     "fonte": "NBA.com",
+     "url": "https://www.nba.com/watch/video/game-recap-timberwolves-119-jazz-115-dec-14"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 6,
-   "termo": "bulls - rockets",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-13T23:10:00Z",
+   "termo": "rockets - knicks",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-12-15T05:50:00Z",
    "noticias": [
     {
-     "titulo": "Can the Bulls SHOCK Kevin Durant & the 19-5 Rockets? | LIVE Pregame",
-     "fonte": "BVM Sports",
-     "url": "https://bvmsports.com/2026/12/13/can-the-bulls-shock-kevin-durant-the-19-5-rockets-live-pregame/"
+     "titulo": "Knicks vs. Rockets prediction, best bet: Points will be at a premium Monday night",
+     "fonte": "New York Post",
+     "url": "https://nypost.com/2026/12/14/betting/knicks-vs-rockets-prediction-nba-odds-picks-best-bet-monday/"
     },
     {
-     "titulo": "Kevin Durant and Rockets bring winning streak to Chicago",
-     "fonte": "The Daily News | Texas' Oldest Newspaper",
-     "url": "https://www.galvnews.com/news_reuters/sports/kevin-durant-and-rockets-bring-winning-streak-to-chicago/article_46e06c3b-c923-5658-8861-05e66d607c0b.html"
+     "titulo": "Licensable picture: NBA: New York Knicks at Houston Rockets",
+     "fonte": "Reuters Connect",
+     "url": "https://www.reutersconnect.com/item/nba-new-york-knicks-at-houston-rockets/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1OTE4OTI"
     },
     {
-     "titulo": "Bulls Bullets: Caleb Watches the Hawks! Giddey the Finisher",
-     "fonte": "Bleacher Nation",
-     "url": "https://www.bleachernation.com/bulls/2026/12/13/bulls-bullets-dec-13/"
+     "titulo": "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on New York Knicks at Houston Rockets",
+     "fonte": "Oddschecker",
+     "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261214-polymarket-promo-code-deposit-$10-get-a-$25-bonus-on-new-york-knicks-at-houston-rockets"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 7,
-   "termo": "aday mara",
-   "trafego_aproximado": "500+",
-   "publicado_em": "2026-12-13T23:10:00Z",
+   "termo": "diario de burgos",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-12-15T05:50:00Z",
    "noticias": [
     {
-     "titulo": "Partidazo de Aday Mara (17+12) que algún día logrará un triple-doble",
-     "fonte": "MARCA",
-     "url": "https://www.marca.com/baloncesto/nba/2026/12/14/partidazo-aday-mara-17-12-algun-dia-lograra-triple-doble.html"
+     "titulo": "Atascos hasta el jueves en la salida de Burgos a Madrid",
+     "fonte": "Diario de Burgos",
+     "url": "https://www.diariodeburgos.es/noticia/z60f263fe-576e-4fba-93cf6eddd7b43adc/202612/atascos-hasta-el-jueves-en-la-salida-de-burgos-a-madrid"
     },
     {
-     "titulo": "Aday Mara regresa a la titularidad por todo lo alto en la victoria de los Thunder (116-110)",
-     "fonte": "Heraldo de Aragón",
-     "url": "https://www.heraldo.es/noticias/deportes/2026/12/14/aday-mara-regresa-titularidad-por-todo-alto-victoria-oklahoma-116-110-2076901.html"
+     "titulo": "El asfaltado de la BU-11 colapsa la Plaza del Rey",
+     "fonte": "Diario de Burgos",
+     "url": "https://www.diariodeburgos.es/noticia/zc1b92f24-bb4c-4362-ae8624978a113819/202612/la-plaza-del-rey-se-colapsa-por-el-asfaltado-de-la-bu-11"
     },
     {
-     "titulo": "Phoenix Suns vs Oklahoma City Thunder: estadísticas previas y datos en directo | NBA 2026/2027",
-     "fonte": "Diario AS",
-     "url": "https://as.com/resultados/baloncesto/nba/2026_2027/directo/regular_a_48_6b0ab4adda33575/previa/"
+     "titulo": "Burgos lucha con drones contra la avispa asiática",
+     "fonte": "Diario de Burgos",
+     "url": "https://www.diariodeburgos.es/noticia/z7aea1bca-4fb2-40ce-a88d078676c6c729/202612/burgos-lucha-con-drones-contra-la-avispa-asiatica"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 8,
-   "termo": "los gal",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-13T23:10:00Z",
+   "termo": "eldiario.es",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2026-12-15T05:30:00Z",
    "noticias": [
     {
-     "titulo": "Los archivos de Mitterrand revelan que Felipe González conocía las acciones de los GAL",
+     "titulo": "Así te hemos contado la última hora sobre la actualidad política del 14 de diciembre de 2026",
      "fonte": "elDiario.es",
-     "url": "https://www.eldiario.es/politica/archivos-mitterrand-revelan-felipe-gonzalez-conocia-acciones-gal_1_13727345.html"
+     "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13733867.html"
     },
     {
-     "titulo": "EH Bildu y EH Bai exigen esclarecer las responsabilidades de los dos Estados en los GAL",
-     "fonte": "naiz:",
-     "url": "https://www.naiz.eus/es/info/noticia/20261213/eh-bildu-y-eh-bai-exigen-esclarecer-las-responsabilidades-de-los-dos-estados-en-los-gal"
+     "titulo": "Feijóo se abre a la “remigración” de Vox con una versión limitada: expulsar a los inmigrantes que delincan y recortar derechos a los irregulares",
+     "fonte": "EL PAÍS",
+     "url": "https://elpais.com/espana/2026-12-15/feijoo-se-abre-a-la-remigracion-de-vox-con-una-version-limitada-expulsar-a-los-inmigrantes-que-delincan-y-recortar-derechos-a-los-irregulares.html"
     },
     {
-     "titulo": "EH Bildu y EH Bai reclaman a España y Francia que desclasifiquen los documentos oficiales de los GAL",
-     "fonte": "LaSexta",
-     "url": "https://www.lasexta.com/noticias/nacional/bildu-bai-piden-estados-espanol-frances-que-desclasifiquen-documentos-oficiales-gal-ponen-felipe-gonzalez-punto-mira_202612136b1edb079b69b52b4e3fa5e9.html"
+     "titulo": "Feijóo encaja la \"remigración\" para atar a Abascal a la coalición pero Vox también exige el \"retorno de los que vivan de subsidios\"",
+     "fonte": "El Mundo",
+     "url": "https://www.elmundo.es/espana/2026/12/14/6b2054ccfc6c83a10b8b45a5.html"
+    }
+   ],
+   "cita_ator": true
+  },
+  {
+   "pos": 9,
+   "termo": "bulls - heat",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-15T05:10:00Z",
+   "noticias": [
+    {
+     "titulo": "Giddey sparks Bulls fightback, but Heat hold on late",
+     "fonte": "Basketball.com.au",
+     "url": "https://www.basketball.com.au/news/aussies-in-nba-results-december-15-2026-josh-giddey"
+    },
+    {
+     "titulo": "Giannis Antetokounmpo posts triple-double in win",
+     "fonte": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/giannis-antetokounmpo-posts-triple-double-in-win"
+    },
+    {
+     "titulo": "Chicago Bulls vs. Miami Heat - 1st Half Highlights",
+     "fonte": "NBA.com",
+     "url": "https://www.nba.com/watch/video/chicago-bulls-vs-miami-heat-1st-half-highlights-3"
     }
    ],
    "cita_ator": false
   },
   {
-   "pos": 9,
-   "termo": "resultados quiniela",
-   "trafego_aproximado": "100+",
-   "publicado_em": "2026-12-13T22:50:00Z",
-   "noticias": [],
-   "cita_ator": false
-  },
-  {
    "pos": 10,
-   "termo": "bayern de múnich",
-   "trafego_aproximado": "1000+",
-   "publicado_em": "2026-12-13T22:40:00Z",
+   "termo": "toni ruiz",
+   "trafego_aproximado": "2000+",
+   "publicado_em": "2026-12-15T04:40:00Z",
    "noticias": [
     {
-     "titulo": "El Bayern se desploma",
-     "fonte": "MARCA",
-     "url": "https://www.marca.com/futbol/bundesliga/cronica/2026/12/13/bayern-desploma.html"
+     "titulo": "La cúpula de Mango y la élite catalana cierran filas con los Andic en la investigación por la muerte del empresario",
+     "fonte": "El Mundo",
+     "url": "https://www.elmundo.es/cataluna/2026/12/15/6b20543be85ece65788b457d.html"
     },
     {
-     "titulo": "Hoffenheim – Bayern de Munich el partido de fútbol de la jornada 13 de la Bundesliga, en directo",
+     "titulo": "El CEO de Mango ratifica que Jonathan Andic sabía que iba a dejar la gestión de la empresa",
      "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/deportes/futbol/20261213/31017/hoffenheim-bayern-de-munich-bundesliga-ca-en-directo-ctx.html"
+     "url": "https://www.lavanguardia.com/sucesos/20261214/11707998/consejero-delegado-mango-declara-segundo-aniversario-muerte-isak-andic.html"
     },
     {
-     "titulo": "A Luis Díaz no le sale una en Alemania: video del increíble penalti que cometió en el juego entre Bayern Múnich y Hoffenheim",
-     "fonte": "El Tiempo",
-     "url": "https://www.eltiempo.com/deportes/futbol-internacional/a-luis-diaz-no-le-sale-una-en-alemania-video-del-increible-penalti-que-cometio-en-el-juego-entre-bayern-munich-y-hoffenheim-3609043"
+     "titulo": "Dos años del caso Andic: la mala relación del fundador de Mango con su hijo, terapia familiar y un arresto por presunto asesinato",
+     "fonte": "LaSexta",
+     "url": "https://www.lasexta.com/noticias/sociedad/dos-anos-caso-andic-mala-relacion-fundador-mango-hijo-terapia-familiar-arresto-presunto-asesinato_202612146b202c49ecb81f0eaeeb5e3f.html"
     }
    ],
    "cita_ator": false
