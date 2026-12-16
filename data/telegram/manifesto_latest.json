@@ -1,5 +1,5 @@
 {
- "run_started_utc": "2026-12-16T00:49:01Z",
+ "run_started_utc": "2026-12-16T15:41:28Z",
  "rede": "telegram",
  "ferramenta": "prévia pública t.me/s (sem login)",
  "modo": "carga",
@@ -34,13 +34,13 @@
   {
    "ator_id": "disenso",
    "canal": "fdisenso",
-   "lidas_nesta_execucao": 138,
-   "no_acervo": 138,
+   "lidas_nesta_execucao": 139,
+   "no_acervo": 139,
    "paginas_lidas": 8,
    "cobertura": "completa: a leitura chegou à data inicial do período",
    "erro": null,
    "mais_antiga": "2026-02-16T16:57:40Z",
-   "mais_recente": "2026-12-11T16:04:29Z"
+   "mais_recente": "2026-12-16T11:51:49Z"
   }
  ],
  "status": "ok"

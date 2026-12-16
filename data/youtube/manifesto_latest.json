@@ -1,5 +1,5 @@
 {
- "run_started_utc": "2026-12-16T00:48:48Z",
+ "run_started_utc": "2026-12-16T15:41:10Z",
  "rede": "youtube",
  "ferramenta": "YouTube Data API v3 (channels, playlistItems, videos)",
  "modo": "carga",
@@ -51,7 +51,7 @@
    "itens": 1400,
    "posts_do_perfil": 1316,
    "lidos_no_periodo": 1316,
-   "novos": 2,
+   "novos": 0,
    "indisponiveis": 0,
    "mais_antigo": "2026-02-16T12:16:56Z",
    "mais_recente": "2026-12-15T10:04:51Z",
@@ -64,7 +64,7 @@
    "perfil": "@fundaciondisenso",
    "pedido": "lista de envios até a data inicial",
    "universo": {
-    "posts_total_plataforma": 339,
+    "posts_total_plataforma": 340,
     "posts_total_nota": "videoCount: vídeos públicos de toda a vida do canal",
     "seguidores": 22400,
     "nome_exibido": "Fundación Disenso",
@@ -73,12 +73,12 @@
     "posts_no_periodo_nota": "⛔ o YouTube não informa o total por período; a lista de envios lida até a data inicial cobre o período"
    },
    "itens": 150,
-   "posts_do_perfil": 85,
-   "lidos_no_periodo": 85,
-   "novos": 0,
+   "posts_do_perfil": 86,
+   "lidos_no_periodo": 86,
+   "novos": 1,
    "indisponiveis": 0,
    "mais_antigo": "2026-02-16T11:41:24Z",
-   "mais_recente": "2026-10-22T21:11:55Z",
+   "mais_recente": "2026-12-16T10:19:15Z",
    "erro": null,
    "cobertura": "completa: a lista de envios do canal foi lida até a data inicial"
   },
@@ -119,7 +119,7 @@
    "motivo": "não localizado"
   }
  ],
- "posts_novos": 2,
- "posts_no_acervo": 1465,
+ "posts_novos": 1,
+ "posts_no_acervo": 1466,
  "status": "ok"
 }
