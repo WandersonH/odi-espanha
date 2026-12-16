@@ -1,229 +1,245 @@
 {
- "coletado_em_utc": "2026-12-16T04:24:21Z",
+ "coletado_em_utc": "2026-12-16T19:31:37Z",
  "geo": "ES",
  "fonte": "Google Trends · Em alta agora (RSS público)",
  "nota": "Lista que o Google publica no momento da leitura, na ordem dele. O volume é a faixa aproximada que o Google informa, não uma contagem. Uma leitura por execução; a lista muda ao longo do dia.",
  "itens": [
   {
    "pos": 1,
-   "termo": "américa - once caldas",
-   "trafego_aproximado": "100+",
-   "publicado_em": "2026-12-16T03:40:00Z",
-   "noticias": [],
+   "termo": "météo demain",
+   "trafego_aproximado": "2000+",
+   "publicado_em": "2026-12-16T19:20:00Z",
+   "noticias": [
+    {
+     "titulo": "Météo : défilé de perturbations à partir de mercredi, une possible tempête ce week-end ?",
+     "fonte": "Sud Ouest",
+     "url": "https://www.sudouest.fr/environnement/climat/meteo-defile-de-perturbations-a-partir-de-mercredi-une-possible-tempete-ce-week-end-31926316.php"
+    },
+    {
+     "titulo": "Météo : pluies et vent en fin de semaine",
+     "fonte": "METEO France",
+     "url": "https://meteofrance.com/actualites/meteo-temps-plus-perturbe-en-fin-de-semaine"
+    },
+    {
+     "titulo": "Météo aujourd'hui : grisaille au nord, soleil au sud-est, jusqu'à 16°C à Perpignan",
+     "fonte": "La Chaîne Météo",
+     "url": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-14/meteo-aujourd-hui-grisaille-au-nord-soleil-au-sud-est-jusqu-a-16-c-a-perpignan-95157"
+    }
+   ],
    "cita_ator": false
   },
   {
    "pos": 2,
-   "termo": "cavaliers - spurs",
+   "termo": "fc bayern de múnic - fc barcelona",
    "trafego_aproximado": "500+",
-   "publicado_em": "2026-12-16T01:20:00Z",
+   "publicado_em": "2026-12-16T19:20:00Z",
    "noticias": [
     {
-     "titulo": "It’s time for Basketball: San Antonio Spurs at Cleveland Cavaliers",
-     "fonte": "Pounding The Rock",
-     "url": "https://www.poundingtherock.com/spurs-discussion-threads/112063/its-time-for-basketball-san-antonio-spurs-at-cleveland-cavaliers"
+     "titulo": "Bayern München vs. FC Barcelona live: TV-Sender, Live-Stream und Anstoßzeit",
+     "fonte": "SPOX",
+     "url": "https://www.spox.com/fussball/news/Bayern%20M%C3%BCnchen-vs-FC%20Barcelona-heute-live-sehen-wer-zeigt-uebertraegt-das-spiel-im-tv-und-livestream/blt1679f40971c3d5f5"
     },
     {
-     "titulo": "Licensable picture: NBA: San Antonio Spurs at Cleveland Cavaliers",
-     "fonte": "Reuters Connect",
-     "url": "https://www.reutersconnect.com/item/nba-san-antonio-spurs-at-cleveland-cavaliers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1OTgxNTA"
+     "titulo": "Die Sport-Höhepunkte am Mittwoch, 16. Dezember",
+     "fonte": "Yahoo Nachrichten",
+     "url": "https://de.nachrichten.yahoo.com/sport/sport-h%C3%B6hepunkte-mittwoch-16-dezem-043727899.html"
     },
     {
-     "titulo": "Just the SIXTH rookie in NBA history to have 5+ three-pointers and 5+ steals in a game 👏 #spurs #nba",
-     "fonte": "BVM Sports",
-     "url": "https://bvmsports.com/2026/12/14/just-the-sixth-rookie-in-nba-history-to-have-5-three-pointers-and-5-steals-in-a-game-%F0%9F%91%8F-spurs-nba/"
+     "titulo": "Clara Serrajordi von Barcelona fordert Klara Bühl im Schach heraus",
+     "fonte": "BILD",
+     "url": "https://www.bild.de/sport/fussball/clara-serrajordi-von-barcelona-fordert-klara-buehl-im-schach-heraus-6b2285880a225cf940a84628"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 3,
-   "termo": "en tierra lejana",
+   "termo": "rayo majadahonda - osasuna",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-16T00:20:00Z",
+   "publicado_em": "2026-12-16T19:20:00Z",
    "noticias": [
     {
-     "titulo": "En tierra lejana - Emitido en TV (14-12-26)",
-     "fonte": "atresplayer",
-     "url": "https://www.atresplayer.com/antena3/series/en-tierra-lejana/temporada-2/emitido-en-tv-14-12-26_6b1aac30e0a713000765e16b/"
+     "titulo": "Rayo Majadahonda - Osasuna, en directo: la Copa no admite errores",
+     "fonte": "Diario de Navarra",
+     "url": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/16/rayo-majadahonda-osasuna-directo-copa-no-admite-errores-846107-32.html"
     },
     {
-     "titulo": "El lunes y el martes, en En tierra lejana: Boran se alía con Sadakat para recuperar a Alya, ¿conseguirán separarla de Cihan?",
-     "fonte": "Antena 3",
-     "url": "https://www.antena3.com/series/tierra-lejana/avances/lunes-martes-boran-alia-sadakat-recuperar-alya-conseguiran-separarla-cihan_202612116b1c0a04ecb81f0eaee93c30.html"
+     "titulo": "Osasuna cita a 22 jugadores para visitar al Rayo Majadahonda",
+     "fonte": "Osasuna",
+     "url": "https://www.osasuna.es/osasuna-convocatoria-rayomajadahonda-copadelrey"
     },
     {
-     "titulo": "Zerrin se enfrenta a una decisión crucial en 'En tierra lejana': avance del capítulo 45 del martes 15 de diciembre de la serie turca de Antena 3",
-     "fonte": "Diez Minutos ES",
-     "url": "https://www.diezminutos.es/telenovela/turcas/a74690718/en-tierra-lejana-capitulo-45-avance-martes-15-de-diciembre-de-la-serie-turca-de-antena-3/"
+     "titulo": "Rayo Majadahonda – Osasuna: horario y dónde ver hoy por TV el partido de fútbol de la Copa del Rey",
+     "fonte": "La Vanguardia",
+     "url": "https://www.lavanguardia.com/deportes/futbol/20261216/280415/horario-partido-ca-rayo-majadahonda-osasuna-ctx.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 4,
-   "termo": "maria jose suarez",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-16T00:20:00Z",
+   "termo": "bayern de múnich - barcelona",
+   "trafego_aproximado": "2000+",
+   "publicado_em": "2026-12-16T19:10:00Z",
    "noticias": [
     {
-     "titulo": "María José Suárez, sobre la crianza de su hijo, a Lecturas: “Le dejo un poco hacer lo que quiera porque yo creo que también conmigo fueron así y es lo que me inculcaron”",
-     "fonte": "Lecturas",
-     "url": "https://www.lecturas.com/actualidad/maria-jose-suarez-sobre-crianza-su-hijo-a-lecturas-le-dejo-poco-hacer-que-quiera-porque-yo-creo-que-tambien-conmigo-fueron-asi-y-es-que-me-inculcaron_202839"
+     "titulo": "Bayern de Múnich - Barça femenino, en directo hoy: partido de la Women's Champions League, en vivo",
+     "fonte": "SPORT",
+     "url": "https://www.sport.es/es/noticias/barca/futbol-femenino/bayern-munich-barca-femenino-directo-137570954"
     },
     {
-     "titulo": "Mar Flores, María José Suárez, Mario Vaquerizo y Grison hablan en La cena de los idiotas de lo que la fama esconde",
-     "fonte": "Proamagna",
-     "url": "https://proamagna.com/mar-flores-maria-jose-suarez-mario-vaquerizo-y-grison-hablan-en-la-cena-de-los-idiotas-de-lo-que-la-fama-esconde/"
+     "titulo": "Bayern - FC Barcelona en directo: UEFA Champions League Femenina hoy en vivo",
+     "fonte": "Diario AS",
+     "url": "https://as.com/futbol/femenino/bayern-fc-barcelona-en-directo-uefa-champions-league-femenina-hoy-en-vivo-f202612-d/"
     },
     {
-     "titulo": "Mario Vaquerizo carga contra la cultura de la cancelación y defiende a Mar Flores: “Lo que han hecho con esta señora ha sido delincuencia”",
-     "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/television/20261209/11704021/mario-vaquerizo-carga-cultura-cancelacion-defiende-mar-flores-han-hecho-senora-sido-delincuencia.html"
+     "titulo": "Once de gala azulgrana para sellar el liderato ante el Bayern",
+     "fonte": "Mundo Deportivo",
+     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263937/once-gala-azulgrana-sellar-liderato-bayern.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 5,
-   "termo": "mar flores",
-   "trafego_aproximado": "500+",
-   "publicado_em": "2026-12-15T23:40:00Z",
+   "termo": "sant andreu - valencia c. f.",
+   "trafego_aproximado": "1000+",
+   "publicado_em": "2026-12-16T19:10:00Z",
    "noticias": [
     {
-     "titulo": "Lara Ferreiro, psicóloga: \"En la relación de Mar Flores y Carlo Costanzia aparece un movimiento pendular: se busca la cercanía, pero si las expectativas no se cumplen, se produce un alejamiento\"",
-     "fonte": "Semana",
-     "url": "https://www.semana.es/corazon/lara-ferreiro-psicologa-en-la-relacion-de-mar-flores-y-carlo-costanzia-aparece-un-movimiento-pendular-se-busca-la-cercania-pero-si-las-expectativas-no-se-cumplen-se-produce-un-alejamiento_2823824"
+     "titulo": "UE Sant Andreu - Valencia, hoy en directo: última hora de la Copa del Rey en vivo",
+     "fonte": "Diario AS",
+     "url": "https://as.com/futbol/copa_del_rey/ue-sant-andreu-valencia-hoy-en-directo-ultima-hora-de-la-copa-del-rey-en-vivo-f202612-d/"
     },
     {
-     "titulo": "Lara Ferreiro, psicóloga: \"Mar Flores puede amar profundamente a su hijo y, al mismo tiempo, él puede haber experimentado determinados periodos de soledad, incomprensión o distancia\"",
-     "fonte": "Semana",
-     "url": "https://www.semana.es/corazon/lara-ferreiro-psicologa-mar-flores-puede-amar-profundamente-su-hijo-mismo-tiempo-carlo-puede-haber-experimentado-determinados-periodos-soledad-incomprension-distancia_2823711"
+     "titulo": "El Valencia visita al Sant Andreu en Copa del Rey: un histórico del fútbol modesto con ganas de revancha",
+     "fonte": "RTVE.es",
+     "url": "https://www.rtve.es/deportes/20261216/sant-andreu-valencia-copa-rey-previa/17356257.shtml"
     },
     {
-     "titulo": "Luis Pliego, director de Lecturas: \"Carlo Costanzia cerró su negocio a los ocho meses con una deuda de 34.000 euros. Facturó unos 1000 euros al mes cuando pagaba un alquiler de 700 euros\"",
-     "fonte": "Lecturas",
-     "url": "https://www.lecturas.com/actualidad/luis-pliego-director-lecturas-carlo-costanzia-cerro-su-negocio-a-ocho-meses-deuda-34000-euros-facturo-unos-1000-euros-mes-cuando-pagaba-alquiler-700-euros_202924"
+     "titulo": "L'INFORMATIU DEL VALENCIA CF - 16/12/26",
+     "fonte": "Valencia CF",
+     "url": "https://www.valenciacf.com/linformatiu-del-valencia-cf---16/12/26"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 6,
-   "termo": "ciberataque redsys bancos",
-   "trafego_aproximado": "5000+",
-   "publicado_em": "2026-12-15T23:30:00Z",
+   "termo": "miguel lago",
+   "trafego_aproximado": "1000+",
+   "publicado_em": "2026-12-16T19:10:00Z",
    "noticias": [
     {
-     "titulo": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
-     "fonte": "EL PAÍS",
-     "url": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html"
+     "titulo": "El gran refugio familiar de Miguel Lago, fuera de Madrid: entre pazos, la ría y una gran feria gastronómica",
+     "fonte": "Vanitatis",
+     "url": "https://www.vanitatis.elconfidencial.com/famosos/2026-12-15/miguel-lago-pueblo-familia-vilagarcia-de-aurosa-que-ver_4484919/"
     },
     {
-     "titulo": "Lo que se sabe y lo que no del ciberataque a Redsys: por qué los bancos no avisaron antes y cómo evitar estos fraudes en el futuro",
-     "fonte": "LaSexta",
-     "url": "https://www.lasexta.com/noticias/economia/que-sabe-que-ciberataque-redsys-que-bancos-avisaron-antes-como-evitar-estos-fraudes-futuro_202612156b218a7781f7a51c689ee7a3.html"
+     "titulo": "El refugio familiar de Miguel Lago está fuera de Madrid: un pueblo marinero de ría entre pazos y la mejor almeja de Carril",
+     "fonte": "Directo al Paladar",
+     "url": "https://www.directoalpaladar.com/viajes/refugio-familiar-miguel-lago-esta-fuera-madrid-pueblo-marinero-ria-pazos-mejor-almeja-carril"
     },
     {
-     "titulo": "Kontsumobide llama a extremar la precaución en los pagos online tras la brecha de seguridad confirmada en Redsys",
-     "fonte": "Euskadi.eus",
-     "url": "https://www.euskadi.eus/gobierno-vasco/-/nota_prensa/2026/kontsumobide-llama-a-extremar-la-precaucion-en-los-pagos-online-tras-la-brecha-de-seguridad-confirmada-en-redsys/"
+     "titulo": "El refugio familiar de Miguel Lago: un municipio de Pontevedra con pazos históricos, vistas a la ría y una importante feria gastronómica",
+     "fonte": "SensaCine.com",
+     "url": "https://www.sensacine.com/noticias/series/noticia-1000237484/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 7,
-   "termo": "avengers doomsday",
-   "trafego_aproximado": "2000+",
-   "publicado_em": "2026-12-15T23:20:00Z",
+   "termo": "mirandés - deportivo",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2026-12-16T19:10:00Z",
    "noticias": [
     {
-     "titulo": "'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service",
-     "fonte": "Variety",
-     "url": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/"
+     "titulo": "Mirandés - Deportivo en directo: Copa del Rey hoy, en vivo",
+     "fonte": "Diario AS",
+     "url": "https://as.com/futbol/copa_del_rey/mirandes-deportivo-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/"
     },
     {
-     "titulo": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
-     "fonte": "IndieWire",
-     "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
+     "titulo": "Mirandés-Dépor, en directo | Minuto a minuto y resultado de los dieciséisavos de Copa del Rey",
+     "fonte": "DXT Campeón",
+     "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/mirandes-depor-en-directo-minuto-a-minuto-y-resultado-de-los-dieciseisavos-de-copa-del-rey-897135.html"
     },
     {
-     "titulo": "Avengers: Doomsday review: 'Lazy' Marvel superhero mega-blockbuster gives 'fans just what they want' ★★★☆☆",
-     "fonte": "BBC",
-     "url": "https://www.bbc.com/culture/article/20261215-avengers-doomsday-review"
+     "titulo": "Mirandés - Deportivo: horario, dónde ver hoy en TV y canal del partido de Copa del Rey",
+     "fonte": "MARCA",
+     "url": "https://www.marca.com/futbol/copa-rey/2026/12/16/mirandes-deportivo-horario-ver-hoy-tv-canal-partido-copa-rey.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 8,
-   "termo": "entre tierras",
+   "termo": "premios oscar 2027",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-15T23:20:00Z",
+   "publicado_em": "2026-12-16T19:10:00Z",
    "noticias": [
     {
-     "titulo": "Cambio de estrategia: Antena 3 acelera el desenlace de 'Entre Tierras' con un maratón de tres horas",
-     "fonte": "El Confidencial",
-     "url": "https://www.elconfidencial.com/television/series-tv/2026-12-15/cambio-estrategia-maraton-antena3-entre-tierras_4484757/"
+     "titulo": "'The Odyssey' lidera las listas preliminares de los Óscar con presencia de 'Digger', 'La bola negra' y Taylor Swift",
+     "fonte": "EFE - Agencia de noticias",
+     "url": "https://efe.com/cultura/2026-12-16/premios-oscar-listas-preliminares-nominaciones-2027/"
     },
     {
-     "titulo": "María intenta convencer a Begoña para que forme parte de la cooperativa, ¿recuperarán juntas las tierras?",
-     "fonte": "atresplayer",
-     "url": "https://www.atresplayer.com/antena3/series/entre-tierras/clips/maria-intenta-convencer-begona-que-forme-parte-cooperativa-recuperaran-juntas-tierras_6b1bca30be4e3a0007acefa6/"
+     "titulo": "Shortlist de los Oscar 2027: qué es y qué pasará con Taylor Swift y 'La bola negra' de Los Javis",
+     "fonte": "LOS40",
+     "url": "https://los40.com/2026/12/15/shortlist-de-los-oscar-2027-que-es-y-que-pasara-con-taylor-swift-y-la-bola-negra-de-los-javis/"
     },
     {
-     "titulo": "La historia llega a su fin: el próximo jueves, gran final de Entre tierras",
-     "fonte": "Antena 3",
-     "url": "https://www.antena3.com/series/entre-tierras/historia-llega-fin-gran-final_202612126b1d6180086add055fe9ed93.html"
+     "titulo": "La Academia de Hollywood anunció los precandidatos al Óscar en 12 categorías: figuran 'La odisea' y 'La bola negra'",
+     "fonte": "El Tiempo",
+     "url": "https://www.eltiempo.com/cultura/cine-y-tv/la-academia-de-hollywood-anuncio-los-precandidatos-al-oscar-en-12-categorias-figuran-la-odisea-y-la-bola-negra-3609610"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 9,
-   "termo": "nasdaq-100",
+   "termo": "soraya sáenz de santamaría",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-15T22:50:00Z",
+   "publicado_em": "2026-12-16T19:00:00Z",
    "noticias": [
     {
-     "titulo": "Anthropic is joining the Nasdaq-100, and CoreWeave is getting kicked out",
-     "fonte": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/video/anthropic-is-joining-the-nasdaq-100-and-coreweave-is-getting-kicked-out-151705858.html"
+     "titulo": "Rovi nombra consejera a la ex vicepresidenta Soraya Sáenz de Santamaría para reemplazar a Fátima Báñez",
+     "fonte": "El Mundo",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22d00ffdddff19468b456f.html"
     },
     {
-     "titulo": "Anthropic, PBC(NasdaqGS: ANT) added to Russell Small Cap Comp Growth Benchmark",
-     "fonte": "marketscreener.com",
-     "url": "https://www.marketscreener.com/news/anthropic-pbc-nasdaqgs-ant-added-to-russell-small-cap-comp-growth-benchmark-ce7850d9d08cf623"
+     "titulo": "Rovi nombra consejera a la exvicepresidenta del Gobierno Soraya Saénz de Santamaría",
+     "fonte": "ABC",
+     "url": "https://www.abc.es/economia/rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-20261216185114-nt.html"
     },
     {
-     "titulo": "CoreWeave Stock Risks Record Low Before Nasdaq 100 Removal Despite Jane Street Backing",
-     "fonte": "Benzinga",
-     "url": "https://www.benzinga.com/markets/equities/26/12/64104148/coreweave-stock-risks-record-low-before-nasdaq-100-removal-despite-jane-street-backing"
+     "titulo": "Rovi nombra consejera a Soraya Sáenz de Santamaría para cubrir la vacante de Fátima Báñez",
+     "fonte": "Expansión",
+     "url": "https://www.expansion.com/empresas/industria/2026/12/16/rovi-nombra-consejera-soraya-saenz-santamaria-sustitucion-fatima-banez.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 10,
-   "termo": "gonzalo miro",
-   "trafego_aproximado": "500+",
-   "publicado_em": "2026-12-15T22:40:00Z",
+   "termo": "brasil",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-16T19:00:00Z",
    "noticias": [
     {
-     "titulo": "El tormentoso noviazgo de Gonzalo Miró y Eugenia Martínez de Irujo: \"Un día estábamos en un pueblecito muy bonito dando un paseo y un turista nos sacó fotos\"",
-     "fonte": "Lecturas",
-     "url": "https://www.lecturas.com/epoca-dorada/gonzalo-miro-y-eugenia-martinez-irujo_202796"
+     "titulo": "Fórum lança 14 propostas por uma nova economia no Brasil",
+     "fonte": "Valor Econômico",
+     "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/16/forum-lanca-14-propostas-por-uma-nova-economia-no-brasil-1.ghtml"
     },
     {
-     "titulo": "¿Por qué no se emite La Revuelta hoy 15 de diciembre? Te explicamos el motivo",
-     "fonte": "RTVE.es",
-     "url": "https://www.rtve.es/play/noticias/20261215/no-se-emite-revuelta-15-diciembre-explicamos-motivo/17358583.shtml"
+     "titulo": "Fórum lança 14 propostas por uma nova economia no Brasil",
+     "fonte": "MT de Fato",
+     "url": "https://mtdefato.com.br/economia/forum-lanca-14-propostas-por-uma-nova-economia-no-brasil/"
     },
     {
-     "titulo": "TVE toma medidas con ‘La Revuelta’ este martes",
-     "fonte": "Diario AS",
-     "url": "https://as.com/tikitakas/television/tve-toma-medidas-con-la-revuelta-este-martes-f202612-n/"
+     "titulo": "Josias de Souza: Diplomacia da vara curta: Lula cutucou Trump no quintal dele",
+     "fonte": "UOL Notícias",
+     "url": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/12/16/diplomacia-da-vara-curta-lula-cutucou-trump-no-quintal-dele.htm"
     }
    ],
    "cita_ator": false

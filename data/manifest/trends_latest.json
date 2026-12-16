@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "stage": "coleta-trends",
-  "run_started_utc": "2026-12-16T04:21:06Z",
+  "run_started_utc": "2026-12-16T19:28:32Z",
   "config": {
     "nota": "Google Trends, Espanha. Os valores vão de 0 a 100 e são relativos DENTRO de cada consulta: não são número de buscas e não se comparam entre consultas. Cada consulta é uma amostra do Google; repetir a mesma consulta pode dar valores um pouco diferentes. 'Vox' como termo de busca é ambíguo (a palavra existe fora da política): por isso há também o grupo de tópicos, em que o Google reúne as buscas sobre a entidade.",
     "geo": "ES",
@@ -204,7 +204,7 @@
       "geo": "ES",
       "serie_pontos": 44,
       "uf_linhas": 19,
-      "relacionados_linhas": 0,
+      "relacionados_linhas": 2,
       "status": "ok"
     },
     {
@@ -431,6 +431,6 @@
     }
   ],
   "blocked": [],
-  "run_finished_utc": "2026-12-16T04:24:21Z",
+  "run_finished_utc": "2026-12-16T19:31:37Z",
   "status": "ok"
 }
