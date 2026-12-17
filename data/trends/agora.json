@@ -1,245 +1,245 @@
 {
- "coletado_em_utc": "2026-12-16T19:31:37Z",
+ "coletado_em_utc": "2026-12-17T15:53:21Z",
  "geo": "ES",
  "fonte": "Google Trends · Em alta agora (RSS público)",
  "nota": "Lista que o Google publica no momento da leitura, na ordem dele. O volume é a faixa aproximada que o Google informa, não uma contagem. Uma leitura por execução; a lista muda ao longo do dia.",
  "itens": [
   {
    "pos": 1,
-   "termo": "météo demain",
-   "trafego_aproximado": "2000+",
-   "publicado_em": "2026-12-16T19:20:00Z",
+   "termo": "windy",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-17T15:40:00Z",
    "noticias": [
     {
-     "titulo": "Météo : défilé de perturbations à partir de mercredi, une possible tempête ce week-end ?",
-     "fonte": "Sud Ouest",
-     "url": "https://www.sudouest.fr/environnement/climat/meteo-defile-de-perturbations-a-partir-de-mercredi-une-possible-tempete-ce-week-end-31926316.php"
+     "titulo": "High winds impacting travel on Colorado's eastern plains: Road closures for high-profile vehicles",
+     "fonte": "9News",
+     "url": "https://www.9news.com/article/weather/weather-colorado/high-winds-impacting-travel-colorado-eastern-plains-interstate/73-9e6cf867-0cb2-4eed-b932-a517332bea5f"
     },
     {
-     "titulo": "Météo : pluies et vent en fin de semaine",
-     "fonte": "METEO France",
-     "url": "https://meteofrance.com/actualites/meteo-temps-plus-perturbe-en-fin-de-semaine"
+     "titulo": "Denver weather: Clouds make way for sunshine, bringing high wind gusts",
+     "fonte": "Denver Gazette",
+     "url": "https://www.denvergazette.com/2026/12/16/denver-weather-clouds-make-way-for-sunshine-bringing-high-wind-gusts/"
     },
     {
-     "titulo": "Météo aujourd'hui : grisaille au nord, soleil au sud-est, jusqu'à 16°C à Perpignan",
-     "fonte": "La Chaîne Météo",
-     "url": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-14/meteo-aujourd-hui-grisaille-au-nord-soleil-au-sud-est-jusqu-a-16-c-a-perpignan-95157"
+     "titulo": "Windy start with some snow showers followed by sun and cold",
+     "fonte": "FOX21 News Colorado",
+     "url": "https://www.fox21news.com/top-stories/windy-start-with-some-snow-showers-followed-by-sun-and-cold/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 2,
-   "termo": "fc bayern de múnic - fc barcelona",
+   "termo": "rubén amón",
    "trafego_aproximado": "500+",
-   "publicado_em": "2026-12-16T19:20:00Z",
+   "publicado_em": "2026-12-17T15:30:00Z",
    "noticias": [
     {
-     "titulo": "Bayern München vs. FC Barcelona live: TV-Sender, Live-Stream und Anstoßzeit",
-     "fonte": "SPOX",
-     "url": "https://www.spox.com/fussball/news/Bayern%20M%C3%BCnchen-vs-FC%20Barcelona-heute-live-sehen-wer-zeigt-uebertraegt-das-spiel-im-tv-und-livestream/blt1679f40971c3d5f5"
+     "titulo": "Rubén Amón desvela cómo el rey Juan Carlos intentó ridiculizar a Letizia en una cena con Constantino de Grecia",
+     "fonte": "Antena 3",
+     "url": "https://www.antena3.com/programas/mesa/ruben-amon-desvela-como-rey-juan-carlos-intento-ridiculizar-letizia-cena-constantino-grecia_202612176b23bdcca7447d0a78c49954.html"
     },
     {
-     "titulo": "Die Sport-Höhepunkte am Mittwoch, 16. Dezember",
-     "fonte": "Yahoo Nachrichten",
-     "url": "https://de.nachrichten.yahoo.com/sport/sport-h%C3%B6hepunkte-mittwoch-16-dezem-043727899.html"
+     "titulo": "Ni la infanta Elena llamó \"pobre y plebeya\" a la reina Letizia, ni el rey Juan Carlos \"la asturiana\" o \"la mandona\": la verdad detrás de sus declaraciones recogidas en el libro de Rubén Amón",
+     "fonte": "HOLA",
+     "url": "https://www.hola.com/realeza/casa_espanola/20261217941494/reina-letizia-declaraciones-libro-ruben-amon-falsas-rey-juan-carlos-infanta-elena/"
     },
     {
-     "titulo": "Clara Serrajordi von Barcelona fordert Klara Bühl im Schach heraus",
-     "fonte": "BILD",
-     "url": "https://www.bild.de/sport/fussball/clara-serrajordi-von-barcelona-fordert-klara-buehl-im-schach-heraus-6b2285880a225cf940a84628"
+     "titulo": "\"La más inteligente de la familia\": el libro de Rubén Amón que destapa las hostilidades de la Familia Real hacia la reina Letizia",
+     "fonte": "Onda Cero",
+     "url": "https://www.ondacero.es/noticias/sociedad/mas-inteligente-familia-libro-ruben-amon-que-destapa-hostilidades-familia-real-reina-letizia_202612126b1d86dba2718e0ca3207b27.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 3,
-   "termo": "rayo majadahonda - osasuna",
+   "termo": "sensación térmica",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-16T19:20:00Z",
+   "publicado_em": "2026-12-17T15:30:00Z",
    "noticias": [
     {
-     "titulo": "Rayo Majadahonda - Osasuna, en directo: la Copa no admite errores",
-     "fonte": "Diario de Navarra",
-     "url": "https://www.diariodenavarra.es/noticias/deportes/futbol/osasuna/2026/12/16/rayo-majadahonda-osasuna-directo-copa-no-admite-errores-846107-32.html"
+     "titulo": "Urgen abrigos y guantes: este domingo habrá -6 ºC de sensación térmica en capitales de la España peninsular",
+     "fonte": "Meteored España",
+     "url": "https://www.tiempo.com/noticias/prediccion/urgen-abrigos-y-guantes-este-domingo-habra-6-c-de-sensacion-termica-en-capitales-de-la-espana-peninsular.html"
     },
     {
-     "titulo": "Osasuna cita a 22 jugadores para visitar al Rayo Majadahonda",
-     "fonte": "Osasuna",
-     "url": "https://www.osasuna.es/osasuna-convocatoria-rayomajadahonda-copadelrey"
+     "titulo": "El 90% de los techos de viviendas autoconstruidas en Lima está riesgo por lluvias de El Niño",
+     "fonte": "El Comercio Perú",
+     "url": "https://elcomercio.pe/lima/sucesos/el-90-de-los-techos-de-viviendas-autoconstruidas-en-lima-esta-riesgo-por-lluvias-de-el-nino-noticia/"
     },
     {
-     "titulo": "Rayo Majadahonda – Osasuna: horario y dónde ver hoy por TV el partido de fútbol de la Copa del Rey",
-     "fonte": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/deportes/futbol/20261216/280415/horario-partido-ca-rayo-majadahonda-osasuna-ctx.html"
+     "titulo": "ENFEN y reporte meteorológico sobre el fenómeno El Niño en el Perú",
+     "fonte": "Infobae",
+     "url": "https://www.infobae.com/video/actualidad/enfen-y-reporte-meteorologico-sobre-el-fenomeno-el-nino-en-el-peru/GeVgSMHP/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 4,
-   "termo": "bayern de múnich - barcelona",
-   "trafego_aproximado": "2000+",
-   "publicado_em": "2026-12-16T19:10:00Z",
+   "termo": "pau cubarsí",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-17T15:30:00Z",
    "noticias": [
     {
-     "titulo": "Bayern de Múnich - Barça femenino, en directo hoy: partido de la Women's Champions League, en vivo",
-     "fonte": "SPORT",
-     "url": "https://www.sport.es/es/noticias/barca/futbol-femenino/bayern-munich-barca-femenino-directo-137570954"
+     "titulo": "Pau Cubarsí: \"Haaland no nos hace falta, pero es top y los jugadores top deben estar en el Barça\"",
+     "fonte": "MARCA",
+     "url": "https://www.marca.com/futbol/barcelona/2026/12/16/pau-cubarsi-haaland-falta-top-jugadores-top-deben-barca.html"
     },
     {
-     "titulo": "Bayern - FC Barcelona en directo: UEFA Champions League Femenina hoy en vivo",
-     "fonte": "Diario AS",
-     "url": "https://as.com/futbol/femenino/bayern-fc-barcelona-en-directo-uefa-champions-league-femenina-hoy-en-vivo-f202612-d/"
-    },
-    {
-     "titulo": "Once de gala azulgrana para sellar el liderato ante el Bayern",
+     "titulo": "Cubarsí elogia a Flick, reivindica el nivel del Barça y asegura que Haaland encajaría en el equipo",
      "fonte": "Mundo Deportivo",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263937/once-gala-azulgrana-sellar-liderato-bayern.html"
+     "url": "https://www.mundodeportivo.com/videos/fc-barcelona/20261216/1004263990/cubarsi-elogia-flick-reivindica-nivel-barca-asegura-haaland-encajaria-equipo.html"
+    },
+    {
+     "titulo": "Cubarsí considera que no necesitan a Haaland, pero \"es un jugador 'top', y los 'top' tienen que jugar en el Barça\"",
+     "fonte": "COPE",
+     "url": "https://www.cope.es/programas/tiempo-de-juego/noticias/cubarsi-considera-no-necesitan-haaland-jugador-top-top-jugar-barca-20261216_3495292.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 5,
-   "termo": "sant andreu - valencia c. f.",
-   "trafego_aproximado": "1000+",
-   "publicado_em": "2026-12-16T19:10:00Z",
+   "termo": "asencio",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-17T15:20:00Z",
    "noticias": [
     {
-     "titulo": "UE Sant Andreu - Valencia, hoy en directo: última hora de la Copa del Rey en vivo",
-     "fonte": "Diario AS",
-     "url": "https://as.com/futbol/copa_del_rey/ue-sant-andreu-valencia-hoy-en-directo-ultima-hora-de-la-copa-del-rey-en-vivo-f202612-d/"
+     "titulo": "Asencio se vuelve a fracturar la tibia",
+     "fonte": "MARCA",
+     "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/asencio-vuelve-fracturar-tibia.html"
     },
     {
-     "titulo": "El Valencia visita al Sant Andreu en Copa del Rey: un histórico del fútbol modesto con ganas de revancha",
-     "fonte": "RTVE.es",
-     "url": "https://www.rtve.es/deportes/20261216/sant-andreu-valencia-copa-rey-previa/17356257.shtml"
+     "titulo": "¡Asencio se vuelve a romper la tibia!",
+     "fonte": "SPORT",
+     "url": "https://www.sport.es/es/noticias/real-madrid/asencio-vuelve-romper-tibia-137600552"
     },
     {
-     "titulo": "L'INFORMATIU DEL VALENCIA CF - 16/12/26",
-     "fonte": "Valencia CF",
-     "url": "https://www.valenciacf.com/linformatiu-del-valencia-cf---16/12/26"
+     "titulo": "Nuevo palo para el Real Madrid con Raúl Asencio",
+     "fonte": "Fichajes.com",
+     "url": "https://www.fichajes.com/a781617084541478386-nuevo-palo-para-el-real-madrid-con-raul-asencio"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 6,
-   "termo": "miguel lago",
-   "trafego_aproximado": "1000+",
-   "publicado_em": "2026-12-16T19:10:00Z",
+   "termo": "javier tebas",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2026-12-17T15:10:00Z",
    "noticias": [
     {
-     "titulo": "El gran refugio familiar de Miguel Lago, fuera de Madrid: entre pazos, la ría y una gran feria gastronómica",
-     "fonte": "Vanitatis",
-     "url": "https://www.vanitatis.elconfidencial.com/famosos/2026-12-15/miguel-lago-pueblo-familia-vilagarcia-de-aurosa-que-ver_4484919/"
+     "titulo": "El Gobierno responde a Tebas",
+     "fonte": "Diario AS",
+     "url": "https://as.com/futbol/el-gobierno-responde-a-tebas-f202612-n/"
     },
     {
-     "titulo": "El refugio familiar de Miguel Lago está fuera de Madrid: un pueblo marinero de ría entre pazos y la mejor almeja de Carril",
-     "fonte": "Directo al Paladar",
-     "url": "https://www.directoalpaladar.com/viajes/refugio-familiar-miguel-lago-esta-fuera-madrid-pueblo-marinero-ria-pazos-mejor-almeja-carril"
+     "titulo": "La petición de Javier Tebas al nuevo Gobierno sobre la persona que debe liderar el deporte en España: \"Que haya algo más de cordura\"",
+     "fonte": "COPE",
+     "url": "https://www.cope.es/programas/tiempo-de-juego/noticias/peticion-javier-tebas-nuevo-gobierno-sobre-persona-debe-liderar-deporte-espana-haya-cordura-20261216_3495256.html"
     },
     {
-     "titulo": "El refugio familiar de Miguel Lago: un municipio de Pontevedra con pazos históricos, vistas a la ría y una importante feria gastronómica",
-     "fonte": "SensaCine.com",
-     "url": "https://www.sensacine.com/noticias/series/noticia-1000237484/"
+     "titulo": "Duro comunicado de respuesta del CSD a Javier Tebas",
+     "fonte": "Mundo Deportivo",
+     "url": "https://www.mundodeportivo.com/futbol/20261217/1004264256/duro-comunicado-respuesta-csd-javier-tebas.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 7,
-   "termo": "mirandés - deportivo",
-   "trafego_aproximado": "500+",
-   "publicado_em": "2026-12-16T19:10:00Z",
+   "termo": "atleta",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-17T15:10:00Z",
    "noticias": [
     {
-     "titulo": "Mirandés - Deportivo en directo: Copa del Rey hoy, en vivo",
+     "titulo": "Pro Vercelli tennis e padel, l’atleta agonista Andrea Cito è il nuovo insegnante",
+     "fonte": "La Stampa",
+     "url": "https://www.lastampa.it/vercelli/2026/12/17/news/andrea_cito_padel_tennis_torneo_internazionale_partite_campo-15830543/"
+    },
+    {
+     "titulo": "Álex Roca: \"Recibir el Premio María de Villota es especialmente emocionante y un gran orgullo\"",
+     "fonte": "Telemadrid",
+     "url": "https://www.telemadrid.es/noticias/deportes/alex-roca-recibir-premio-maria_1_2880517.html"
+    },
+    {
+     "titulo": "Álex Roca: “Para luchar contra los prejuicios no hay recetas, hay que informar, visibilizar y creer en el camb",
      "fonte": "Diario AS",
-     "url": "https://as.com/futbol/copa_del_rey/mirandes-deportivo-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/"
-    },
-    {
-     "titulo": "Mirandés-Dépor, en directo | Minuto a minuto y resultado de los dieciséisavos de Copa del Rey",
-     "fonte": "DXT Campeón",
-     "url": "https://dxtcampeon.elidealgallego.com/deportivo/depor/2026-12-16/mirandes-depor-en-directo-minuto-a-minuto-y-resultado-de-los-dieciseisavos-de-copa-del-rey-897135.html"
-    },
-    {
-     "titulo": "Mirandés - Deportivo: horario, dónde ver hoy en TV y canal del partido de Copa del Rey",
-     "fonte": "MARCA",
-     "url": "https://www.marca.com/futbol/copa-rey/2026/12/16/mirandes-deportivo-horario-ver-hoy-tv-canal-partido-copa-rey.html"
+     "url": "https://as.com/masdeporte/atletismo/alex-roca-para-luchar-contra-los-prejuicios-no-hay-recetas-hay-que-informar-visibilizar-y-creer-en-el-cambio-f202612-n/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 8,
-   "termo": "premios oscar 2027",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-16T19:10:00Z",
+   "termo": "jorge javier vázquez",
+   "trafego_aproximado": "2000+",
+   "publicado_em": "2026-12-17T15:00:00Z",
    "noticias": [
     {
-     "titulo": "'The Odyssey' lidera las listas preliminares de los Óscar con presencia de 'Digger', 'La bola negra' y Taylor Swift",
-     "fonte": "EFE - Agencia de noticias",
-     "url": "https://efe.com/cultura/2026-12-16/premios-oscar-listas-preliminares-nominaciones-2027/"
+     "titulo": "Telecinco da descanso a Jorge Javier por Navidad y anuncia un inédito relevo al frente de 'GH VIP' en plena edición",
+     "fonte": "elDiario.es",
+     "url": "https://www.eldiario.es/vertele/noticias/telecinco-descanso-jorge-javier-navidad-anuncia-inedito-relevo-frente-gh-vip-plena-edicion_1_13743725.html"
     },
     {
-     "titulo": "Shortlist de los Oscar 2027: qué es y qué pasará con Taylor Swift y 'La bola negra' de Los Javis",
-     "fonte": "LOS40",
-     "url": "https://los40.com/2026/12/15/shortlist-de-los-oscar-2027-que-es-y-que-pasara-con-taylor-swift-y-la-bola-negra-de-los-javis/"
+     "titulo": "Jorge Javier cede el mando de 'GH VIP 9': el movimiento de Telecinco que desmiente los rumores de cancelación tras sus bajas audiencias",
+     "fonte": "El Confidencial",
+     "url": "https://www.elconfidencial.com/television/programas-tv/2026-12-17/gh-vip-jorge-javier-relevo-ion-aramendi-desmiente-cancelacion-telecinco_4486624/"
     },
     {
-     "titulo": "La Academia de Hollywood anunció los precandidatos al Óscar en 12 categorías: figuran 'La odisea' y 'La bola negra'",
-     "fonte": "El Tiempo",
-     "url": "https://www.eltiempo.com/cultura/cine-y-tv/la-academia-de-hollywood-anuncio-los-precandidatos-al-oscar-en-12-categorias-figuran-la-odisea-y-la-bola-negra-3609610"
+     "titulo": "Cristina Lasvignes vuelve a Mediaset para sustituir a Jorge Javier en las tardes de Telecinco",
+     "fonte": "El Economista",
+     "url": "https://www.eleconomista.es/informalia/television/noticias/14037423/12/26/cristina-lasvignes-vuelve-a-mediaset-para-sustituir-a-jorge-javier-en-las-tardes-de-telecinco.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 9,
-   "termo": "soraya sáenz de santamaría",
+   "termo": "silvia de suecia",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-16T19:00:00Z",
+   "publicado_em": "2026-12-17T14:50:00Z",
    "noticias": [
     {
-     "titulo": "Rovi nombra consejera a la ex vicepresidenta Soraya Sáenz de Santamaría para reemplazar a Fátima Báñez",
-     "fonte": "El Mundo",
-     "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22d00ffdddff19468b456f.html"
+     "titulo": "Silvia de Suecia anuncia su jubilación tras 27 años al frente de su fundación y pasa el testigo a su hija Magdalena",
+     "fonte": "Vanitatis",
+     "url": "https://www.vanitatis.elconfidencial.com/casas-reales/2026-12-17/silvia-suecia-anuncia-jubilacion-27-anos-frente-fundacion-relevo-magdalena_4486620/"
     },
     {
-     "titulo": "Rovi nombra consejera a la exvicepresidenta del Gobierno Soraya Saénz de Santamaría",
-     "fonte": "ABC",
-     "url": "https://www.abc.es/economia/rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-20261216185114-nt.html"
+     "titulo": "Mango, Zara, Friki… La moda española se cuela en el tradicional encuentro de la reina Silvia con sus nietos por Navidad",
+     "fonte": "Vanity Fair España",
+     "url": "https://www.revistavanityfair.es/articulos/reina-silvia-decoracion-navidad-nietos-firmas-espanolas-ninos"
     },
     {
-     "titulo": "Rovi nombra consejera a Soraya Sáenz de Santamaría para cubrir la vacante de Fátima Báñez",
-     "fonte": "Expansión",
-     "url": "https://www.expansion.com/empresas/industria/2026/12/16/rovi-nombra-consejera-soraya-saenz-santamaria-sustitucion-fatima-banez.html"
+     "titulo": "Ines de Suecia, la hija de 1 año de los príncipes Carlos Felipe y Sofia, conquista con sus nuevas fotos caminando junto a su abuela y su madrina",
+     "fonte": "HOLA",
+     "url": "https://www.hola.com/realeza/casa_suecia/20261216941163/ines-de-suecia-cuarta-hija-carlos-felipe-sofia-de-suecia-navidad/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 10,
-   "termo": "brasil",
+   "termo": "gad elmaleh",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-16T19:00:00Z",
+   "publicado_em": "2026-12-17T14:40:00Z",
    "noticias": [
     {
-     "titulo": "Fórum lança 14 propostas por uma nova economia no Brasil",
-     "fonte": "Valor Econômico",
-     "url": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/16/forum-lanca-14-propostas-por-uma-nova-economia-no-brasil-1.ghtml"
+     "titulo": "Un Grimaldi sobre el tatami: Raphaël Elmaleh, hijo de Carlota Casiraghi, cumple 13 años convertido en una estrella del pàijeda",
+     "fonte": "HOLA",
+     "url": "https://www.hola.com/realeza/casa_monaco/20261217941525/raphael-elmaleh-hijo-carlota-casiraghi-cumple-13-deporte-desconocido/"
     },
     {
-     "titulo": "Fórum lança 14 propostas por uma nova economia no Brasil",
-     "fonte": "MT de Fato",
-     "url": "https://mtdefato.com.br/economia/forum-lanca-14-propostas-por-uma-nova-economia-no-brasil/"
+     "titulo": "Gad Elmaleh en tournée ? Son comedy club Le Vig's, sur le Vieux-Port de Marseille, propose une soirée spéciale pour le réveillon du Nouvel An à moins de 90 € repas compris",
+     "fonte": "Closer",
+     "url": "https://www.closermag.fr/people/gad-elmaleh-en-tournee-son-comedy-club-le-vigs-sur-le-vieux-port-de-marseille-propose-une-soiree-speciale-pour-le-reveillon-du-nouvel-an-a-moins-de-90-e-repas-compris-3675300"
     },
     {
-     "titulo": "Josias de Souza: Diplomacia da vara curta: Lula cutucou Trump no quintal dele",
-     "fonte": "UOL Notícias",
-     "url": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/12/16/diplomacia-da-vara-curta-lula-cutucou-trump-no-quintal-dele.htm"
+     "titulo": "Comme Patrick Sébastien, Gad Elmaleh a investi dans un cabaret : combien coûte une soirée dans l'ancien établissement de Michou ?",
+     "fonte": "Closer",
+     "url": "https://www.closermag.fr/people/comme-patrick-sebastien-gad-elmaleh-a-investi-dans-un-cabaret-combien-coute-une-soiree-dans-lancien-etablissement-de-michou-3674803"
     }
    ],
    "cita_ator": false
