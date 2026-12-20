@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "gerado_em_utc": "2026-12-19T10:22:55Z",
+ "gerado_em_utc": "2026-12-20T10:28:36Z",
  "fonte": "Telegram · prévia pública na web (t.me/s)",
  "nota": "Só canais públicos, lidos pela prévia que o próprio Telegram publica na web (t.me/s), sem login. Grupos e conversas privadas não são lidos. O Telegram informa o número de inscritos, mas não o total de mensagens de um canal; as visualizações são as exibidas na prévia no momento da leitura.",
  "desde": "2026-02-16",
@@ -11,8 +11,8 @@
    "canal": "VOXtelegram",
    "url": "https://t.me/VOXtelegram",
    "nome_exibido": "VOX España 🇪🇸",
-   "inscritos": 1000,
-   "inscritos_exibido": "1K",
+   "inscritos": 1010,
+   "inscritos_exibido": "1.01K",
    "universo_mensagens": null,
    "universo_nota": "⛔ o Telegram não informa o total de mensagens do canal",
    "maior_numero_de_mensagem": 1,
@@ -120,91 +120,91 @@
      "url": "https://t.me/fdisenso/1223",
      "publicado_em": "2026-12-17T13:06:49Z",
      "texto": "https://x.com/FDisenso/status/2133549114851815467?s=20",
-     "visualizacoes": 193,
+     "visualizacoes": 217,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1222",
      "publicado_em": "2026-12-16T17:00:11Z",
      "texto": "🇪🇸 \"Álvaro de Bazán pertenece a aquella generación de españoles que hicieron posible la proyección universal de la Monarquía Hispánica. Su nombre permanece asociado al honor, la fe, la disciplina, el valor y la excelencia militar\".\n\n🖊️ Juan Sergio Redondo narra la vida y gestas del almirante invicto",
-     "visualizacoes": 233,
+     "visualizacoes": 257,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1220",
      "publicado_em": "2026-12-16T11:51:49Z",
      "texto": "https://x.com/FDisenso/status/2132918192356134987?",
-     "visualizacoes": 236,
+     "visualizacoes": 255,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1219",
      "publicado_em": "2026-12-11T16:04:29Z",
      "texto": "🇩🇰 \"En Dinamarca, para solicitar la residencia permanente se exigen ocho años de residencia, exámenes avanzados de lengua danesa y empleo a tiempo completo. Se revisan los permisos de asilo para revocarlos en cuanto el país de origen se considere seguro\".\n\n🖊️ Pedro Fernández Barbadillo analiza las p",
-     "visualizacoes": 449,
+     "visualizacoes": 468,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1218",
      "publicado_em": "2026-12-09T19:19:51Z",
      "texto": "🇪🇸 “El debate político gira, por fin, en torno a los problemas de los que VOX lleva años advirtiendo, casi siempre en soledad”.\n\n✍️ Editorial de la Fundación Disenso: «La doble victoria de Vox».\n\nhttps://fundaciondisenso.org/editorial-doble-victoria-vox/",
-     "visualizacoes": 569,
+     "visualizacoes": 585,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1217",
      "publicado_em": "2026-10-30T14:32:39Z",
      "texto": "🔥 \"Según los datos facilitados por el director general de la Policía, de los 133 detenidos en los disturbios en Barcelona, 85 son menores y un 32 % extranjeros. Y es un secreto a voces la importante presencia de jóvenes de origen magrebí.\"\n\n🖊️ Manuel Medeiros analiza en un nuevo artículo los disturb",
-     "visualizacoes": 833,
+     "visualizacoes": 842,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1216",
      "publicado_em": "2026-10-29T16:11:16Z",
      "texto": "📢 \"Quienes viajamos en tren sabemos muy bien cuáles son las causas: el abandono y la desidia de un Gobierno y un ministro que han desatendido sus responsabilidades, los transportes, todo porque su prioridad es Twitter y la bronca «matonista».\"\n\n🖊️Nuevo artículo de Aquilino Cayuela:\n\nhttps://fundacio",
-     "visualizacoes": 682,
+     "visualizacoes": 687,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1215",
      "publicado_em": "2026-10-27T17:28:12Z",
      "texto": "🇪🇸📉 \"En España, el 25,7 % de la población, unos 12,6 millones de personas, vive en riesgo de pobreza o exclusión social. Es la quinta tasa más alta de la UE, cuya media es del 20,9 %. Y el 36,4 % no puede afrontar un gasto imprevisto.\"\n\n🖊️ Eduardo Arriero aborda el mito esgrimido por el PSOE y Sánch",
-     "visualizacoes": 578,
+     "visualizacoes": 583,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1214",
      "publicado_em": "2026-10-22T13:20:36Z",
      "texto": "🔥 \"Una de las evidencias de los disturbios en Francia, de las no-go zones en Europa, de la invasión de Ceuta, o de la implantación de mafias basadas en clanes (de sirios, afganos, pakistaníes o africanos) es la relación entre las sociedades multiculturales y la violencia\".\n\n🖊️ Pedro Fernández Barbad",
-     "visualizacoes": 608,
+     "visualizacoes": 611,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1213",
      "publicado_em": "2026-10-20T15:03:16Z",
      "texto": "📌 Hoy se cumplen 15 años del anuncio del «cese definitivo de la actividad armada» de ETA.\n\n854 asesinados, 84 secuestrados, cerca de 3.000 heridos y 180.000 personas obligadas a abandonar el País Vasco.\n\n¿Qué queda de su legado político? La Fundación Disenso presenta una nueva Nota de José Luis Orel",
-     "visualizacoes": 541,
+     "visualizacoes": 547,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1212",
      "publicado_em": "2026-10-19T17:41:13Z",
      "texto": "🗳️ \"La victoria electoral del demócrata Zohran Mamdani en Nueva York o la reciente victoria en las primarias demócratas al Senado en Michigan del musulmán Abdul El-Sayed se enmarcan en este «Woke Two» que combina socialismo e islam y que no se limita a los Estados Unidos.\"\n\n🖊️ Jorge Soley Climent an",
-     "visualizacoes": 463,
+     "visualizacoes": 465,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1211",
      "publicado_em": "2026-10-16T12:04:16Z",
      "texto": "🗳️ \"Hasta las próximas elecciones del 29 de noviembre, debemos mantener la lucidez para desenmascarar las trampas y corruptelas de Sánchez. Estamos advertidos de que es muy capaz de hacer lo que sea, incluso lo inmoral e impolítico, para mantenerse en La Moncloa.\"\n\n🖊️ Aquilino Cayuela recoge en un n",
-     "visualizacoes": 522,
+     "visualizacoes": 524,
      "tipo": "texto"
     },
     {
      "url": "https://t.me/fdisenso/1210",
      "publicado_em": "2026-10-15T14:40:36Z",
      "texto": "🏘️ \"España no sólo se está convirtiendo en el fetiche inmobiliario de los ricos del mundo, también se parece cada día más a los barrios degradados de París o Bruselas. El dibujo completo es el siguiente: los grandes capitales extranjeros compran en zonas exclusivas, desplazando a los españoles más p",
-     "visualizacoes": 527,
+     "visualizacoes": 531,
      "tipo": "texto"
     },
     {
@@ -218,7 +218,7 @@
      "url": "https://t.me/fdisenso/1208",
      "publicado_em": "2026-10-08T14:13:33Z",
      "texto": "🏠 \"Actualmente, el 52 % de la demanda en el mercado de alquiler procede de población extranjera. Este dato implica que los españoles deben competir en condiciones de desigualdad con personas de todo el mundo.\"\n\n🖊️ Ignacio Caballero analiza en un nuevo artículo cómo la inmigración masiva ha causado h",
-     "visualizacoes": 707,
+     "visualizacoes": 708,
      "tipo": "texto"
     },
     {
@@ -232,7 +232,7 @@
      "url": "https://t.me/fdisenso/1206",
      "publicado_em": "2026-10-01T11:48:35Z",
      "texto": "\"Alguien tiene que decir que los Javis están desnudos. Que 'La bola negra' no es más que un largo telefilme, resultón en ciertos momentos, obsceno en otros, pero hueco y pretencioso todo el rato. Porque después de los fuegos artificiales, no hay más que humo.\"\n\n🖋️  Luis Landeira analiza en este nuev",
-     "visualizacoes": 754,
+     "visualizacoes": 757,
      "tipo": "texto"
     },
     {
