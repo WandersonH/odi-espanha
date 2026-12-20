@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "gerado_em_utc": "2026-12-19T10:23:42Z",
+ "gerado_em_utc": "2026-12-20T10:29:28Z",
  "titulo": "Brasil, Lula e a família Bolsonaro nas fontes do Atlas",
  "periodo": {
   "desde": "2026-02-16",
@@ -19,48 +19,48 @@
    "lidos": 2515,
    "citam": 4,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-19T10:23:42Z"
+   "lido_em": "2026-12-20T10:29:28Z"
   },
   "x": {
    "rotulo": "X · publicações",
    "lidos": 3887,
    "citam": 15,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-19T10:23:42Z"
+   "lido_em": "2026-12-20T10:29:28Z"
   },
   "facebook": {
    "rotulo": "Facebook · publicações",
    "lidos": 823,
    "citam": 4,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-19T10:23:42Z"
+   "lido_em": "2026-12-20T10:29:28Z"
   },
   "youtube": {
    "rotulo": "YouTube · publicações",
    "lidos": 1471,
    "citam": 0,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-19T10:23:42Z"
+   "lido_em": "2026-12-20T10:29:28Z"
   },
   "telegram": {
    "rotulo": "Telegram · publicações",
    "lidos": 143,
    "citam": 2,
    "universo_nota": "publicações dos perfis lidas no período (ver caderno Panorama)",
-   "lido_em": "2026-12-19T10:23:42Z"
+   "lido_em": "2026-12-20T10:29:28Z"
   },
   "sites": {
    "rotulo": "Sites oficiais · artigos",
    "lidos": 167,
    "citam": 15,
-   "lido_em": "2026-12-19T10:23:42Z",
+   "lido_em": "2026-12-20T10:29:28Z",
    "universo_nota": "artigos do período; 167 lidos no texto integral, 0 só pelo título"
   },
   "comentarios_youtube": {
    "rotulo": "YouTube · comentários do público",
-   "lidos": 251322,
+   "lidos": 251532,
    "citam": 328,
-   "lido_em": "2026-12-19T10:23:42Z",
+   "lido_em": "2026-12-20T10:29:28Z",
    "universo_nota": "todos os comentários e respostas dos vídeos do acervo; texto e autor só no repositório privado"
   }
  },
@@ -91,7 +91,7 @@
     "citam": 0
    },
    "comentarios_youtube": {
-    "lidos": 247444,
+    "lidos": 247654,
     "citam": 324
    }
   },
@@ -1010,7 +1010,7 @@
    "termos": [
     "brasil"
    ],
-   "visualizacoes": "674",
+   "visualizacoes": "675",
    "texto": "Tras el éxito de ediciones anteriores, abrimos la inscripción para el III curso «Política Internacional: cómo funciona el poder», dirigido por Ernesto Araújo, exministro de Asuntos Exteriores de Brasil y miembro del Consejo Asesor Internacional de la Fundación. 📒Encontrarán todos los detalles, así como el proceso de inscripción en el siguiente enlace: https://fundaciondisenso.org/propuesta-noticia-curso-politica-internacional/"
   },
   {
