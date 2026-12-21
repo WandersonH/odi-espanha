@@ -49,6 +49,7 @@ abascal,falta,5,Undirected
 abascal,feijoo,10,Undirected
 abascal,frente,6,Undirected
 abascal,fuera,9,Undirected
+abascal,general,3,Undirected
 abascal,gobierno,26,Undirected
 abascal,gracias,11,Undirected
 abascal,gran,81,Undirected
@@ -165,6 +166,7 @@ castilla,discurso,4,Undirected
 castilla,leon,51,Undirected
 celebrado,foro,7,Undirected
 celebrado,frias,3,Undirected
+celebrado,martin,3,Undirected
 celebrado,participo,14,Undirected
 ceuta,invasion,13,Undirected
 ceuta,marruecos,5,Undirected
@@ -173,7 +175,6 @@ ceuta,primera,3,Undirected
 ceuta,recuperar,5,Undirected
 ceuta,traicion,5,Undirected
 chile,celebrado,15,Undirected
-chile,director,8,Undirected
 chile,foro,12,Undirected
 chile,frias,5,Undirected
 chile,garriga,4,Undirected
@@ -227,6 +228,7 @@ desregulacion,extremadura,3,Undirected
 desregulacion,figaredo,4,Undirected
 desregulacion,impuestos,3,Undirected
 desregulacion,remigracion,7,Undirected
+desregulacion,vox,4,Undirected
 diputados,#espana,7,Undirected
 diputados,impuestos,3,Undirected
 economico,bienestar,10,Undirected
@@ -254,7 +256,6 @@ elecciones,voto,4,Undirected
 electoral,ley,4,Undirected
 encuentro,celebrado,15,Undirected
 encuentro,chile,27,Undirected
-encuentro,director,8,Undirected
 encuentro,foro,12,Undirected
 encuentro,frias,4,Undirected
 encuentro,garriga,4,Undirected
@@ -404,18 +405,18 @@ estado,bienestar,12,Undirected
 estado,economico,10,Undirected
 estado,impacto,11,Undirected
 estado,presentacion,9,Undirected
+extremadura,acuerdo,4,Undirected
 extremadura,decir,4,Undirected
 frente,#espana,3,Undirected
-frias,director,4,Undirected
 fuera,mejor,3,Undirected
 fuera,movilizacion,3,Undirected
 garriga,extremadura,3,Undirected
 garriga,general,4,Undirected
 garriga,ignacio,22,Undirected
 garriga,prensa,4,Undirected
-general,director,5,Undirected
 gente,politicas,3,Undirected
 gobierno,#espana,10,Undirected
+gobierno,acuerdo,3,Undirected
 gobierno,alternativa,7,Undirected
 gobierno,claro,3,Undirected
 gobierno,completa,4,Undirected
@@ -460,7 +461,6 @@ gran,reivindicar,36,Undirected
 gran,votar,5,Undirected
 historia,papel,3,Undirected
 historia,primera,3,Undirected
-ignacio,extremadura,3,Undirected
 ignacio,general,6,Undirected
 ignacio,prensa,4,Undirected
 impacto,papel,3,Undirected
@@ -482,7 +482,7 @@ intervencion,frente,3,Undirected
 intervencion,impuestos,3,Undirected
 invasion,migratoria,11,Undirected
 invasion,traicion,4,Undirected
-jorge,director,4,Undirected
+jorge,celebrado,3,Undirected
 jorge,frias,14,Undirected
 jorge,martin,14,Undirected
 jorge,vox,4,Undirected
@@ -496,9 +496,10 @@ leon,proyecto,20,Undirected
 ley,completa,3,Undirected
 ley,denuncia,3,Undirected
 libertad,defender,3,Undirected
-libertad,director,3,Undirected
+libertad,general,3,Undirected
 madrid,celebrado,8,Undirected
 madrid,foro,12,Undirected
+madrid,frias,3,Undirected
 madrid,jorge,4,Undirected
 madrid,participo,7,Undirected
 mafia,29n,5,Undirected
@@ -511,7 +512,6 @@ maria,figaredo,9,Undirected
 maria,programa,3,Undirected
 marruecos,candidato,3,Undirected
 marruecos,invasion,4,Undirected
-martin,director,5,Undirected
 martin,frias,14,Undirected
 medios,analizar,42,Undirected
 medios,castilla,24,Undirected
@@ -666,7 +666,6 @@ publico,plaza,33,Undirected
 publico,politico,37,Undirected
 publico,real,37,Undirected
 regional,celebrado,14,Undirected
-regional,director,7,Undirected
 regional,foro,12,Undirected
 regional,general,4,Undirected
 regional,ignacio,6,Undirected
@@ -760,7 +759,6 @@ santiago,deja,3,Undirected
 santiago,denuncia,7,Undirected
 santiago,desregulacion,8,Undirected
 santiago,diputados,9,Undirected
-santiago,director,8,Undirected
 santiago,discurso,10,Undirected
 santiago,elecciones,20,Undirected
 santiago,electoral,5,Undirected
@@ -877,7 +875,6 @@ voto,feijoo,3,Undirected
 voto,migratoria,3,Undirected
 voto,votar,4,Undirected
 vox,celebrado,5,Undirected
-vox,director,6,Undirected
 vox,frias,4,Undirected
 vox,general,4,Undirected
 vox,impacto,4,Undirected
