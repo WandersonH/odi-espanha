@@ -1,5 +1,5 @@
 {
- "coletado_em_utc": "2026-12-20T15:19:10Z",
+ "coletado_em_utc": "2026-12-21T19:03:17Z",
  "geo": "ES",
  "fonte": "Google Notícias · busca por termo (RSS público)",
  "nota": "Os 5 primeiros resultados de cada termo na ordem do Google Notícias na hora da leitura. O Google não informa quantas notícias existem ao todo sobre o termo.",
@@ -7,91 +7,128 @@
   "Vox": [
    {
     "pos": 1,
-    "titulo": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
-    "fonte": "El Mundo",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HaVkyMHNJOVozNjV2ZF9yUjhKODhlSFBTVmdVbklGMjYteENxdUFqVlRSVDFLbV85ZGZJMEZ4RVVOOFNhZE0tNjJnN1JzbTZaQkpPc2JSMmloUmsyNUNQN3VjYU9UUXdxdGtwX2VaWWRQVkhnaVJNX1hB0gF6QVVfeXFMTk5WZ2ExWnpLWHdxWUNybFRFUFJRMjVrUnY5YlVNcFVMVDg4NUxsYXBnSFNyQ0R2akJEM1pZRzZVVFRQdHczNWtfWHlKWmU3Z2RhQlZYd2VNWE15eGpGcV9kaFdkN2o1YmIzRlJqV0ZpQm1mbWxHbzctMGc?oc=5",
-    "publicado_em": "2026-12-20T00:08:35Z"
+    "titulo": "Última hora de la actualidad política, en directo | Vox afirma que tendrá representación en las mesas de las Cortes tras llegar a un pacto con el PP",
+    "fonte": "EL PAÍS",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVGlNSHVZOF8yWjN1WS1lOG14M3VILUhLWEh6Tmg5VzJycld4clkzbXU2akVlYl83SnF2VlgzYlI0aW1CNXZITndyWlA2NUdxRXROcFZ5Qy1yRTU3MmpKQmRDNkpPZzBGQUhTVk50a1ZCYnVFTG44T1UyR0VTc2pqa0pWcHZROWF1dVp1WGtXWDdrZHQ10gGoAUFVX3lxTE14YmlsS0c2ZjhKUHdCelRhSWJJSklVYlQtRXNMWHo0R3oxSXhLNTNJZEFXVmtGclZOcXJlMksxaHR0aXkwcUY0TUFJekRfNm00VWZGQmVzazNoWHlOWVVocXJpN1ZaV1BkbDh4MGc4bjFHYWRMMm5EeXUwTkNFRmNQR2t1RW9IeDJMRkNtbm9pazdfQWdYdVJsd0puYVgyTV8ycjllWjZTQQ?oc=5",
+    "publicado_em": "2026-12-21T18:49:32Z"
    },
    {
     "pos": 2,
-    "titulo": "La investigación a Vox pone el foco en los correos del diputado Alfonso Carreto: la UDEF no ha podido acceder a ellos",
-    "fonte": "LaSexta",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSUtsLXA4ZFZJRzdWSzRDWjJHQ3hXRFAwUTlEZkVLeVY4VTRTbXRMZjhrdjZ1UG8xWk5ZVTFyaVp1MnBvclBJcjBsczJ4clI4LUE2UGotVHJwSlJ4eEZGbHFUcFI5VThIamZsLXROcnpnLXFsNTRrSHBZTEFJSTBDU1pXSkY1ajhkazBOcHVjZ3E1NFlSbzNlenV0RG0yWVVLY2V4aVNFUHJIRmZWV1psZ0hrck5PcVJtTGJlZ3RuVzFqaGFHdXVVSXhyOC00LU5uUGZYV2xNUDFUM0dvRXZuU05YUEFZeldjdHpNb3ZuY0dUMzItamRNb2pB0gH6AUFVX3lxTE9HdUIwS3RRYU5lcUUzOGtQSjZDTEk2ZDRDTDBZaVZtWHdDdXp5b2h3SDM2Y2hqbzhWSURndFRxMlV6YS1zWDVDVzJRSzBlX3VMcmRhNkFuNEJfd29pZUp0MEtLQUpZRmg5UUZuUk1vdTZCZXNLNGpVb3Y3ZmZqWVdNWE4zMmREeWVaaGg2U0dBV2JzUUJTQXV1eE1KaW9HbVlDRm54YzJSSHBxTVFDRy1ZUHlRWjFfSE14UHFrU3Y0X2wyS1Q0SmdHZWNwY3NfVUQzME9EWWJBZjFZQnRVb0tCUGpyVFdCY2VoSHNtUm5LVC1Fb2x1cWd1cVE?oc=5",
-    "publicado_em": "2026-12-19T13:11:13Z"
+    "titulo": "Adiós a \"la rata de Rabat\" y a los \"maricomplejines\" del PP: Abascal y otros diputados de Vox borran tuits antes de investir a Feijóo",
+    "fonte": "Diario Público",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa1RvSnBEd0xpcDJneGFzNVU3OThZTE9UN1lYMGtHS1U4Zmw4elhWM0I4dkgzSUNCek9UajdUR1RtZW5FVXN1U29sTFg2djNwa3VxVDFXT1RwU0YyanZhbzhvSWU2OFA1b09OWldTTVMxZ3E4Sm1kRUx0S0tlbW9PUlB6bGl2eXhJc25FMlFqNFZGV2xzVGtGS19LeWNhdnZWVVdDVmpsSEt5TW5tWVRWcFdLa1A4UEptUmtEMl8taXhkM0JYZHc0d9IBzgFBVV95cUxOQ0ZyZEs1clVPYktzV09ZcV9pd0Z6LTR6VkpfNnlnel9iakpBWEZVb1hrcXVIZ0RWYUktMEJkek9aZE1tOTNlbEVlam8tbVZLUDdLQTNhUzNRQ1ZONC1UaUVvNVNQS3RmaTFwMW1UXzhSZm90X3FjcWZRQllvdlJkbU9kNEpLdnYzay1Kd1VEQUVta0dwSzV2MEZJeHlsUDBfalhWTW5FeU50b2VrQTduTHhzQ3FQU3llUW5jcldTSlFvNTQ4NWNUeEUxWFh1Zw?oc=5",
+    "publicado_em": "2026-12-20T18:55:00Z"
    },
    {
     "pos": 3,
-    "titulo": "Amenazas de muerte, pintadas de «gora ETA» y mensajes contra PP y Vox en un colegio de Vizcaya",
-    "fonte": "OkDiario",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTThWamY2dnlTak5sR1BYdV85dGQtMzJrdFFpZlo4TWowaXRGWFNJaUlCY2c2d0xfdkhwQUR6ZFRUNGxmd2RuNjBQM1VLaG1QT2RGeFNhUmJDYVVaTlhtY212cVVTYnd5MEVmNS1mMkd4SGJJNXB4RlJTaTBKc3FXTG9BV2dJMU9VLU16QURJX3QtTjNkVU83Q3RYd1M0MDlhdmZqV1JTblBnbmROLWfSAbMBQVVfeXFMT3dJYVFiaU5NbnM3bzFUQ20xaDJPNDU1ZzBqTVR6WW5aMk5hd0dCUGdWazBodDVYUGNaVkE3U3c3UlFpbmlrMzVvOE9KZHA4UHVrSE4zZElBY25mbkVsTU5WOEhWNVU5eGstbWZ1Z0Q1ZXp2cGF4S2tMZjlUaHIzeVFlclIwWThPdTRFWkF4ZTlpMDBGT2JDTC1oLTZJbHc1REhVODE0cnR3VGE2Wk5QbmdwMnM?oc=5",
-    "publicado_em": "2026-12-20T14:33:00Z"
+    "titulo": "Indulto a García Ortiz, en directo: Pedro Sánchez perdonará hoy la pena de inhabilitación al ex fiscal gene...",
+    "fonte": "ABC",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbVY1SnprRDhkUUlMMFBhSDlfblZSU2RuNGdvUjNmMjJkZFYxbTNtSlhVQjF0WTFfRmRDRi1hWFJmRzQ3M0g2VzlRdHhJUlBRVG82R1lxNFJEc3dvRG5sSzliTzZueHZ3bE5aUUNRZDl2VjEyVkxRbmRDaFJaYTZDZVBpbVVlcndYZ3VNcUxMaVJ2M1JIRExqX3ZkLVBiLWxtYmI5VUJHYmVqOFRiSlJxaE92N1FlQdIBuwFBVV95cUxNdDBfbDFKUzUzYU5CTkxLSVc4MmotaUp4TXFJTmc4RjlHMWlhZGQxcXZmaWw5RWVzVlJlUGhNcU1wRjJzUjZ1Mmp1WC04WWsxTVdmYnlyZjdnaHVKYmJjZWpCOXZic2xRRWR3UnpaSUxnSHllSTNhZ01wMWZWdWU2d1ZuVWMwZS1QX0xMa0NWSXZtemZUd3ZBUFdMbmo0dDdVNHlQQzA4dHZONF9NZ1dVaGdCRjJmSXZCS0pJ?oc=5",
+    "publicado_em": "2026-12-21T18:56:31Z"
    },
    {
     "pos": 4,
-    "titulo": "Última hora política, en directo | El PNV mantiene el \"cordón sanitario\" a Vox y descarta acuerdos políticos con Abascal",
-    "fonte": "El Español",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWDFqNGYxSFRQZXpieWZHLVgyUkZwQ0RhNlQzZ0JibV9nTmRFc0U1bVRzU2RWamNOeC1Nalo5ZWVuMUxlSFA3NGh5elNEQTVBYm0wdlJ5NXBvcGdDOGlRT3U2ZlRaUlJWWU9wY0hGeEE5akRRcmVrQWxaeXVxVHFoMWRMVlh1d085SlFaWk5NelYzeGUtT1A5c0diUVgxSUttYjl6ZnZNSHVXM25aNFp2WF9sdVVLSUtPeC1zZnk2dG9wQ0hBdGtvMElWZnV5N3ZMRUppbFAtRnY2dzd6UGV5T2VmMi15YjdsWnFTZDk5MmpBd2s5WlhtUElWVTU3UTB5WW9LdDhzaw?oc=5",
-    "publicado_em": "2026-12-20T14:56:55Z"
+    "titulo": "PP y Vox acuerdan una ley de vivienda que cambia el sorteo por baremar priorizando el empadronamiento histórico",
+    "fonte": "Cadena SER",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPd1JCeEd5ckYwUXFmLUYyU0l6LV9mWDV2cmRzYlFpM0FURGgzZTVmTVJqZEZDV196SFpfTnpqZFN6dkRJLVJhQ0RETmVqS19hdWdncEdqUDQzRjhIakZyTW81U25uZEd6TEJtU3ZfMXpzRWlmemRfVldsdmRzOTE0QkdjT1BqMDdOMHg2aXpVLXRUQ0NfVnE0ZmNpRkhCZzI5VVA0a08xd1UyR0pGZjJ3SVluc3h5a1VJTHlJYlpqUkhCdXllaTdVSnFnNWx4bkRxeXd1Y1BGYnp1U21ET2FlcXdFdktjMC1RRWNCclJjbTJ2b1Z0eU5CSWJRTUhZQTdUR3B5bzlHVdIBmwJBVV95cUxNMTdfX3BUU3FyczhBc2RpZnhYMU92Wm96ZUpMQmJSbm5pdFBESWhKczRIZl8xNHdUNk9JYlNKWVZ5U2hIUGREeWUxVmRpUGF4WHo5c01TN3MtS0FidW9TeHdmRy00d21YekY4dUoxZFFpUmNhQkRwRDBoUXk3VTNTMlFGYmVnX0dtdDRSTFYwOVRTYW16SThzNS1WRl9ZbUNGVHpaZUxCN2U1cUh6M3BHazRnVzlrZUhpYkQtb1gxY0swWHNaRXNBVzl0S0VvR2YwdDlBM00wYjVxaWxnLS1uaElkSUNpWUJrVkpWX05UeDZESE0yQkFKOV96aERtcllONlBDdkVSVVdaVU1VM3k1ZTlKY1draDM2Q2hz?oc=5",
+    "publicado_em": "2026-12-21T18:34:58Z"
    },
    {
     "pos": 5,
-    "titulo": "El caso Kitchen o la lupa bajo Vox: los primeros fuegos a apagar para Feijóo sin haber entrado aún en la Moncloa",
-    "fonte": "LaSexta",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS0gxRFp3UDdRaXhhaVZ0dFNQS014Zmo2MTBvZURGcHpwVEFHdlR2ZHRZWHJwcWhMZ0xXVmJFUzhJb3JDM2hiNEhpTjVkN0lTMk9rX2tITmJWYnZVYlduenNxYnlLNkVpUVNWMk1aS2RDUm5DV2tkeHdGcWl3Q014eVNKSFlpLXZmb0puSXFMU3R4X19Wc19FYW5SOFlGRVVIM2hVbXloYmZmUGZxZDNEOTZHQ01UVkxYSFM0bURjcG5URFpsOGZjT2U0S3U4cUV3S0pMS1ZHc2UzcVJSNzJYZnFpb09LeTUybnZ6RjJR?oc=5",
-    "publicado_em": "2026-12-20T14:57:38Z"
+    "titulo": "Indulto al exfiscal general, Álvaro García Ortiz, en directo | Última hora de la decisión del Gobierno de Pedro Sánchez y reacciones del PP y Vox",
+    "fonte": "El Periódico",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTElWdTlNV29wNm9jYTExOGFmRUNKSEdhZjZYZUxEUDJ4ZHRCR2RqWHpoSC0xM3lUQmNQeU9xdmV3Zy1KWFM5aW41bzZaRWZJNjJlSVA2WDNPd1N1b3hQY01nT0hsODY1THhrb3lmU0xfd2RHQ3FYWDM0X0JQMTVSVUtBaVBNUlpGNGZQeE0wUkRJRXdqZUFENmphYkRJODjSAZ8BQVVfeXFMTWFDREZONkRwdDY1Z3pZWmV5NUp3TTVmNWowZlRabmFac1hzbXRmSS1KU1pqbjNSa0RTbUFHb1JWRE8tSHhwRUhyY09OZXUwQUtHVnFiUE5Tci11OUlFZGNTTVhIY1czSmNRS2NabW9LdV90bXExNnNWcG5hSnZvSUpVOU9vX2N2TF9lLUk3Z21RU1BmbUQzQ0FiT1Fla0Vj?oc=5",
+    "publicado_em": "2026-12-21T18:51:17Z"
    }
   ],
   "Santiago Abascal": [
    {
     "pos": 1,
-    "titulo": "El Gran Wyoming cuenta lo que le dijo Santiago Abascal, de Vox, en un bar cerca de la calle Génova: \"¿No me conoces?\"",
-    "fonte": "El HuffPost",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY1N0NnBZR3l2NnpDMFl4NzFYQVA1S3NQTExua3JxS0ZoQTBLcGx3QmIwZWU2NjgzYmVzOVlVZW9ISVdOS2Z0SHlONDA2REtMZFppS29WUWtpdE9WdnR1Rmd5Y25DZk02czJ4Um1SbmQ5V0JTOW9RWkV3NGl6UUxINHIwcHdkZDlYX3NSNlFfSmF5di1pQ3NHd2tFX2VkYmJ4alpSZlNvaTZjajg4TjktUWZjMWs3dkVndUlB0gHPAUFVX3lxTFBfUlFGdGdUYzZtWjJhWmVIQmcxSl9mY3VoRW5SNWh2SXcxT3NNNHdnSG9KVkZPbW1EaUFPNlpPZHFkc2ZPOFh5TEJ4TmV3ai1Vc05GZXNNNFN0ZXJRNFFSbUJXX2E4Y1A0OUtiREdZV3RQSWZ5S19OSVpNNF9MLTYtczBjUXRZZF9SSU1MOWZqbkNjX0xQVTZ6ZzNlZXMzQmhDd1pDUW9LQVNPT3dqTTcwTU9UVFFlZjNfOFNfc1pMSHBqQTg0ampfRW1SVVBmWQ?oc=5",
-    "publicado_em": "2026-12-17T09:43:53Z"
+    "titulo": "Adiós a \"la rata de Rabat\" y a los \"maricomplejines\" del PP: Abascal y otros diputados de Vox borran tuits antes de investir a Feijóo",
+    "fonte": "Diario Público",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa1RvSnBEd0xpcDJneGFzNVU3OThZTE9UN1lYMGtHS1U4Zmw4elhWM0I4dkgzSUNCek9UajdUR1RtZW5FVXN1U29sTFg2djNwa3VxVDFXT1RwU0YyanZhbzhvSWU2OFA1b09OWldTTVMxZ3E4Sm1kRUx0S0tlbW9PUlB6bGl2eXhJc25FMlFqNFZGV2xzVGtGS19LeWNhdnZWVVdDVmpsSEt5TW5tWVRWcFdLa1A4UEptUmtEMl8taXhkM0JYZHc0d9IBzgFBVV95cUxOQ0ZyZEs1clVPYktzV09ZcV9pd0Z6LTR6VkpfNnlnel9iakpBWEZVb1hrcXVIZ0RWYUktMEJkek9aZE1tOTNlbEVlam8tbVZLUDdLQTNhUzNRQ1ZONC1UaUVvNVNQS3RmaTFwMW1UXzhSZm90X3FjcWZRQllvdlJkbU9kNEpLdnYzay1Kd1VEQUVta0dwSzV2MEZJeHlsUDBfalhWTW5FeU50b2VrQTduTHhzQ3FQU3llUW5jcldTSlFvNTQ4NWNUeEUxWFh1Zw?oc=5",
+    "publicado_em": "2026-12-20T18:55:00Z"
    },
    {
     "pos": 2,
-    "titulo": "Así es la decoración navideña de Santiago Abascal y Lidia Bedman en su casa de Madrid: árbol con bolas rojas y doradas, Belén artesanal y mesa con estampado de tartán rojo",
-    "fonte": "Semana",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNLTRDREpGQUU5ckRReW8tSzNvTkJVT0VsNk1VcTdjbGc5SFAxNktuWmZnUDZmWUx0V0lWck5DVHlpdVZWdC1fTTU5dDhEQnluTkdJUFpROEQwWXo1LXoxaElkUE5aaTNMV0Y1WE5BdEhWaV9YTDZVTF9mdUZ1UVZER2FiTHJWX0xMckdSdF9TM0pIYkdWRnVERmQ0MGVJb055ZTlNVGtUcFp3dkVyLVNJRVI4NzhqRVBnNU9sdk5BamdvbGpyYVg5eXhIREs0MUhwaV9GajdCN09jOGtxOHBSZVBSbHJMLXY3YXVQRDJMc2daQ1dYRWZKU3FQc1g0Nzhkb3BCdWtoclY?oc=5",
-    "publicado_em": "2026-12-17T18:00:00Z"
+    "titulo": "‘Operación Ayuso’ en Vox: así intenta Abascal ser clave en Madrid en 2027",
+    "fonte": "EL PAÍS",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY2xWYlZ6aS1WZWhBUjBOS3l3c0FXSXBWMG9HR0ZNMjlUVVJQNG82RWd3ejVRT0gxMGpyRERtZllGOWFnS1MxLUh6N29YbFg4QkcwQ1EtZkswUUc0NTRJSUpjR08wRkhsUXRja09kQzV5eDhTMlFsTGZfSVVybXptYzNjb2MwekpxZHpVZkZDamVSUzExUjRjTkxFM3pDbVkteTUySkUyXzNISTZFVjl1d1pOVXlDWk1iY1hV0gHPAUFVX3lxTE9Mak1fb2h6dXB1LS1nSmNpWTVObWFCOXZITVZlbXhfaW4wY2lXZmp5RVNfWE12dndPSmdwRElxaFQ3NVlzWm9LU2UwTzg5elVWOXpTQjBsamFzQU1sQWpFb0VNWXR2NXh1ZTNjeVgxY2gxZ29odEY1UFNmUkNvbVRpdkE1cXhMSTJlX2xKZGNQclFhUndVOTBpdUlUdE84V1R5TGxSOV96RXNGYVRxTm9yTGpmY2xZbDFOTllpUm5Id3ptMUhzUWdOSjVDQ0k4WQ?oc=5",
+    "publicado_em": "2026-12-21T04:30:01Z"
    },
    {
     "pos": 3,
-    "titulo": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
-    "fonte": "El Mundo",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HaVkyMHNJOVozNjV2ZF9yUjhKODhlSFBTVmdVbklGMjYteENxdUFqVlRSVDFLbV85ZGZJMEZ4RVVOOFNhZE0tNjJnN1JzbTZaQkpPc2JSMmloUmsyNUNQN3VjYU9UUXdxdGtwX2VaWWRQVkhnaVJNX1hB0gF6QVVfeXFMTk5WZ2ExWnpLWHdxWUNybFRFUFJRMjVrUnY5YlVNcFVMVDg4NUxsYXBnSFNyQ0R2akJEM1pZRzZVVFRQdHczNWtfWHlKWmU3Z2RhQlZYd2VNWE15eGpGcV9kaFdkN2o1YmIzRlJqV0ZpQm1mbWxHbzctMGc?oc=5",
-    "publicado_em": "2026-12-20T00:08:35Z"
+    "titulo": "El PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox",
+    "fonte": "ABC",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmNkekpraEJtZDBXd3pLRzFGTklIMlM2UmFLOTBDMnJDYmRrenE3MVQxSjF2YloxeVBmV3VFTE1wYzM0WXpqcXJYbGxxaVItd0ZHb293MTZqNmMzVGFQbng3bmk4UEFMTFlORnFZdFUtY3JzczZ2MElTcW83QTVWb0wxY0VUcVVJdXhXWFlzeUxkSUpITVhsaW5LWXFJQdIBowFBVV95cUxOZW5td2JxVlMyR1RpZ0RRMm9YS3M2bGQ2b1pMei01T2xZX2Q3SFc4THg2Z0tCUThDMHNaR1JYVXY1LXNncGNQUm5sYXB4TVRDTkNycHAyN0x5cjdmM3ZYdXdJc1lFTWR3RV9POFJzRHMxanJVOTRoMWs5MDZ2MzZMVzMxcERzczc3Vmk2bmdWNHZwVS1zT3VPUTZYZE1FcEw5T0ZN?oc=5",
+    "publicado_em": "2026-12-21T13:06:42Z"
    },
    {
     "pos": 4,
-    "titulo": "El programa de tele más visto del año es un adelanto de la política de la indignación que nos espera en 2027",
-    "fonte": "El Confidencial",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdkFXcmJ4SGJyX1VfQlZ4OXk2SmIyT0V2c1J2RDRROXpOUFAxOVVaNWZ4cmU5dDZIWGs4MkdfbEJ3ZlgtdEdWbkV1TGNKYjdFVUZ4dk50U21oU3E0T1BaZkU4bVl4Y053VVhtYlNNa3BrLUh6TVZWY2ZiNHYxcFJuSmloSC0za28?oc=5",
-    "publicado_em": "2026-12-20T04:00:00Z"
+    "titulo": "El núcleo duro con el que Abascal deshoja la margarita de Vox",
+    "fonte": "El Diario Vasco",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUkJSakdfVFNQOTBQVWdYTGZkalBLWENLeUZzTk11a1gyakxqTmxVQlY4T0c4MmJndk5IZ1dyMGdvYk00Nl81TExnMEdiNmRXX0p1dnVkQlNsOE1qbVBoNFR4MWxtdEdzTHNsM253M0FaQ3JneXJCZDlzSEVYc3RFWnQ2UDhRU2hzMDh1UEowaENqbmxEaHhjUzdKU002YVdVd091Q28wc1ZUMER6RHBB?oc=5",
+    "publicado_em": "2026-12-20T23:09:03Z"
    },
    {
     "pos": 5,
-    "titulo": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox",
-    "fonte": "EL PAÍS",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUW50NVZDSnVoLUI5OVJ2SWd2MVBzWFFac0ZKcUIwbFJqUmU0Rm1EMUM1ZHVWY2E5Rk5LdHpPTzVYNWFKNU90VDU4OWVzSkVpblNHTkU2dEpOY25rR21Cc1l0OGNaVVBaWmk3a25neWtlZ3VhNFFHbl9QWlN1UEJzd2M2aTlNcEVIU3lMR1d2aGdfbVp3RWZhN2x5RnFDblplek5ld3ZsTHhXQlowSGxMeGVGWlhETnRiZm9pdnN4Wlg1cHJLYjNB0gHbAUFVX3lxTE9aUzRuXzN1ZjQwVkdsdXl1N21xbkxSOHFmaUFuckp0NEFiY0g5YnlBVmVwcVRwYUJqU2FPcURpUVVqNENuNUtWdlVOSk1ONUtiRXY5ZWRuZHJZdmZZak1OTllCVkExYXpmbXhQMWJWQ2FHSTFzVWhOcGdVVlY2VmdYSXhPMDNIZEtoNlJUWXp3S1BEdFM0NDFyV2s1eU9QZmZFVUhBR2pRT1ZDWktOLUt0RmNaTjNKMXNDNUVCcEtaZ1BQRGpYU1FBdm5wdHdPTGhjam9tNUVIdnhvcw?oc=5",
-    "publicado_em": "2026-12-20T04:30:01Z"
+    "titulo": "PP y Vox apuran los plazos para un primer acuerdo mientras buscan cómo encajar la \"remigración\" impuesta por los ultras",
+    "fonte": "elDiario.es",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQVloSDRNeWcxdXJkSHRjeXhZb0MzU1VWTTFEcE1ZbU9kN2NRTzU3MTBIU09Kc1hqbnJnaVE0RlR6MjBaVThtZmlkRVBNYlRSajNqUVFjeW4tOHUtd20wbm1MM3ZWMnZfX2pSUWZDRU9WZ2czRUNDbHZpYkF2ZlZieU9ITjMxeS1FaV9GUHAweXMtbG5tVGhIR083ZmlyVHE4VmVkYlVmbGpwQlVDU1VWZHhrbU9ORWxfX0g5WUNHVHpDenAxTUHSAcsBQVVfeXFMUER6VnR1dG5haFRVMGV2WFYzNDByblB6X0k1UEU0bW9sUjVVTjR4YXlnbzczWVdGT3VGZDBhSkpUd3I0dWY3aXR3WUQxbll6NFpSTTR1UWUwcHR0ZWJ1S1psRXdldnhJQ1AzRWt1T00zcmtqeHZqQXJKQXlmeWxfcTk4MnBhRGpPOUpyenBsN3NaZFNNbUZYM3R1YVFXd2pJUHZMTVFZSVFMV054Z0lYYk45enkzMExFbXpXRDZqRkhuOHRIZll4NU1EY3M?oc=5",
+    "publicado_em": "2026-12-20T20:24:06Z"
+   }
+  ],
+  "Fundación Disenso": [
+   {
+    "pos": 1,
+    "titulo": "Fondos de Irán, traspasos a Disenso, cuentas opacas y Buxadé: la sospechosa relación de Vox con el dinero público",
+    "fonte": "elDiario.es",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDJxTkFYNFYwOHJwX3piZkJXU0ZyVS1NUkpxdmNMWDZvVnQtYWMteVVhaWk1eXV3T282ZVVkZk92Z18yeG9hZFBPYzV0c2t4eE1xT1FLVE1IWTVKN25jeEtObXVhUTV5ZHV1UTVaNlFZckJlYndNbWN4dGRfV0JmNXlIdGNvMDRtSDV4Rk9pVFdaUU4yanp5NjFPSGJoVG40ZGVGVXZvVFhublZXX1EtemFCWi1jN3BfVldKZnphc1ZVY1BVMjRxVlNXdWdzTmpSeUtNMDBR0gHbAUFVX3lxTE1rMEJvdmZablJ6b2NFS1JxdUp3dVpOVjE5N3gycm5fczV1ODQwdWptVWlMb2pxZ1MzdFU3cmdOanY1R0ZNZFpRMkExSDZLSkhGUmVyT2JvRlNvazVaNk9zbGRHR2dtYzdLdkU4NU9zQXlhMjg5NFRfSGtfNE1LNUl6NzBYRHFaaTFPenFLczUydkFJam14UDA5M1FpaE5kS3c1cnN0RkxoMWplUVBEYkgwcG5kQlJHb1l6T1d1MVU0Q1A4ODIzQS1WMmhnZ3ZldUFmTk94dkpnQ195TQ?oc=5",
+    "publicado_em": "2026-12-18T20:42:06Z"
+   },
+   {
+    "pos": 2,
+    "titulo": "Javier Ruiz destapa las \"cuentas turbias\" de Vox: contratos sin licitar, 12,9 millones a Disenso y 6,7 de la \"banca Orbán\"",
+    "fonte": "Elplural.com",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPclhQRURKMmlKVTRMMW5CZ2lGckRaSHBFWG5qYXBIb1ZKRWh3XzhDSWExaHFKRHFLWDFLaXVOb3NMZEhacjBzREYzanBpQnplc2hfX3dTLXNJMHptbzBzQ2RzVEVpeWJCUVZ6YUVUS0NNOHdVc2tzRndGZkpLX3cwLVNMaHM0ajd4N2pURm9kQ2N0ZFFqRllhaE9kM2JJTTVBSHN4N3B5Q0hjN3V3cHRJWWRiTkNsYzhvSUVIZWk0dko0eFlCdGIxNGNld3dlZHQ0X01fUEhMMUM2d9IB3wFBVV95cUxPV3l2SlZvZDVvWkxMRWszNHBLOU5reXZ3bVBpNGdmODVXam1xcEo1TGNlU21SU0hTX2RQOEJSRHlGdGFTdVZtck1LcVdrUkYwUjZQalktYkxucVpPMUcyZGFwSlN6dGF1emtiVFltN0NOVzEyVDMwdlNtNm80bk42MFo0UDVMNUNBc2FqT1RGSzNKUmlSaUJvY0VFS1lXelNhMVZaX0R1Z3c4amZpZGJvYXpRSGIyMFpKb3ROLThQb2ZhUlgtZmljYXFlbjJKRUlHQTFKUE9JYllNTDdSaGRV?oc=5",
+    "publicado_em": "2026-12-18T08:55:00Z"
+   },
+   {
+    "pos": 3,
+    "titulo": "La Fundación Disenso, financiada por Vox, pide que el partido de Abascal entre en el Gobierno",
+    "fonte": "elDiario.es",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZlpld1Bkc2ZNY1J1SWY3a1p2b0FTMGlNdWYyeUtNOTlMMlFuc2JzRDVfMXpBU1FXckxic01OdGlLb0ZPclluTGF4c0V1MnNmT0dRRmsyb1F3cXluaUxtR3BZYXNJekJQa2pkMy1uQ1ZfNjV1Wm9FVWhtYzdWeklwRzAwQWdiakVvRi1Yb2g0NEFLVnhwd21iY1pXdVJKeVBhQlY3UEZJV21uaS1wajd4edIBtgFBVV95cUxOLWVicHlQbjNyU2tIRHBmcVhXSUo3MTNGNUlDdi1qR0E1YXZneGFuMVZDaHZOLTlxMEI3a29YTlQyRGx5dTBESnB1dzZ4LVV5Y1pZMkRuWEszUzJINFlWdFlBRjNJRW9Ma0F1eThmeVZodm1FMVY4YndhaXdwQnE4UlZQSS1hdDkxZTl6NnJJcVQ1VEhVT1FTZnBuRWpDVFFKWTEtUFhCR2lYUlNzZWtJWmJmcDJBZw?oc=5",
+    "publicado_em": "2026-12-09T08:00:00Z"
+   },
+   {
+    "pos": 4,
+    "titulo": "Editorial | La doble victoria de VOX",
+    "fonte": "Fundación Disenso",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2ZmZxTU1uQ1lseDNUSmlma0s5eFRxbzlEU0NlZVBUMC1XbEFOcDQxX05YckNkVGR0VVhxUmtKRU9aTUZQcDZjelhlUU1TQjJFZHV3NkRqZUpuY2k3UXNrRHV4S3lvWDBXSWc?oc=5",
+    "publicado_em": "2026-12-09T08:00:00Z"
+   },
+   {
+    "pos": 5,
+    "titulo": "La fundación Disenso, que preside Santiago Abascal, apuesta por un gobierno de coalición PP-Vox",
+    "fonte": "RTVE.es",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQm1OYXYzMUI3UldNa1ctUXBzS3h3ZDhta2xlQUtnNVNtOXRIVXhQdzJNU2VXbGJHUmUwOTZZZkVPeFZBSEhlajctNVBHUDM2TlhEYzdyTUxvUGhPRGVMQ0JwM0dTSlBYNmxRVEJRTlV6WE15MnM0YXktNWx3N2ktcS1jaUtqa3RoNHlMT2RrbWpGbFhFLXNJRnZETllXOGhaOVFKNEN6QzI?oc=5",
+    "publicado_em": "2026-12-09T08:00:00Z"
    }
   ],
   "Foro Madrid": [
    {
     "pos": 1,
-    "titulo": "La marcha del Foro de Madrid y el Movimiento Feminista discurre por Madrid por el 25N: \"Viva la lucha de las mujeres\"",
-    "fonte": "Europa Press",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSld3dWFQaDVMamlZMHhXNVpZc2xpNXdXc2lYZmhrNTVxWWtoU3FtZVhwalZ1RHJqb2VlcnRaVzlKalYyLXdBNzlXYmx1ZlVNdWtCel8tNzZzMmxxMGpDVF94ZEhlTURnampiMXEyc3NFTkNQZk4zbFNYbkxKVmRZMk9fUFBmRkJpNnoyVTBweElKZHNCeFV2VXRTSkNTMDVZWVg5LWRQZFJzS0pYUUFiVmZRMnYwSUNwMUZBckVDaFNGeHoxWDM3M0lZaHRrd2ZBcWowNXJ5M3lkUm8?oc=5",
-    "publicado_em": "2026-11-25T08:00:00Z"
-   },
-   {
-    "pos": 2,
     "titulo": "Santiago de Chile acogerá el V Encuentro Regional de Foro Madrid en un momento de cambio histórico para Iberoamérica",
     "fonte": "Foro Madrid",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQWlJVTdRdlgtODdTdkg5UlBWQmpuNVdvb2NpNy1HaXRyeUNPRWlCWHJlelR2SkptNG1xWmdyYW1aMmplOUZKN204QXg0c3pIYVF2cTFpU0NlYkVvM3VRNkFmcW95VlJHZjBHbHQ5dnRkVGEyblA4ZzRtQzFrMWJIY0pIVUdlejg1WHp2aDhmS01NZWxuc0NYZGZYbEdOWEF2NktQZTZpc3FxNDRheTVVaGx4bkc2S195RHp1ZmRzVzZfNWtaU1A1aThzOGkyR0hWdHNlMFpXdw?oc=5",
     "publicado_em": "2026-07-21T07:00:00Z"
+   },
+   {
+    "pos": 2,
+    "titulo": "La marcha del Foro de Madrid y el Movimiento Feminista discurre por Madrid por el 25N: \"Viva la lucha de las mujeres\"",
+    "fonte": "Europa Press",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSld3dWFQaDVMamlZMHhXNVpZc2xpNXdXc2lYZmhrNTVxWWtoU3FtZVhwalZ1RHJqb2VlcnRaVzlKalYyLXdBNzlXYmx1ZlVNdWtCel8tNzZzMmxxMGpDVF94ZEhlTURnampiMXEyc3NFTkNQZk4zbFNYbkxKVmRZMk9fUFBmRkJpNnoyVTBweElKZHNCeFV2VXRTSkNTMDVZWVg5LWRQZFJzS0pYUUFiVmZRMnYwSUNwMUZBckVDaFNGeHoxWDM3M0lZaHRrd2ZBcWowNXJ5M3lkUm8?oc=5",
+    "publicado_em": "2026-11-25T08:00:00Z"
    },
    {
     "pos": 3,
@@ -109,14 +146,12 @@
    },
    {
     "pos": 5,
-    "titulo": "Foro Madrid: Kast defiende su participación pese a las críticas y el Gobierno de Milei confirma su viaje a Chile",
-    "fonte": "EL PAÍS",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTDEzMkUwWWlLUGFlUE84SFdUZS1WOFBkZlBuLU1JTEl1eFlab2c1Q0dTdEhDUll5VkJDMlNpc3ExcTJ2Q19qMWowSWNvS01PdzFNZEp0LXlkc1BxaW5waFFIQWxEeUg0SmZKU1g1SVFfUkVodUswQVNDa0RGb19ielhIWVdka0FpYTBCUTk2UTJORU92dnVuWXpDZExsMlVIRGlSWG05UktmT3pSNW92a2tzTkZmdVVuT0FDTG41ZVNrRWoySk02Z2d2M1NDZ1gzdjd0enF6dEtveGttT0czcEpDU20ybkXSAfsBQVVfeXFMTjRBa1kwTEZiZXNlWEtUTU1IZmdGVGJHNXZsY1p5MEVQcWRfMDZ2Qlg0NF8zQzlWZjhHWE43d0pMVWdWX243VUpCbG01V29xak51alVzdmZMdXZqX2oxS1BpcVZkNGEta2hNd01hSkVRdWVKX0VOa0RJZll6NEl4SE1BWDJpLWZlVTFKbWNISWlvVUxITnNvTG1URUFNcThEOU5KdFlwR19LeW83SjF6VXdxZTI5RHg1Qmx3ZUJHa3pvX0FZRHp2RnpCdEhOUFBUWjFDWlZHa0Z2b2I2R1htbjRHWTZkNHJiZ0hmTF9ZdkMzd2xrMzJ2Q0UxQVU?oc=5",
-    "publicado_em": "2026-08-31T07:00:00Z"
+    "titulo": "Las imágenes de la manifestación en Madrid del 25N contra la violencia de género",
+    "fonte": "El Periódico",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVFkcjJLUW5TRTdRTjI5a0pzTGNSR2kwUUZDNkV2QU92YnZFVFg3TGVRbk9ZejlXZ0FaendNTG1HZ3Q1b3FMUFFhZjBZNUFkQ1BWNGVaWHNQeFZsc1VRYWY0bm5leGxycG0tUk5TQ3RWUFRUUVBYR1JjT1NFWENBbzNPZjdOU1JPLWdMSk9Fd0lpZGd5anJVcklKNWdOcTEwdXlYRy1KVUxqdw?oc=5",
+    "publicado_em": "2026-11-25T08:00:00Z"
    }
   ]
  },
- "erros": [
-  "Fundación Disenso: HTTPError"
- ]
+ "erros": []
 }
