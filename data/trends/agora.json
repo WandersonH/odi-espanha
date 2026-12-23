@@ -1,245 +1,235 @@
 {
- "coletado_em_utc": "2026-12-22T16:52:53Z",
+ "coletado_em_utc": "2026-12-23T16:42:17Z",
  "geo": "ES",
  "fonte": "Google Trends · Em alta agora (RSS público)",
  "nota": "Lista que o Google publica no momento da leitura, na ordem dele. O volume é a faixa aproximada que o Google informa, não uma contagem. Uma leitura por execução; a lista muda ao longo do dia.",
  "itens": [
   {
    "pos": 1,
-   "termo": "terremoto",
-   "trafego_aproximado": "5000+",
-   "publicado_em": "2026-12-22T16:40:00Z",
+   "termo": "alberto núñez feijóo",
+   "trafego_aproximado": "2000+",
+   "publicado_em": "2026-12-23T16:30:00Z",
    "noticias": [
     {
-     "titulo": "Dos terremotos seguidos en 6 horas y el segundo, a más del doble de profundidad",
-     "fonte": "Diario de Avisos",
-     "url": "https://diariodeavisos.elespanol.com/canariasenred/dos-terremotos-seguidos/"
+     "titulo": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
+     "fonte": "EL PAÍS",
+     "url": "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html"
     },
     {
-     "titulo": "Un terremoto de magnitud 2,2 sacude las inmediaciones de Tenerife a 18 kilómetros de profundidad",
-     "fonte": "Teneriffa News",
-     "url": "https://www.teneriffa-news.com/es/actualidad/noticias-de-tenerife/un-terremoto-de-magnitud-22-sacude-las-inmediaciones-de-tenerife-a-18-kilometros-de-profundidad_1509391.html"
+     "titulo": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
+     "fonte": "El Mundo",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html"
     },
     {
-     "titulo": "Registrado un terremoto de magnitud 2,7 al noroeste de Frontera, en El Hierro",
-     "fonte": "Eldía",
-     "url": "https://www.eldia.es/canarias/2026/12/17/registrado-terremoto-magnitud-2-7-137606954.html"
+     "titulo": "Feijóo denuncia que tendrá que discutir el Marco Financiero Plurianual \"a la semana siguiente de tomar posesión el nuevo gobierno\"",
+     "fonte": "elDiario.es",
+     "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13755059_1127429.html"
     }
    ],
-   "cita_ator": false
+   "cita_ator": true
   },
   {
    "pos": 2,
-   "termo": "ideal granada",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-22T16:40:00Z",
+   "termo": "letrado mayor de las cortes generales",
+   "trafego_aproximado": "2000+",
+   "publicado_em": "2026-12-23T16:30:00Z",
    "noticias": [
     {
-     "titulo": "Una mítica armería-ferretería de Granada 'chuta al palo del Gordo' y riega la Chana con dos millones de euros",
-     "fonte": "Ideal",
-     "url": "https://www.ideal.es/granada/armeriaferreteria-repartido-dos-millones-euros-bocajarro-vecinos-20261222171118-nt.html"
+     "titulo": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
+     "fonte": "El Mundo",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html"
     },
     {
-     "titulo": "Luto en Granada por la muerte de la médica María Dolores: «Ha sido la luz que nos ha guiado a todos»",
-     "fonte": "Ideal",
-     "url": "https://www.ideal.es/granada/luto-granada-muerte-medica-maria-dolores-luz-20261221180949-nt.html"
+     "titulo": "Constitución de las Cortes, en directo | Álvarez de Toledo se reúne con el rey Felipe VI en la Zarzuela",
+     "fonte": "LaSexta",
+     "url": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html"
     },
     {
-     "titulo": "Muere la médica María Dolores Fernández a los 58 años en un accidente: \"Se dedicaba plenamente al cuidado de mayores\"",
-     "fonte": "Redacción Médica",
-     "url": "https://www.redaccionmedica.com/autonomias/andalucia/20261222/muere-la-medica-maria-dolores-fernandez-los-anos-en-un-accidente-se-dedicaba-plenamente-al-cuidado-de-mayores/369033_0.html"
+     "titulo": "La Mesa del Congreso cesa al letrado mayor que nombró Armengol y allanó la ley de amnistía",
+     "fonte": "ABC",
+     "url": "https://www.abc.es/espana/mesa-congreso-cesa-letrado-mayor-nombro-armengol-20261223163914-nt.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 3,
-   "termo": "luna llena diciembre 2026",
-   "trafego_aproximado": "100+",
-   "publicado_em": "2026-12-22T16:40:00Z",
+   "termo": "bnei herzliya - joventut",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-23T16:30:00Z",
    "noticias": [
     {
-     "titulo": "Luna hoy, lunes 21 de diciembre: \"Da la bienvenida al invierno preparando la Luna llena y celebrando el solsticio con pequeños rituales. Pide también tu deseo a las Úrsidas\"",
-     "fonte": "Cuerpomente",
-     "url": "https://www.cuerpomente.com/calendario-lunar/asi-esta-luna-hoy-lunes-21-diciembre-2026_21083"
-    },
-    {
-     "titulo": "Fenómeno lunar del 21 de diciembre: Cuándo, dónde y cómo observarlo desde las regiones de Chile",
-     "fonte": "El Quehaydecierto",
-     "url": "https://www.elquehaydecierto.cl/noticia/sociedad/fenomeno-lunar-del-21-de-diciembre-cuando-donde-y-como-observarlo-desde-las-regione"
-    },
-    {
-     "titulo": "La Luna y 3 brillantes estrellas iluminarán el cielo: Horarios y mejores lugares para verlas en Chile",
-     "fonte": "El MorroCotudo",
-     "url": "https://www.elmorrocotudo.cl/noticia/sociedad/la-luna-y-3-brillantes-estrellas-iluminaran-el-cielo-horarios-y-mejores-lugares-par"
+     "titulo": "Bnei Herzliya vs Joventut Prediction: FIBA Champions League, December 23, 2026",
+     "fonte": "basketballsphere.com",
+     "url": "https://basketballsphere.com/en/bnei-herzliya-vs-joventut-prediction-fiba-champions-league-december-23-2026/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 4,
-   "termo": "volodímir zelenski",
-   "trafego_aproximado": "100+",
-   "publicado_em": "2026-12-22T16:40:00Z",
+   "termo": "al nassr",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2026-12-23T16:20:00Z",
    "noticias": [
     {
-     "titulo": "Zelenski anuncia el primer ataque ‘100% efectivo’ con el misil balístico ucraniano FP-7",
-     "fonte": "Demócrata",
-     "url": "https://www.democrata.es/internacional/zelenski-anuncia-el-primer-ataque-100-efectivo-con-el-misil-balistico-ucraniano-fp-7/"
+     "titulo": "Licensable picture: Saudi Super Cup - Final - Al Ahli v Al Nassr",
+     "fonte": "Reuters Connect",
+     "url": "https://www.reutersconnect.com/item/saudi-super-cup-final-al-ahli-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ04xOEU5M0c"
     },
     {
-     "titulo": "Zelensky aprueba nuevas operaciones de las fuerzas de largo alcance ucranianas",
-     "fonte": "Noticias de Ukrinform",
-     "url": "https://www.ukrinform.es/rubric-ato/4197703-zelensky-aprueba-nuevas-operaciones-de-las-fuerzas-de-largo-alcance-ucranianas.html"
+     "titulo": "Licensable picture: People shop for Christmas decorations as they prepare to celebrate Christmas in Baghdad",
+     "fonte": "Reuters Connect",
+     "url": "https://www.reutersconnect.com/item/people-shop-for-christmas-decorations-as-they-prepare-to-celebrate-christmas-in-baghdad/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJEUEFUTzhBUg"
     },
     {
-     "titulo": "Zelenski anuncia el primer uso exitoso y 100% eficaz del misil balístico ucraniano FP-7",
-     "fonte": "El Mundo",
-     "url": "https://www.elmundo.es/internacional/2026/12/22/6b2a7dff21efa03c478b45be.html"
+     "titulo": "Licensable picture: People play Czech Christmas Mass at Prague's main railway station",
+     "fonte": "Reuters Connect",
+     "url": "https://www.reutersconnect.com/item/people-play-czech-christmas-mass-at-pragues-main-railway-station/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk5EUEFEWDgyOA"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 5,
-   "termo": "terremoto granada",
-   "trafego_aproximado": "10000+",
-   "publicado_em": "2026-12-22T16:30:00Z",
+   "termo": "al-ahli saudi – al-nassr fc",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-23T16:20:00Z",
    "noticias": [
     {
-     "titulo": "Terremotos en Granada hoy, 22 de diciembre: nueve seísmos en el área metropolitana",
-     "fonte": "El Pespunte",
-     "url": "https://www.elpespunte.es/sucesos-andalucia/terremotos-granada-hoy-22-diciembre-nueve-seismos-area-metropolitana/20261222122627170355.html"
+     "titulo": "Al Ahli - Al Nassr, en directo: Supercopa de Arabia Saudí, en vivo hoy",
+     "fonte": "Diario AS",
+     "url": "https://as.com/futbol/internacional/al-ahli-al-nassr-en-directo-supercopa-de-arabia-saudi-en-vivo-hoy-f202612-d/"
     },
     {
-     "titulo": "Sismo muy débil mag. 1.9 - 11 km al sur de Granada, Granada, Andalucía, España, Sunday 20 Dec 2026 a las 18:24 (GMT +1)",
-     "fonte": "Volcano Discovery",
-     "url": "https://www.volcanodiscovery.com/es/sismos/informe-sismo/23870376/quake-felt-Dec-20-2026-Near-Granada-Andalusia-Spain.html"
+     "titulo": "Postecoglou: \"Cristiano no es como tú y como yo, nosotros somos personas normales, él es especial\"",
+     "fonte": "MARCA",
+     "url": "https://www.marca.com/futbol/liga-arabia-saudi/2026/12/22/postecoglou-cristiano-nosotros-personas-normales-especial.html"
     },
     {
-     "titulo": "¿Cuál ha sido el último terremoto en Granada hoy? Un seísmo se registra al suroeste de La Zubia",
-     "fonte": "El Pespunte",
-     "url": "https://www.elpespunte.es/loterias-y-sorteos/cual-ha-sido-ultimo-terremoto-granada-hoy-seismo-magnitud-11-registra-suroeste-zubia/20261222073402170213.html"
+     "titulo": "Saudi Super Cup: Al Ahli vs Al Nassr: alineaciones, estadísticas, horario y dónde ver",
+     "fonte": "bet365 - Apuestas deportivas en la red",
+     "url": "https://news.bet365.es/es-es/article/saudi-super-cup-al-ahli-vs-al-nassr-alineaciones-estadisticas-horario-y-donde-ver/2026122310473954137"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 6,
-   "termo": "terremoto granada hoy",
-   "trafego_aproximado": "5000+",
-   "publicado_em": "2026-12-22T16:30:00Z",
+   "termo": "cortes de castilla y león",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-23T16:20:00Z",
    "noticias": [
     {
-     "titulo": "Adelante Andalucía denuncia \"coacciones\" y un \"laberinto burocrático\" a afectados por los seísmos en el Zaidín (Granada)",
-     "fonte": "Ultima Hora",
-     "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/20/2773745/adelante-andalucia-denuncia-coacciones-laberinto-burocratico-afectados-por-seismos-zaidin-granada.html"
+     "titulo": "El presidente de las Cortes de Castilla y León, del PP, obliga al PSOE a retirar una hucha de cerdo que evocaba a la Trama Eólica",
+     "fonte": "elDiario.es",
+     "url": "https://www.eldiario.es/castilla-y-leon/politica/presidente-cortes-castilla-leon-pp-obliga-psoe-retirar-hucha-cerdo-evocaba-trama-eolica_1_13755486.html"
     },
     {
-     "titulo": "Terremotos del Zaidín: Adelante denuncia \"coacciones\" del Ayuntamiento de Granada a los vecinos y les da 30 días para empezar las obras",
-     "fonte": "lavozdelsur.es",
-     "url": "https://www.lavozdelsur.es/ediciones/granada/terremotos-del-zaidin-adelante-denuncia-coacciones-del-ayuntamiento-de-granada-a-los-vecinos-y-les-da-30-dias-para-empezar-las-obras.html"
+     "titulo": "Mañueco da por demostrado que no tiene «nada que ver» con la trama eólica: «Mi honestidad y honorabilidad están fuera de duda»",
+     "fonte": "ABC",
+     "url": "https://www.abc.es/espana/castilla-leon/manueco-demostrado-ver-trama-eolica-honestidad-honorabilidad-20261222175458-nt.html"
     },
     {
-     "titulo": "Adelante denuncia \"coacciones\" y \"laberinto burocrático\" a los afectados por terremotos en el Zaidín",
-     "fonte": "Granada Hoy",
-     "url": "https://www.granadahoy.com/granada/adelante-andalucia-denuncia-coacciones-laberinto-burocratico-afectados-terremotos-granada-zaidin_0_2008782819.html"
+     "titulo": "Mañueco se desvincula de la 'Trama eólica': \"Mi honestidad y mi honorabilidad están fuera de toda duda\"",
+     "fonte": "Tribuna de Salamanca.",
+     "url": "https://www.tribunasalamanca.com/noticias/471422/manueco-se-desvincula-de-la-trama-eolica-mi-honestidad-y-mi-honorabilidad-estan-fuera-de-toda-duda"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 7,
-   "termo": "ign",
-   "trafego_aproximado": "2000+",
-   "publicado_em": "2026-12-22T16:30:00Z",
+   "termo": "javier ambrossi",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2026-12-23T16:10:00Z",
    "noticias": [
     {
-     "titulo": "El primer tráiler de la película de The Legend of Zelda es perfecto. Un cruce entre los juegos de Nintendo y El Señor de los Anillos",
-     "fonte": "3DJuegos",
-     "url": "https://www.3djuegos.com/nintendo-switch-2/noticias/primer-trailer-pelicula-the-legend-of-zelda-perfecto-cruce-juegos-nintendo-senor-anillos"
+     "titulo": "Javier Ambrossi (42 años), de Javier Calvo: \"Desde que lo dejamos, hemos hecho exactamente lo que nadie recomienda: vernos casi todos los días\"",
+     "fonte": "El Periódico",
+     "url": "https://www.elperiodico.com/cuore/famosos/2026/12/23/javier-ambrossi-42-anos-javier-137694632"
     },
     {
-     "titulo": "Los rumores eran ciertos: Sam Neill es el Rey Rhoam en ‘The Legend of Zelda’, la primera película de la saga",
-     "fonte": "Diario AS",
-     "url": "https://as.com/meristation/cine/los-rumores-eran-ciertos-sam-neill-es-el-rey-rhoam-en-the-legend-of-zelda-la-primera-pelicula-de-la-saga-f202612-n/"
+     "titulo": "Los Javis se sinceran sobre su ruptura durante el rodaje de 'La bola negra': «Hacer la película fue muy catártico, entendimos que tomábamos una buena decisión al intentar ser felices»",
+     "fonte": "ABC",
+     "url": "https://www.abc.es/gente/javis-sinceran-sobre-ruptura-rodaje-bola-negra-20261221053000-nt.html"
     },
     {
-     "titulo": "Nintendo Direct de la película de ‘The Legend of Zelda’: a qué hora es hoy, dónde ver en directo y qué esperar del primer vistazo",
-     "fonte": "LOS40",
-     "url": "https://los40.com/2026/12/22/nintendo-direct-de-la-pelicula-de-the-legend-of-zelda-a-que-hora-es-hoy-donde-ver-en-directo-y-que-esperar-del-primer-vistazo/"
+     "titulo": "Javier Ambrossi, sobre Javier Calvo: \"Fuimos pareja durante 13 años y tomamos la decisión de mantenernos como amigos. Lo dejamos en mitad del rodaje, pero fue un fundido a negro prolongado\"",
+     "fonte": "InStyle",
+     "url": "https://www.instyle.es/celebrities/los-javis-fuimos-pareja-durante-13-anos-dejamos-mitad-rodaje-pero-fue-fundido-a-negro_74438"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 8,
-   "termo": "juez",
-   "trafego_aproximado": "5000+",
-   "publicado_em": "2026-12-22T16:30:00Z",
+   "termo": "sebastian stan",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-23T16:10:00Z",
    "noticias": [
     {
-     "titulo": "Una juez abre diligencias contra Bono tras la denuncia por el cobro de comisiones de proyectos de renovables",
-     "fonte": "Libertad Digital",
-     "url": "https://www.libertaddigital.com/espana/2026-12-22/una-juez-abre-diligencias-contra-bono-tras-la-denuncia-por-el-cobro-de-comisiones-de-proyectos-de-renovales-7508729/"
-    },
-    {
-     "titulo": "Una juez abre diligencias contra Bono por blanqueo, falsedad y tráfico de influencias tras las comisiones reveladas por El Debate",
-     "fonte": "El Debate",
-     "url": "https://www.eldebate.com/espana/20261222/juez-abre-diligencias-contra-bono-blanqueo-falsedad-trafico-influencias-comisiones-reveladas-debate_494495.html"
-    },
-    {
-     "titulo": "Una jueza de Madrid pregunta a la Fiscalía si debe investigar a Bono por irregularidades en contratos de renovables",
+     "titulo": "Así se disparó el presupuesto de 'Vengadores: Doomsday': un guion sin terminar y mansiones de lujo para Chris Evans y Robert Downey Jr.",
      "fonte": "20 Minutos",
-     "url": "https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html"
+     "url": "https://www.20minutos.es/cinemania/noticias/vengadores-doomsday-presupuesto-disparado-guion-sin-terminar-mansiones-chris-evans-robert-downey-jr_7076109_0.html"
+    },
+    {
+     "titulo": "Varias estrellas de ‘Vengadores: Doomsday’ aseguran que los Russo se contradecían durante el rodaje: “No le ha",
+     "fonte": "Diario AS",
+     "url": "https://as.com/meristation/cine/varias-estrellas-de-vengadores-doomsday-aseguran-que-los-russo-se-contradecian-durante-el-rodaje-no-le-hagas-caso-f202612-n/"
+    },
+    {
+     "titulo": "‘Vengadores: Doomsday’ empezó a rodarse sin el guion terminado y una escena clave de Thor se escribió el día",
+     "fonte": "Areajugones",
+     "url": "https://areajugones.sport.es/cine/vengadores-doomsday-empezo-a-rodarse-sin-el-guion-terminado-y-una-escena-clave-de-thor-se-escribio-el-dia-anterior/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 9,
-   "termo": "terremoto en granada",
-   "trafego_aproximado": "1000+",
-   "publicado_em": "2026-12-22T16:30:00Z",
+   "termo": "pimienta toxica",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-23T16:10:00Z",
    "noticias": [
     {
-     "titulo": "Un terremoto de 4,5 sacude Granada durante la tarde",
-     "fonte": "GranadaDigital",
-     "url": "https://www.granadadigital.es/terremoto-sacude-granada/"
+     "titulo": "Alerta por presencia de semillas de Abrus precatorius, altamente tóxicas, en paté procedente de España (Ref. ES2026/747)",
+     "fonte": "AESAN - Agencia Española de Seguridad Alimentaria y Nutrición",
+     "url": "https://www.aesan.gob.es/alertas/2026_90"
     },
     {
-     "titulo": "Terremoto sacudió a España hoy 22 de diciembre: se sintió en Málaga, epicentro y magnitud",
-     "fonte": "Minuto60",
-     "url": "https://www.minuto60.com/mundo/terremoto-espana-hoy-22-diciembre-epicentro-magnitud-malaga-sismo/21460"
+     "titulo": "Pimienta contaminada con semillas tóxicas: productos afectados, el caso de la paciente en Murcia y otras claves",
+     "fonte": "RTVE.es",
+     "url": "https://www.rtve.es/noticias/20261223/pimienta-contaminada-semillas-toxicas-productos-afectados/17372221.shtml"
     },
     {
-     "titulo": "Terremotos en Granada hoy, 22 de diciembre: nueve seísmos en el área metropolitana",
-     "fonte": "El Pespunte",
-     "url": "https://www.elpespunte.es/sucesos-andalucia/terremotos-granada-hoy-22-diciembre-nueve-seismos-area-metropolitana/20261222122627170355.html"
+     "titulo": "Consumo amplía la alerta alimentaria por semillas tóxicas en sazonadores de pimienta y platos preparados: todas las marcas afectadas",
+     "fonte": "elDiario.es",
+     "url": "https://www.eldiario.es/consumoclaro/alerta-alimentaria-semillas-toxicas-productos-pimienta-marcas-afectadas-pm-consumo_1_13752749.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 10,
-   "termo": "julio gonzález de buitrago",
-   "trafego_aproximado": "1000+",
-   "publicado_em": "2026-12-22T16:30:00Z",
+   "termo": "hacienda",
+   "trafego_aproximado": "5000+",
+   "publicado_em": "2026-12-23T16:00:00Z",
    "noticias": [
     {
-     "titulo": "Julio González de Buitrago, exjefe de cocina de Moncloa: \"Felipe González ha sido el que más ha bajado a la cocina. Le mandaban un pescado de su tierra llamado dentón y le gustaba hacerlo a la sal\"",
-     "fonte": "Semana",
-     "url": "https://www.semana.es/corazon/julio-gonzalez-buitrago-exjefe-cocina-moncloa-felipe-gonzalez-ha-sido-que-mas-ha-bajado-cocina-le-mandaban-pescado-su-tierra-llamado-denton-le-gustaba-hacerlo-sal_2823996"
+     "titulo": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
+     "fonte": "EL PAÍS",
+     "url": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html"
     },
     {
-     "titulo": "El ex jefe de cocina de la Moncloa, sobre las hijas de Zapatero: «Alba y Laura bajaban a la cocina constant...",
-     "fonte": "OkDiario",
-     "url": "https://okdiario.com/cool/famosos/ex-jefe-cocina-moncloa-sobre-hijas-zapatero-alba-laura-bajaban-cocina-constantemente-monica-psicologa-que-atendia-21448289"
+     "titulo": "Lluvia de millones en Hacienda, con récord recaudador de IRPF",
+     "fonte": "La Tribuna de Ciudad Real",
+     "url": "https://www.latribunadeciudadreal.es/noticia/z2968e6f7-89b8-4a9d-845745eabe41618e/202612/lluvia-de-millones-en-hacienda-con-record-recaudador-de-irpf"
     },
     {
-     "titulo": "Julio González de Buitrago, exjefe de cocina de La Moncloa: \"El Rey Juan Carlos I se dejaba ver mucho por palacio. Un día, quiso comer con Adolfo Suárez huevos fritos con patatas y vino peleón\"",
-     "fonte": "Semana",
-     "url": "https://www.semana.es/realeza/julio-gonzalez-buitrago-exjefe-cocina-moncloa-rey-juan-carlos-se-dejaba-ver-mucho-por-palacio-dia-quiso-comer-adolfo-suarez-huevos-fritos-patatas-vino-peleon_2824133"
+     "titulo": "La recaudación tributaria supera ya en noviembre el récord de todo 2025, con 332.032 millones",
+     "fonte": "Europa Press",
+     "url": "https://www.europapress.es/economia/fiscal-00347/noticia-recaudacion-tributaria-supera-ya-noviembre-record-todo-2025-332032-millones-20261223143045.html"
     }
    ],
    "cita_ator": false
