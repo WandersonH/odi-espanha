@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "gerado_em_utc": "2026-12-22T12:11:57Z",
+ "gerado_em_utc": "2026-12-23T11:54:04Z",
  "fonte": "YouTube Data API v3 (commentThreads.list e comments.list)",
  "nota": "Comentários e respostas dos vídeos do acervo, lidos por inteiro pela API oficial do YouTube (todas as páginas de cada vídeo), sem custo. O universo é a soma do contador de comentários que o YouTube informa em cada vídeo; o lido pode ser menor porque o contador inclui comentários retidos ou apagados que a API não entrega. Leitura 'completa' quer dizer que a paginação de todos os vídeos chegou ao fim, não que os números coincidem. Texto e autor ficam só no repositório privado; aqui há apenas contagens.",
  "universo_fonte": "soma do contador de comentários de cada vídeo (YouTube Data API, videos.list → statistics.commentCount; inclui respostas)",
@@ -9,7 +9,7 @@
    "nome": "Santiago Abascal",
    "videos": 47,
    "videos_com_contador": 47,
-   "universo_comentarios": 3319,
+   "universo_comentarios": 3317,
    "videos_lidos_por_inteiro": 47,
    "videos_com_comentarios_desativados": 0,
    "comentarios_lidos": 3276,
@@ -78,12 +78,12 @@
    "nome": "Vox",
    "videos": 1323,
    "videos_com_contador": 1323,
-   "universo_comentarios": 261016,
+   "universo_comentarios": 261351,
    "videos_lidos_por_inteiro": 1323,
    "videos_com_comentarios_desativados": 0,
-   "comentarios_lidos": 248584,
-   "dos_quais_respostas": 38926,
-   "autores_distintos": 50699,
+   "comentarios_lidos": 248855,
+   "dos_quais_respostas": 38967,
+   "autores_distintos": 50797,
    "por_mes": {
     "2026-02": 10508,
     "2026-03": 18284,
@@ -95,14 +95,14 @@
     "2026-09": 21800,
     "2026-10": 43356,
     "2026-11": 68505,
-    "2026-12": 11303
+    "2026-12": 11574
    },
    "erros": {},
    "cobertura": "completa: todas as páginas de todos os vídeos foram lidas até o fim"
   }
  },
- "chamadas_nesta_execucao": 79,
- "comentarios_novos_nesta_execucao": 662,
- "comentarios_guardados": 252462,
+ "chamadas_nesta_execucao": 84,
+ "comentarios_novos_nesta_execucao": 271,
+ "comentarios_guardados": 252733,
  "status": "ok"
 }
