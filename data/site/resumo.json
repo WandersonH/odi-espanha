@@ -1,5 +1,5 @@
 {
- "gerado_em_utc": "2026-12-22T12:12:14Z",
+ "gerado_em_utc": "2026-12-23T11:54:17Z",
  "projeto": {
   "nome": "ODI Espanha",
   "descricao": "Publicações públicas de Foro Madrid, Vox, Fundación Disenso, Santiago Abascal, Jorge Martín Frías e Eduardo Cader no Instagram, no X, no Facebook e no YouTube, e as notícias e artigos dos sites oficiais.",
@@ -52,7 +52,7 @@
   },
   "youtube": {
    "coletada": true,
-   "ultima_execucao": "2026-12-22T12:11:23Z",
+   "ultima_execucao": "2026-12-23T11:53:29Z",
    "status_ultima": "ok",
    "modo_ultima": "carga"
   }
@@ -870,14 +870,14 @@
     "posts_total_plataforma": 87,
     "seguidores": 1260,
     "nome_exibido": "Foro Madrid",
-    "lido_em": "2026-12-22",
+    "lido_em": "2026-12-23",
     "fonte": "YouTube Data API (channels.list, statistics)"
    },
    "universo_no_periodo": null,
    "cobertura_do_periodo": "completa: a lista de envios do canal foi lida até a data inicial",
    "carga": {
     "modo": "carga",
-    "quando": "2026-12-22T12:11:23Z",
+    "quando": "2026-12-23T11:53:29Z",
     "pedido": "lista de envios até a data inicial",
     "itens": 87,
     "lidos_no_periodo": 16,
@@ -889,7 +889,7 @@
    },
    "ultima_leitura": {
     "modo": "carga",
-    "quando": "2026-12-22T12:11:23Z",
+    "quando": "2026-12-23T11:53:29Z",
     "pedido": "lista de envios até a data inicial",
     "itens": 87,
     "lidos_no_periodo": 16,
@@ -917,14 +917,14 @@
     "posts_total_plataforma": 6388,
     "seguidores": 692000,
     "nome_exibido": "VOX España",
-    "lido_em": "2026-12-22",
+    "lido_em": "2026-12-23",
     "fonte": "YouTube Data API (channels.list, statistics)"
    },
    "universo_no_periodo": null,
    "cobertura_do_periodo": "completa: a lista de envios do canal foi lida até a data inicial",
    "carga": {
     "modo": "carga",
-    "quando": "2026-12-22T12:11:23Z",
+    "quando": "2026-12-23T11:53:29Z",
     "pedido": "lista de envios até a data inicial",
     "itens": 1400,
     "lidos_no_periodo": 1322,
@@ -936,7 +936,7 @@
    },
    "ultima_leitura": {
     "modo": "carga",
-    "quando": "2026-12-22T12:11:23Z",
+    "quando": "2026-12-23T11:53:29Z",
     "pedido": "lista de envios até a data inicial",
     "itens": 1400,
     "lidos_no_periodo": 1322,
@@ -964,14 +964,14 @@
     "posts_total_plataforma": 340,
     "seguidores": 22400,
     "nome_exibido": "Fundación Disenso",
-    "lido_em": "2026-12-22",
+    "lido_em": "2026-12-23",
     "fonte": "YouTube Data API (channels.list, statistics)"
    },
    "universo_no_periodo": null,
    "cobertura_do_periodo": "completa: a lista de envios do canal foi lida até a data inicial",
    "carga": {
     "modo": "carga",
-    "quando": "2026-12-22T12:11:23Z",
+    "quando": "2026-12-23T11:53:29Z",
     "pedido": "lista de envios até a data inicial",
     "itens": 150,
     "lidos_no_periodo": 86,
@@ -983,7 +983,7 @@
    },
    "ultima_leitura": {
     "modo": "carga",
-    "quando": "2026-12-22T12:11:23Z",
+    "quando": "2026-12-23T11:53:29Z",
     "pedido": "lista de envios até a data inicial",
     "itens": 150,
     "lidos_no_periodo": 86,
@@ -1011,14 +1011,14 @@
     "posts_total_plataforma": 208,
     "seguidores": 28100,
     "nome_exibido": "Santiago Abascal ",
-    "lido_em": "2026-12-22",
+    "lido_em": "2026-12-23",
     "fonte": "YouTube Data API (channels.list, statistics)"
    },
    "universo_no_periodo": null,
    "cobertura_do_periodo": "completa: a lista de envios do canal foi lida até a data inicial",
    "carga": {
     "modo": "carga",
-    "quando": "2026-12-22T12:11:23Z",
+    "quando": "2026-12-23T11:53:29Z",
     "pedido": "lista de envios até a data inicial",
     "itens": 100,
     "lidos_no_periodo": 47,
@@ -1030,7 +1030,7 @@
    },
    "ultima_leitura": {
     "modo": "carga",
-    "quando": "2026-12-22T12:11:23Z",
+    "quando": "2026-12-23T11:53:29Z",
     "pedido": "lista de envios até a data inicial",
     "itens": 100,
     "lidos_no_periodo": 47,
@@ -2069,15 +2069,15 @@
    "ator_id": "abascal",
    "rede": "youtube",
    "visualizacoes": {
-    "soma": 269938,
+    "soma": 269945,
     "posts_com_o_numero": 47
    },
    "curtidas": {
-    "soma": 38735,
+    "soma": 38734,
     "posts_com_o_numero": 47
    },
    "comentarios": {
-    "soma": 3319,
+    "soma": 3317,
     "posts_com_o_numero": 47
    },
    "compartilhamentos": {
@@ -2169,7 +2169,7 @@
    "ator_id": "disenso",
    "rede": "youtube",
    "visualizacoes": {
-    "soma": 374145,
+    "soma": 374208,
     "posts_com_o_numero": 86
    },
    "curtidas": {
@@ -2369,15 +2369,15 @@
    "ator_id": "vox",
    "rede": "youtube",
    "visualizacoes": {
-    "soma": 63779048,
+    "soma": 63868788,
     "posts_com_o_numero": 1323
    },
    "curtidas": {
-    "soma": 4206247,
+    "soma": 4210213,
     "posts_com_o_numero": 1323
    },
    "comentarios": {
-    "soma": 261016,
+    "soma": 261351,
     "posts_com_o_numero": 1323
    },
    "compartilhamentos": {
@@ -2524,12 +2524,12 @@
   },
   {
    "ator_id": "disenso",
-   "tag": "foromadrid",
+   "tag": "brasil",
    "posts": 1
   },
   {
    "ator_id": "disenso",
-   "tag": "brasil",
+   "tag": "foromadrid",
    "posts": 1
   },
   {
@@ -2704,13 +2704,13 @@
   {
    "ator_id": "abascal",
    "rede": "instagram",
-   "conta": "carlosgarciapozo",
+   "conta": "elmundo_es",
    "posts": 2
   },
   {
    "ator_id": "abascal",
    "rede": "instagram",
-   "conta": "elmundo_es",
+   "conta": "carlosgarciapozo",
    "posts": 2
   },
   {
@@ -2872,7 +2872,7 @@
   {
    "ator_id": "cader",
    "rede": "x",
-   "conta": "cne_colombia",
+   "conta": "juan_espinalr",
    "posts": 1
   },
   {
@@ -2884,7 +2884,7 @@
   {
    "ator_id": "cader",
    "rede": "x",
-   "conta": "juan_espinalr",
+   "conta": "cne_colombia",
    "posts": 1
   },
   {
@@ -2950,12 +2950,6 @@
   {
    "ator_id": "disenso",
    "rede": "instagram",
-   "conta": "figaredojosem",
-   "posts": 2
-  },
-  {
-   "ator_id": "disenso",
-   "rede": "instagram",
    "conta": "rociodemeer",
    "posts": 2
   },
@@ -2963,6 +2957,12 @@
    "ator_id": "disenso",
    "rede": "instagram",
    "conta": "fustervox",
+   "posts": 2
+  },
+  {
+   "ator_id": "disenso",
+   "rede": "instagram",
+   "conta": "figaredojosem",
    "posts": 2
   },
   {
@@ -2986,12 +2986,6 @@
   {
    "ator_id": "disenso",
    "rede": "instagram",
-   "conta": "hafenecker",
-   "posts": 1
-  },
-  {
-   "ator_id": "disenso",
-   "rede": "instagram",
    "conta": "fpoe_at",
    "posts": 1
   },
@@ -2999,6 +2993,12 @@
    "ator_id": "disenso",
    "rede": "instagram",
    "conta": "manuel.litzke",
+   "posts": 1
+  },
+  {
+   "ator_id": "disenso",
+   "rede": "instagram",
+   "conta": "hafenecker",
    "posts": 1
   },
   {
@@ -3142,19 +3142,13 @@
   {
    "ator_id": "foro-madrid",
    "rede": "instagram",
-   "conta": "garibaycamarena",
-   "posts": 2
-  },
-  {
-   "ator_id": "foro-madrid",
-   "rede": "instagram",
    "conta": "enriquegomezsn",
    "posts": 2
   },
   {
    "ator_id": "foro-madrid",
    "rede": "instagram",
-   "conta": "dianajacome32",
+   "conta": "garibaycamarena",
    "posts": 2
   },
   {
@@ -3166,7 +3160,7 @@
   {
    "ator_id": "foro-madrid",
    "rede": "instagram",
-   "conta": "cristianarayal",
+   "conta": "dianajacome32",
    "posts": 2
   },
   {
@@ -3179,6 +3173,12 @@
    "ator_id": "foro-madrid",
    "rede": "instagram",
    "conta": "raneumannb",
+   "posts": 2
+  },
+  {
+   "ator_id": "foro-madrid",
+   "rede": "instagram",
+   "conta": "cristianarayal",
    "posts": 2
   },
   {
@@ -3226,13 +3226,13 @@
   {
    "ator_id": "foro-madrid",
    "rede": "x",
-   "conta": "aphall_cne",
+   "conta": "cossetteoficial",
    "posts": 8
   },
   {
    "ator_id": "foro-madrid",
    "rede": "x",
-   "conta": "cossetteoficial",
+   "conta": "aphall_cne",
    "posts": 8
   },
   {
@@ -3358,13 +3358,13 @@
   {
    "ator_id": "martin-frias",
    "rede": "x",
-   "conta": "perkinsrocha",
+   "conta": "mariacorinaya",
    "posts": 2
   },
   {
    "ator_id": "martin-frias",
    "rede": "x",
-   "conta": "mariacorinaya",
+   "conta": "perkinsrocha",
    "posts": 2
   },
   {
@@ -3418,7 +3418,7 @@
   {
    "ator_id": "martin-frias",
    "rede": "x",
-   "conta": "noeliacampr",
+   "conta": "santi_abascal",
    "posts": 1
   },
   {
