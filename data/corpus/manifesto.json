@@ -1,5 +1,5 @@
 {
- "gerado_em_utc": "2026-12-23T11:54:40Z",
+ "gerado_em_utc": "2026-12-24T12:00:17Z",
  "formato": "IRaMuTeQ (**** *variáveis)",
  "idioma_dos_textos": "espanhol (como publicado)",
  "variaveis": [
@@ -25,10 +25,10 @@
    "sem_texto": 18
   },
   "youtube": {
-   "posts_no_acervo": 1472,
-   "textos_no_corpus": 1472,
+   "posts_no_acervo": 1486,
+   "textos_no_corpus": 1486,
    "sem_texto": 0
   }
  },
- "textos_no_corpus": 8453
+ "textos_no_corpus": 8467
 }

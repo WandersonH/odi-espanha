@@ -196,6 +196,7 @@ comun,campana,7,Undirected
 comun,electoral,3,Undirected
 comun,personas,5,Undirected
 comun,recuperar,3,Undirected
+comun,sentido,49,Undirected
 comun,vota,15,Undirected
 comun,voto,7,Undirected
 comunicacion,analizar,42,Undirected
@@ -253,7 +254,6 @@ elecciones,psoe,4,Undirected
 elecciones,quiere,4,Undirected
 elecciones,unico,3,Undirected
 elecciones,voto,4,Undirected
-electoral,ley,4,Undirected
 encuentro,celebrado,15,Undirected
 encuentro,chile,27,Undirected
 encuentro,foro,12,Undirected
@@ -320,7 +320,6 @@ espana,inmigracion,10,Undirected
 espana,invasion,7,Undirected
 espana,jose,9,Undirected
 espana,leon,21,Undirected
-espana,ley,3,Undirected
 espana,llegado,3,Undirected
 espana,mafia,10,Undirected
 espana,maria,6,Undirected
@@ -376,7 +375,7 @@ espanoles,bienestar,3,Undirected
 espanoles,calle,3,Undirected
 espanoles,ceuta,6,Undirected
 espanoles,completa,3,Undirected
-espanoles,comun,10,Undirected
+espanoles,comun,11,Undirected
 espanoles,criminal,3,Undirected
 espanoles,declaraciones,3,Undirected
 espanoles,discurso,6,Undirected
@@ -414,7 +413,6 @@ garriga,extremadura,3,Undirected
 garriga,general,4,Undirected
 garriga,ignacio,22,Undirected
 garriga,prensa,4,Undirected
-gente,politicas,3,Undirected
 gobierno,#espana,10,Undirected
 gobierno,acuerdo,3,Undirected
 gobierno,alternativa,7,Undirected
@@ -495,6 +493,7 @@ leon,discurso,6,Undirected
 leon,proyecto,20,Undirected
 ley,completa,3,Undirected
 ley,denuncia,3,Undirected
+ley,electoral,4,Undirected
 libertad,defender,3,Undirected
 libertad,general,3,Undirected
 madrid,celebrado,8,Undirected
@@ -550,7 +549,7 @@ nacional,politicas,4,Undirected
 nacional,portavoz,9,Undirected
 nacional,presidente,23,Undirected
 nacional,primero,6,Undirected
-nacional,prioridad,47,Undirected
+nacional,prioridad,48,Undirected
 nacional,publica,4,Undirected
 nacional,quiere,3,Undirected
 nacional,remigracion,7,Undirected
@@ -599,6 +598,7 @@ politica,papel,3,Undirected
 politica,propuestas,43,Undirected
 politica,situacion,45,Undirected
 politicas,criminal,3,Undirected
+politicas,gente,3,Undirected
 politicas,unico,4,Undirected
 politico,nadie,3,Undirected
 politico,participa,36,Undirected
@@ -643,6 +643,7 @@ prioridad,ayudas,6,Undirected
 prioridad,comun,9,Undirected
 prioridad,debe,3,Undirected
 prioridad,desregulacion,8,Undirected
+prioridad,ley,4,Undirected
 prioridad,moreno,3,Undirected
 prioridad,primero,6,Undirected
 prioridad,queremos,3,Undirected
@@ -852,7 +853,6 @@ santiago,vota,4,Undirected
 santiago,votar,8,Undirected
 santiago,voto,10,Undirected
 santiago,vox,8,Undirected
-sentido,comun,49,Undirected
 sentido,vota,16,Undirected
 sentido,voto,7,Undirected
 situacion,analizar,44,Undirected
