@@ -1,235 +1,245 @@
 {
- "coletado_em_utc": "2026-12-23T16:42:17Z",
+ "coletado_em_utc": "2026-12-24T16:34:27Z",
  "geo": "ES",
  "fonte": "Google Trends · Em alta agora (RSS público)",
  "nota": "Lista que o Google publica no momento da leitura, na ordem dele. O volume é a faixa aproximada que o Google informa, não uma contagem. Uma leitura por execução; a lista muda ao longo do dia.",
  "itens": [
   {
    "pos": 1,
-   "termo": "alberto núñez feijóo",
-   "trafego_aproximado": "2000+",
-   "publicado_em": "2026-12-23T16:30:00Z",
+   "termo": "copa mundial de fútbol",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-12-24T16:20:00Z",
    "noticias": [
     {
-     "titulo": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
-     "fonte": "EL PAÍS",
-     "url": "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html"
-    },
-    {
-     "titulo": "Feijóo confirma a sus diputados que la investidura será la semana del 11 de enero",
-     "fonte": "El Mundo",
-     "url": "https://www.elmundo.es/espana/2026/12/23/6b2b8f9ae85ece756c8b459f.html"
-    },
-    {
-     "titulo": "Feijóo denuncia que tendrá que discutir el Marco Financiero Plurianual \"a la semana siguiente de tomar posesión el nuevo gobierno\"",
+     "titulo": "La muestra ‘Reyes del Mundo’ acerca la emoción del título en el Mundial 2026 a Gran Canaria",
      "fonte": "elDiario.es",
-     "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13755059_1127429.html"
+     "url": "https://www.eldiario.es/canariasahora/Deportes/futbol/muestra-reyes-mundo-acerca-emocion-titulo-mundial-2026-gran-canaria_1_13754908.html"
+    },
+    {
+     "titulo": "Canarias planta cara por el Mundial 2030: \"Ya está bien de mirar por encima del hombro\"",
+     "fonte": "Mundo Deportivo",
+     "url": "https://www.mundodeportivo.com/canarias/20261223/1004266191/canarias-planta-cara-mundial-2030-mirar-encima-hombro.html"
+    },
+    {
+     "titulo": "Tenerife recibe la Copa del Mundo de fútbol: cuándo y dónde podrá visitarse gratis",
+     "fonte": "Eldía",
+     "url": "https://www.eldia.es/tenerife/2026/12/22/tenerife-recibe-copa-mundo-futbol-137759669.html"
     }
    ],
-   "cita_ator": true
+   "cita_ator": false
   },
   {
    "pos": 2,
-   "termo": "letrado mayor de las cortes generales",
-   "trafego_aproximado": "2000+",
-   "publicado_em": "2026-12-23T16:30:00Z",
+   "termo": "carrefour",
+   "trafego_aproximado": "1000+",
+   "publicado_em": "2026-12-24T16:10:00Z",
    "noticias": [
     {
-     "titulo": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
-     "fonte": "El Mundo",
-     "url": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html"
+     "titulo": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
+     "fonte": "France 24",
+     "url": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance"
     },
     {
-     "titulo": "Constitución de las Cortes, en directo | Álvarez de Toledo se reúne con el rey Felipe VI en la Zarzuela",
-     "fonte": "LaSexta",
-     "url": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html"
+     "titulo": "Seven days on Haiti’s gang-riddled streets",
+     "fonte": "The Economist",
+     "url": "https://www.economist.com/the-americas/2026/12/16/seven-days-on-haitis-gang-riddled-streets"
     },
     {
-     "titulo": "La Mesa del Congreso cesa al letrado mayor que nombró Armengol y allanó la ley de amnistía",
-     "fonte": "ABC",
-     "url": "https://www.abc.es/espana/mesa-congreso-cesa-letrado-mayor-nombro-armengol-20261223163914-nt.html"
+     "titulo": "Today's top news: Haiti, Occupied Palestinian Territory, Sudan, Ukraine, Afghanistan, Fiji",
+     "fonte": "OCHA",
+     "url": "https://www.unocha.org/news/todays-top-news-haiti-occupied-palestinian-territory-sudan-ukraine-afghanistan-fiji"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 3,
-   "termo": "bnei herzliya - joventut",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-23T16:30:00Z",
+   "termo": "claudio giráldez",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-12-24T16:00:00Z",
    "noticias": [
     {
-     "titulo": "Bnei Herzliya vs Joventut Prediction: FIBA Champions League, December 23, 2026",
-     "fonte": "basketballsphere.com",
-     "url": "https://basketballsphere.com/en/bnei-herzliya-vs-joventut-prediction-fiba-champions-league-december-23-2026/"
+     "titulo": "Faye y el Celta: un futuro en manos solo del Leverkusen",
+     "fonte": "Faro de Vigo",
+     "url": "https://www.farodevigo.es/celta-de-vigo/2026/12/22/faye-celta-futuro-manos-leverkusen-137761424.html"
+    },
+    {
+     "titulo": "La primera salida del Celta de Vigo en el mercado de enero",
+     "fonte": "El Desmarque",
+     "url": "https://www.eldesmarque.com/futbol/mercado-de-fichajes/20261224/primera-salida-celta-mercado-invernal-candidato_18_021048873.html"
+    },
+    {
+     "titulo": "Faye, el final de un sinsentido",
+     "fonte": "Diario AS",
+     "url": "https://as.com/futbol/primera/faye-el-final-de-un-sinsentido-f202612-n/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 4,
-   "termo": "al nassr",
-   "trafego_aproximado": "500+",
-   "publicado_em": "2026-12-23T16:20:00Z",
+   "termo": "coronavirus mers china",
+   "trafego_aproximado": "1000+",
+   "publicado_em": "2026-12-24T15:40:00Z",
    "noticias": [
     {
-     "titulo": "Licensable picture: Saudi Super Cup - Final - Al Ahli v Al Nassr",
-     "fonte": "Reuters Connect",
-     "url": "https://www.reutersconnect.com/item/saudi-super-cup-final-al-ahli-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ04xOEU5M0c"
+     "titulo": "La OMS vigila la aparición en China de tres casos de coronavirus MERS, uno de ellos fallecido",
+     "fonte": "EL PAÍS",
+     "url": "https://elpais.com/salud-y-bienestar/2026-12-21/la-oms-vigila-la-aparicion-en-china-de-tres-casos-de-un-coronavirus-mers-uno-de-ellos-fallecido.html"
     },
     {
-     "titulo": "Licensable picture: People shop for Christmas decorations as they prepare to celebrate Christmas in Baghdad",
-     "fonte": "Reuters Connect",
-     "url": "https://www.reutersconnect.com/item/people-shop-for-christmas-decorations-as-they-prepare-to-celebrate-christmas-in-baghdad/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJEUEFUTzhBUg"
+     "titulo": "Que es MERS: la OMS confirma tres casos en China de este síndrome respiratorio",
+     "fonte": "Demócrata",
+     "url": "https://www.democrata.es/sanidad/que-es-mers-sindrome-respiratorio-oriente-medio-casos-china/"
     },
     {
-     "titulo": "Licensable picture: People play Czech Christmas Mass at Prague's main railway station",
-     "fonte": "Reuters Connect",
-     "url": "https://www.reutersconnect.com/item/people-play-czech-christmas-mass-at-pragues-main-railway-station/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk5EUEFEWDgyOA"
+     "titulo": "El coronavirus MERS reaparece en China: tres casos, una muerte y un origen que la OMS aún no puede explicar",
+     "fonte": "Redacción Médica",
+     "url": "https://www.redaccionmedica.com/politica/internacional/20261221/el-coronavirus-mers-reaparece-en-china-tres-casos-una-muerte-un-origen-que-la-oms-aun-no-puede-explicar/368432_0.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 5,
-   "termo": "al-ahli saudi – al-nassr fc",
+   "termo": "daniel cormier",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-23T16:20:00Z",
+   "publicado_em": "2026-12-24T15:40:00Z",
    "noticias": [
     {
-     "titulo": "Al Ahli - Al Nassr, en directo: Supercopa de Arabia Saudí, en vivo hoy",
-     "fonte": "Diario AS",
-     "url": "https://as.com/futbol/internacional/al-ahli-al-nassr-en-directo-supercopa-de-arabia-saudi-en-vivo-hoy-f202612-d/"
+     "titulo": "Video: Gable Steveson trains with Jon Jones rival Daniel Cormier ahead of UFC 336",
+     "fonte": "MMA Fighting",
+     "url": "https://www.mmafighting.com/ufc/527769/video-gable-steveson-trains-with-jon-jones-rival-daniel-cormier-ahead-of-ufc-336"
     },
     {
-     "titulo": "Postecoglou: \"Cristiano no es como tú y como yo, nosotros somos personas normales, él es especial\"",
-     "fonte": "MARCA",
-     "url": "https://www.marca.com/futbol/liga-arabia-saudi/2026/12/22/postecoglou-cristiano-nosotros-personas-normales-especial.html"
+     "titulo": "Steveson Trains With Daniel Cormier Ahead of UFC Return",
+     "fonte": "Yardbarker",
+     "url": "https://www.yardbarker.com/mma/articles/steveson_trains_with_daniel_cormier_ahead_of_ufc_return/s1_17349_44751471"
     },
     {
-     "titulo": "Saudi Super Cup: Al Ahli vs Al Nassr: alineaciones, estadísticas, horario y dónde ver",
-     "fonte": "bet365 - Apuestas deportivas en la red",
-     "url": "https://news.bet365.es/es-es/article/saudi-super-cup-al-ahli-vs-al-nassr-alineaciones-estadisticas-horario-y-donde-ver/2026122310473954137"
+     "titulo": "Midnight Mania: Bye-Bye Bones? Steveson Spotted At DC Academy",
+     "fonte": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/mma/articles/midnight-mania-bye-bye-bones-045900830.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 6,
-   "termo": "cortes de castilla y león",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-23T16:20:00Z",
+   "termo": "marne",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2026-12-24T15:40:00Z",
    "noticias": [
     {
-     "titulo": "El presidente de las Cortes de Castilla y León, del PP, obliga al PSOE a retirar una hucha de cerdo que evocaba a la Trama Eólica",
-     "fonte": "elDiario.es",
-     "url": "https://www.eldiario.es/castilla-y-leon/politica/presidente-cortes-castilla-leon-pp-obliga-psoe-retirar-hucha-cerdo-evocaba-trama-eolica_1_13755486.html"
+     "titulo": "Chocolats, confiseries, barbe à papa… Cette boutique de Seine-et-Marne se réinvente dans une version très gourmande",
+     "fonte": "Actu.fr",
+     "url": "https://actu.fr/ile-de-france/montereau-fault-yonne_77305/chocolats-confiseries-barbe-a-papa-cette-boutique-de-seine-et-marne-se-reinvente-dans-une-version-tres-gourmande_65206378.html"
     },
     {
-     "titulo": "Mañueco da por demostrado que no tiene «nada que ver» con la trama eólica: «Mi honestidad y honorabilidad están fuera de duda»",
-     "fonte": "ABC",
-     "url": "https://www.abc.es/espana/castilla-leon/manueco-demostrado-ver-trama-eolica-honestidad-honorabilidad-20261222175458-nt.html"
+     "titulo": "Prix des carburants : voici les tarifs en France ce jeudi 24 décembre 2026",
+     "fonte": "Roole Média",
+     "url": "https://media.roole.fr/quotidien/au-volant/prix-des-carburants-voici-les-tarifs-en-france-ce-jeudi-24-decembre-2026"
     },
     {
-     "titulo": "Mañueco se desvincula de la 'Trama eólica': \"Mi honestidad y mi honorabilidad están fuera de toda duda\"",
-     "fonte": "Tribuna de Salamanca.",
-     "url": "https://www.tribunasalamanca.com/noticias/471422/manueco-se-desvincula-de-la-trama-eolica-mi-honestidad-y-mi-honorabilidad-estan-fuera-de-toda-duda"
+     "titulo": "Essence à partir de 1,75€/L ce jeudi 24 décembre : les stations-service les moins chères pour le SP95 et le SP98",
+     "fonte": "Turbo.fr",
+     "url": "https://www.turbo.fr/actualite-automobile/essence-partir-de-175eurl-ce-jeudi-24-decembre-les-stations-service-les-moins-cheres-pour-le-sp95-et-le-sp98-204656"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 7,
-   "termo": "javier ambrossi",
-   "trafego_aproximado": "500+",
-   "publicado_em": "2026-12-23T16:10:00Z",
+   "termo": "el país",
+   "trafego_aproximado": "1000+",
+   "publicado_em": "2026-12-24T15:30:00Z",
    "noticias": [
     {
-     "titulo": "Javier Ambrossi (42 años), de Javier Calvo: \"Desde que lo dejamos, hemos hecho exactamente lo que nadie recomienda: vernos casi todos los días\"",
-     "fonte": "El Periódico",
-     "url": "https://www.elperiodico.com/cuore/famosos/2026/12/23/javier-ambrossi-42-anos-javier-137694632"
+     "titulo": "Un hombre lanza por la ventana de un tercer piso a las gemelas de tres meses de su expareja cerca de París",
+     "fonte": "EL PAÍS",
+     "url": "https://elpais.com/sociedad/2026-12-24/un-hombre-lanza-por-la-ventana-de-un-tercer-piso-a-las-gemelas-de-tres-meses-de-su-expareja-cerca-de-paris.html"
     },
     {
-     "titulo": "Los Javis se sinceran sobre su ruptura durante el rodaje de 'La bola negra': «Hacer la película fue muy catártico, entendimos que tomábamos una buena decisión al intentar ser felices»",
-     "fonte": "ABC",
-     "url": "https://www.abc.es/gente/javis-sinceran-sobre-ruptura-rodaje-bola-negra-20261221053000-nt.html"
+     "titulo": "Un hombre arroja presuntamente a 2 bebés de su expareja en París",
+     "fonte": "Euronews.com",
+     "url": "https://es.euronews.com/2026/12/24/un-hombre-arroja-presuntamente-a-2-bebes-gemelas-de-su-expareja-desde-un-tercer-piso-en-pa"
     },
     {
-     "titulo": "Javier Ambrossi, sobre Javier Calvo: \"Fuimos pareja durante 13 años y tomamos la decisión de mantenernos como amigos. Lo dejamos en mitad del rodaje, pero fue un fundido a negro prolongado\"",
-     "fonte": "InStyle",
-     "url": "https://www.instyle.es/celebrities/los-javis-fuimos-pareja-durante-13-anos-dejamos-mitad-rodaje-pero-fue-fundido-a-negro_74438"
+     "titulo": "Tragedia en Pantin: Gemelas lanzadas desde un tercer piso",
+     "fonte": "Enfoque Digital TV",
+     "url": "https://enfoquedigital.cl/tragedia-en-pantin-gemelas-lanzadas-desde-un-tercer-piso/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 8,
-   "termo": "sebastian stan",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-23T16:10:00Z",
+   "termo": "adamuz",
+   "trafego_aproximado": "5000+",
+   "publicado_em": "2026-12-24T15:20:00Z",
    "noticias": [
     {
-     "titulo": "Así se disparó el presupuesto de 'Vengadores: Doomsday': un guion sin terminar y mansiones de lujo para Chris Evans y Robert Downey Jr.",
+     "titulo": "CGT denuncia el despido de un maquinista por expresar su miedo tras el accidente de tren de Adamuz",
+     "fonte": "El Mundo",
+     "url": "https://www.elmundo.es/economia/2026/12/24/6b2d0a01e9cf4a75798b457f.html"
+    },
+    {
+     "titulo": "Renfe despide a un maquinista en Málaga que mostró su miedo a trabajar: «Puede volver a ocurrir un accidente»",
+     "fonte": "ABC",
+     "url": "https://www.abc.es/espana/andalucia/malaga/renfe-despide-maquinista-malaga-mostro-miedo-trabajar-20261224142229-nts.html"
+    },
+    {
+     "titulo": "CGT denuncia el despido de un maquinista tras el accidente de Adamuz y acusa a Renfe de \"silenciar\" las voces críticas",
      "fonte": "20 Minutos",
-     "url": "https://www.20minutos.es/cinemania/noticias/vengadores-doomsday-presupuesto-disparado-guion-sin-terminar-mansiones-chris-evans-robert-downey-jr_7076109_0.html"
-    },
-    {
-     "titulo": "Varias estrellas de ‘Vengadores: Doomsday’ aseguran que los Russo se contradecían durante el rodaje: “No le ha",
-     "fonte": "Diario AS",
-     "url": "https://as.com/meristation/cine/varias-estrellas-de-vengadores-doomsday-aseguran-que-los-russo-se-contradecian-durante-el-rodaje-no-le-hagas-caso-f202612-n/"
-    },
-    {
-     "titulo": "‘Vengadores: Doomsday’ empezó a rodarse sin el guion terminado y una escena clave de Thor se escribió el día",
-     "fonte": "Areajugones",
-     "url": "https://areajugones.sport.es/cine/vengadores-doomsday-empezo-a-rodarse-sin-el-guion-terminado-y-una-escena-clave-de-thor-se-escribio-el-dia-anterior/"
+     "url": "https://www.20minutos.es/andalucia/malaga/cgt-denuncia-despido-un-maquinista-tras-accidente-adamuz-acusa-renfe-silenciar-las-voces-criticas_7077587_0.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 9,
-   "termo": "pimienta toxica",
+   "termo": "facundo campazzo",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-23T16:10:00Z",
+   "publicado_em": "2026-12-24T15:20:00Z",
    "noticias": [
     {
-     "titulo": "Alerta por presencia de semillas de Abrus precatorius, altamente tóxicas, en paté procedente de España (Ref. ES2026/747)",
-     "fonte": "AESAN - Agencia Española de Seguridad Alimentaria y Nutrición",
-     "url": "https://www.aesan.gob.es/alertas/2026_90"
+     "titulo": "Campazzo estará varias semanas de baja por la fractura de una costilla",
+     "fonte": "MARCA",
+     "url": "https://www.marca.com/baloncesto/euroliga/2026/12/24/campazzo-estara-semanas-baja-fractura-costilla.html"
     },
     {
-     "titulo": "Pimienta contaminada con semillas tóxicas: productos afectados, el caso de la paciente en Murcia y otras claves",
-     "fonte": "RTVE.es",
-     "url": "https://www.rtve.es/noticias/20261223/pimienta-contaminada-semillas-toxicas-productos-afectados/17372221.shtml"
+     "titulo": "¡El Madrid pierde a una pieza clave de cara al Clásico!",
+     "fonte": "SPORT",
+     "url": "https://www.sport.es/es/noticias/baloncesto/madrid-pierde-pieza-clave-cara-137813839"
     },
     {
-     "titulo": "Consumo amplía la alerta alimentaria por semillas tóxicas en sazonadores de pimienta y platos preparados: todas las marcas afectadas",
-     "fonte": "elDiario.es",
-     "url": "https://www.eldiario.es/consumoclaro/alerta-alimentaria-semillas-toxicas-productos-pimienta-marcas-afectadas-pm-consumo_1_13752749.html"
+     "titulo": "Facundo Campazzo se pierde el Clásico",
+     "fonte": "Diario AS",
+     "url": "https://as.com/baloncesto/facundo-campazzo-se-pierde-el-clasico-f202612-n/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 10,
-   "termo": "hacienda",
-   "trafego_aproximado": "5000+",
-   "publicado_em": "2026-12-23T16:00:00Z",
+   "termo": "bólido",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2026-12-24T15:20:00Z",
    "noticias": [
     {
-     "titulo": "Hacienda recauda hasta noviembre más que en todo 2025 pese a la rebaja fiscal a la energía",
-     "fonte": "EL PAÍS",
-     "url": "https://elpais.com/economia/2026-12-23/hacienda-recauda-hasta-noviembre-mas-que-en-todo-2025-pese-a-la-rebaja-fiscal-a-la-energia.html"
+     "titulo": "Un bólido luminoso cruza de madrugada el cielo de Cádiz y queda registrado desde Sanlúcar",
+     "fonte": "Diario de Cádiz",
+     "url": "https://www.diariodecadiz.es/vivir_en_cadiz/bolido-luminoso-cruza-madrugada-cielo-cadiz-sanlucar_0_2008811847.html"
     },
     {
-     "titulo": "Lluvia de millones en Hacienda, con récord recaudador de IRPF",
-     "fonte": "La Tribuna de Ciudad Real",
-     "url": "https://www.latribunadeciudadreal.es/noticia/z2968e6f7-89b8-4a9d-845745eabe41618e/202612/lluvia-de-millones-en-hacienda-con-record-recaudador-de-irpf"
+     "titulo": "Espectáculo celeste en Canarias: captan un gran bólido esporádico en la madrugada de Nochebuena",
+     "fonte": "Eldía",
+     "url": "https://www.eldia.es/canarias/2026/12/24/espectaculo-celeste-canarias-captan-gran-137812175.html"
     },
     {
-     "titulo": "La recaudación tributaria supera ya en noviembre el récord de todo 2025, con 332.032 millones",
-     "fonte": "Europa Press",
-     "url": "https://www.europapress.es/economia/fiscal-00347/noticia-recaudacion-tributaria-supera-ya-noviembre-record-todo-2025-332032-millones-20261223143045.html"
+     "titulo": "Dos bólidos iluminan el cielo de Cádiz y Canarias en Nochebuena",
+     "fonte": "BeritaJejaring.co.id",
+     "url": "https://beritajejaring.co.id/es/bolidos-cielo-cadiz-canarias-nochebuena"
     }
    ],
    "cita_ator": false
