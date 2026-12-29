@@ -20,7 +20,7 @@ abascal,claro,7,Undirected
 abascal,completa,9,Undirected
 abascal,comun,17,Undirected
 abascal,comunicacion,44,Undirected
-abascal,congreso,10,Undirected
+abascal,congreso,11,Undirected
 abascal,contesta,15,Undirected
 abascal,corrupcion,7,Undirected
 abascal,crecimiento,6,Undirected
@@ -33,7 +33,7 @@ abascal,defender,3,Undirected
 abascal,deja,10,Undirected
 abascal,denuncia,8,Undirected
 abascal,desregulacion,7,Undirected
-abascal,diputados,9,Undirected
+abascal,diputados,10,Undirected
 abascal,discurso,11,Undirected
 abascal,elecciones,24,Undirected
 abascal,electoral,6,Undirected
@@ -87,10 +87,10 @@ abascal,poder,5,Undirected
 abascal,politica,52,Undirected
 abascal,politicas,6,Undirected
 abascal,politico,40,Undirected
-abascal,prensa,5,Undirected
+abascal,prensa,6,Undirected
 abascal,presentacion,5,Undirected
 abascal,presentar,79,Undirected
-abascal,presidente,32,Undirected
+abascal,presidente,33,Undirected
 abascal,primero,3,Undirected
 abascal,prioridad,11,Undirected
 abascal,problema,4,Undirected
@@ -109,7 +109,7 @@ abascal,remigracion,4,Undirected
 abascal,responde,7,Undirected
 abascal,sanchez,65,Undirected
 abascal,sanidad,4,Undirected
-abascal,santiago,279,Undirected
+abascal,santiago,280,Undirected
 abascal,sentido,17,Undirected
 abascal,situacion,47,Undirected
 abascal,sociales,6,Undirected
@@ -203,7 +203,7 @@ comunicacion,analizar,42,Undirected
 comunicacion,ofrece,42,Undirected
 comunicacion,propuestas,42,Undirected
 congreso,#espana,7,Undirected
-congreso,diputados,14,Undirected
+congreso,diputados,15,Undirected
 congreso,impuestos,3,Undirected
 congreso,intervencion,11,Undirected
 congreso,libertad,3,Undirected
@@ -625,15 +625,15 @@ presentar,reivindicar,36,Undirected
 presidente,#espana,8,Undirected
 presidente,celebrado,7,Undirected
 presidente,chile,10,Undirected
-presidente,congreso,9,Undirected
-presidente,diputados,8,Undirected
+presidente,congreso,10,Undirected
+presidente,diputados,9,Undirected
 presidente,encuentro,11,Undirected
 presidente,entrevista,5,Undirected
 presidente,europa,3,Undirected
 presidente,foro,4,Undirected
 presidente,intervencion,12,Undirected
 presidente,libertad,4,Undirected
-presidente,madrid,5,Undirected
+presidente,madrid,6,Undirected
 presidente,participo,6,Undirected
 presidente,partido,4,Undirected
 presidente,politicas,4,Undirected
@@ -748,7 +748,7 @@ santiago,claro,7,Undirected
 santiago,completa,9,Undirected
 santiago,comun,15,Undirected
 santiago,comunicacion,44,Undirected
-santiago,congreso,10,Undirected
+santiago,congreso,11,Undirected
 santiago,contesta,4,Undirected
 santiago,corrupcion,6,Undirected
 santiago,crecimiento,6,Undirected
@@ -759,7 +759,7 @@ santiago,declaraciones,10,Undirected
 santiago,deja,3,Undirected
 santiago,denuncia,7,Undirected
 santiago,desregulacion,8,Undirected
-santiago,diputados,9,Undirected
+santiago,diputados,10,Undirected
 santiago,discurso,10,Undirected
 santiago,elecciones,20,Undirected
 santiago,electoral,5,Undirected
@@ -794,7 +794,7 @@ santiago,leon,39,Undirected
 santiago,ley,5,Undirected
 santiago,libertad,7,Undirected
 santiago,llegado,3,Undirected
-santiago,madrid,14,Undirected
+santiago,madrid,15,Undirected
 santiago,mafia,7,Undirected
 santiago,maria,8,Undirected
 santiago,marruecos,9,Undirected
@@ -820,10 +820,10 @@ santiago,poder,4,Undirected
 santiago,politica,50,Undirected
 santiago,politicas,6,Undirected
 santiago,politico,40,Undirected
-santiago,prensa,5,Undirected
+santiago,prensa,6,Undirected
 santiago,presentacion,5,Undirected
 santiago,presentar,79,Undirected
-santiago,presidente,40,Undirected
+santiago,presidente,41,Undirected
 santiago,primera,3,Undirected
 santiago,prioridad,11,Undirected
 santiago,programa,9,Undirected
