@@ -150,6 +150,7 @@ cambio,andalucia,18,Undirected
 cambio,campana,7,Undirected
 cambio,crecimiento,5,Undirected
 cambio,participa,36,Undirected
+cambio,plaza,26,Undirected
 cambio,politico,37,Undirected
 cambio,proyecto,36,Undirected
 cambio,real,37,Undirected
@@ -302,7 +303,7 @@ espana,entrevista,4,Undirected
 espana,espanol,6,Undirected
 espana,espanoles,36,Undirected
 espana,estado,4,Undirected
-espana,europa,6,Undirected
+espana,europa,7,Undirected
 espana,falta,6,Undirected
 espana,figaredo,4,Undirected
 espana,frente,4,Undirected
@@ -433,6 +434,7 @@ gobierno,ley,5,Undirected
 gobierno,marruecos,4,Undirected
 gobierno,pedro,13,Undirected
 gobierno,poder,3,Undirected
+gobierno,politicas,4,Undirected
 gobierno,presidente,13,Undirected
 gobierno,quiere,3,Undirected
 gobierno,traicion,5,Undirected
@@ -584,7 +586,6 @@ personas,fuera,8,Undirected
 personas,movilizacion,5,Undirected
 personas,somos,3,Undirected
 plaza,andalucia,24,Undirected
-plaza,cambio,26,Undirected
 plaza,campana,7,Undirected
 plaza,historia,3,Undirected
 politica,analizar,43,Undirected
