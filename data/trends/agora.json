@@ -1,245 +1,199 @@
 {
- "coletado_em_utc": "2026-12-31T17:18:02Z",
+ "coletado_em_utc": "2027-01-01T17:31:06Z",
  "geo": "ES",
  "fonte": "Google Trends · Em alta agora (RSS público)",
  "nota": "Lista que o Google publica no momento da leitura, na ordem dele. O volume é a faixa aproximada que o Google informa, não uma contagem. Uma leitura por execução; a lista muda ao longo do dia.",
  "itens": [
   {
    "pos": 1,
-   "termo": "jorge azcón",
+   "termo": "narnia",
    "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-31T17:10:00Z",
+   "publicado_em": "2027-01-01T17:10:00Z",
    "noticias": [
     {
-     "titulo": "Sin nombre para la silla de Luis Simal y sin auditoría interna en el Inaga",
-     "fonte": "ABC",
-     "url": "https://www.abc.es/espana/aragon/nombre-silla-luis-simal-auditoria-interna-inaga-20261229191711-nt.html"
+     "titulo": "Star Wars: Starfighter to Frozen 3: 16 of the most exciting films coming up in 2027",
+     "fonte": "BBC",
+     "url": "https://www.bbc.com/culture/article/20261230-16-of-the-most-exciting-films-coming-up-in-2027"
     },
     {
-     "titulo": "Las gestiones de Forestalia para influir en el Gobierno de Aragón continuaron con Azcón",
-     "fonte": "elDiario.es",
-     "url": "https://www.eldiario.es/aragon/politica/gestiones-forestalia-influir-gobierno-aragon-continuaron-azcon_1_13763047.html"
+     "titulo": "The Most Anticipated Movies of 2027",
+     "fonte": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027/"
     },
     {
-     "titulo": "Aragón buscará un perfil técnico para el INAGA tras cesar a Luis Simal por el caso Forestalia",
-     "fonte": "El Economista",
-     "url": "https://www.eleconomista.es/actualidad/noticias/14040903/12/26/aragon-buscara-un-perfil-tecnico-para-el-inaga-tras-cesar-a-luis-simal-por-el-caso-forestalia.html"
+     "titulo": "The Most Anticipated Films of 2027",
+     "fonte": "Variety",
+     "url": "https://variety.com/lists/biggest-movies-2027-most-anticipated/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 2,
-   "termo": "campanadas antena 3",
+   "termo": "noticias real madrid",
    "trafego_aproximado": "100+",
-   "publicado_em": "2026-12-31T17:10:00Z",
+   "publicado_em": "2027-01-01T17:10:00Z",
    "noticias": [
     {
-     "titulo": "'La bola negra' protagonizará las Campanadas de Atresmedia",
-     "fonte": "SincroGuia TV",
-     "url": "https://sincroguia-tv.expansion.com/noticias/la-bola-negra-campanadas-atresmedia"
+     "titulo": "SCOUTING GETAFE: Five things you must know before they face Real Madrid",
+     "fonte": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/scouting-getafe-five-things-must-170000136.html"
     },
     {
-     "titulo": "Eva González y Roberto Leal, los otros protagonistas de la Nochevieja de Antena 3 antes de que Pedroche y Chicote se asomen a la Puerta del Sol",
-     "fonte": "El Economista",
-     "url": "https://www.eleconomista.es/informalia/television/noticias/14040789/12/26/eva-gonzalez-y-roberto-leal-los-otros-protagonistas-de-la-nochevieja-de-antena-3-antes-de-que-pedroche-y-chicote-se-asomen-a-la-puerta-del-sol.html"
+     "titulo": "Prediction Real Madrid vs Getafe: analysis, odds and betting tips",
+     "fonte": "BetMines",
+     "url": "https://betmines.com/match-preview/real-madrid-vs-getafe-prediction-match-preview-and-analysis-la-liga-03-01-2027"
     },
     {
-     "titulo": "Cómo participar en el sorteo de 100.000 euros de las Campanadas de Atresmedia",
-     "fonte": "Antena 3",
-     "url": "https://www.antena3.com/campanadas/como-participar-sorteo-100000-euros-campanadas-atresmedia_202612286b3257b2ca3ee244ee0e1a95.html"
+     "titulo": "Preview: Real Madrid vs Getafe - prediction, team news, lineups",
+     "fonte": "Sports Mole",
+     "url": "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/preview/real-madrid-vs-getafe-prediction-team-news-lineups_612303.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 3,
-   "termo": "charter",
-   "trafego_aproximado": "100+",
-   "publicado_em": "2026-12-31T17:10:00Z",
-   "noticias": [
-    {
-     "titulo": "American Airlines resumes flights over most of Cuban airspace, but other carriers remain on hold",
-     "fonte": "CBS News",
-     "url": "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/"
-    },
-    {
-     "titulo": "US State Department issues rare regional travel warning for Caribbean after Cuba attack",
-     "fonte": "ABC7 Los Angeles",
-     "url": "https://abc7.com/story/us-cuba-news-state-department-issues-rare-regional-travel-warning-caribbean-strikes/20213416/"
-    },
-    {
-     "titulo": "A Utah couple went to Cuba to learn about life there. U.S. airstrikes left them stranded.",
-     "fonte": "The Salt Lake Tribune",
-     "url": "https://www.sltrib.com/news/2026/12/31/us-airstrikes-leave-utah-couple/"
-    }
-   ],
+   "termo": "presidente",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2027-01-01T17:00:00Z",
+   "noticias": [],
    "cita_ator": false
   },
   {
    "pos": 4,
-   "termo": "diario sport",
-   "trafego_aproximado": "100+",
-   "publicado_em": "2026-12-31T17:10:00Z",
+   "termo": "drew barrymore",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2027-01-01T17:00:00Z",
    "noticias": [
     {
-     "titulo": "El incierto futuro de las estrellas: la sospecha del Madrid con Haaland y el Barça",
-     "fonte": "SPORT",
-     "url": "https://www.sport.es/es/noticias/barca/incierto-futuro-estrellas-sospecha-madrid-137847173"
-    },
-    {
-     "titulo": "Esta leyenda de la Premier ve a Haaland en el Barça antes que en el Real Madrid",
-     "fonte": "Mundo Deportivo",
-     "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261229/1004267821/leyenda-premier-ve-haaland-barca-madrid-motivo.html"
-    },
-    {
-     "titulo": "¿Haaland al Barcelona? Mbappé cambia el destino del gran fichaje",
-     "fonte": "Goal.com",
-     "url": "https://www.goal.com/es/noticias/haaland-al-barcelona-mbappe-cambia-el-destino-del-gran-fichaje/blt97aaa404c867f39f"
+     "titulo": "Drew Barrymore says this face mask gave her ‘a little extra confidence’: ‘So good and glowy’",
+     "fonte": "Page Six",
+     "url": "https://pagesix.com/2026/12/29/style/drew-barrymore-raved-about-glowbar-face-masks-so-good-and-glowy/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 5,
-   "termo": "brooklyn beckham",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-31T17:00:00Z",
+   "termo": "cristina pedroche las campanadas 2026",
+   "trafego_aproximado": "2000+",
+   "publicado_em": "2027-01-01T17:00:00Z",
    "noticias": [
     {
-     "titulo": "The Sun’s HUGE Showbiz Quiz of the Year – how many questions can YOU get right?",
-     "fonte": "The Sun",
-     "url": "https://www.thesun.co.uk/tvandshowbiz/41339859/our-big-fat-showbiz-celebrity-quiz-2026/"
-    },
-    {
-     "titulo": "From A-list romances to bitter feuds and huge tours, test your showbiz knowledge with Bizarre’s big quiz of 2026",
-     "fonte": "The Irish Sun",
-     "url": "https://www.thesun.ie/tvandshowbiz/18115107/bizarre-big-quiz-of-2026/"
-    },
-    {
-     "titulo": "What happened to the Beckhams in 2026? Inside the family’s very public feud",
-     "fonte": "London Evening Standard",
-     "url": "https://www.standard.co.uk/showbiz/beckham-2026-family-feud-b1308702.html"
+     "titulo": "When do the audiences for the 2026 Campanadas come out? The reason why there is still no winner",
+     "fonte": "Demócrata",
+     "url": "https://www.democrata.es/en/current-events/when-do-the-audiences-for-the-2026-campanadas-come-out-the-reason-why-there-is-still-no-winner/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 6,
-   "termo": "aldi",
-   "trafego_aproximado": "500+",
-   "publicado_em": "2026-12-31T17:00:00Z",
+   "termo": "iker casillas",
+   "trafego_aproximado": "200+",
+   "publicado_em": "2027-01-01T16:50:00Z",
    "noticias": [
     {
-     "titulo": "9 Aldi Finds for a New Year’s Day Brunch That Practically Makes Itself",
-     "fonte": "Martha Stewart",
-     "url": "https://www.marthastewart.com/aldi-new-years-day-brunch-finds-12289149"
+     "titulo": "Iker Casillas (45 años): \"Si eso es ser agarrado, pues entonces lo soy. Los caprichos no van conmigo. Me puede gustar mucho un reloj o un coche, pero soy más de otra idea\"",
+     "fonte": "Heraldo de Aragón",
+     "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/27/iker-casillas-ser-agarrado-entonces-soy-caprichos-no-conmigo-gustar-mucho-reloj-coche-soy-otra-idea-2079542.html"
     },
     {
-     "titulo": "What's open and closed for New Year's Eve 2026? Today's hours for restaurants, stores, banks and more.",
-     "fonte": "CBS News",
-     "url": "https://www.cbsnews.com/news/whats-open-closed-new-years-eve-2026/"
+     "titulo": "Iker Casillas: \"A mí un coche me tiene que llevar y que traer, y a lo mejor prefiero un todoterreno, que es mucho más seguro que un Ferrari\"",
+     "fonte": "El Confidencial",
+     "url": "https://www.elconfidencial.com/deportes/futbol/2026-12-21/iker-casillas-exfutbolista-de-espana-y-del-real-madrid_4488931/"
     },
     {
-     "titulo": "What grocery stores, malls, and museums are open on New Year's Eve and Day in Minnesota this year?",
-     "fonte": "Bring Me The News",
-     "url": "https://bringmethenews.com/minnesota-lifestyle/what-grocery-stores-malls-and-museums-are-open-on-new-years-eve-and-day-in-minnesota-this-year"
+     "titulo": "Iker Casillas prefiere un 4x4 seguro y evita invertir su dinero en bolsa",
+     "fonte": "MUNDIARIO",
+     "url": "https://www.mundiario.com/gente/iker-casillas-defiende-fama-agarrado-aplica-filosofia-negocios/20261224062309460342.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 7,
-   "termo": "poder adquisitivo",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-31T17:00:00Z",
+   "termo": "schnee",
+   "trafego_aproximado": "100+",
+   "publicado_em": "2027-01-01T16:50:00Z",
    "noticias": [
     {
-     "titulo": "Nuevo sueldo de Mercadona en 2027: Juan Roig aumenta las nóminas y ya supera el de enfermería",
-     "fonte": "La Manzana Mordida",
-     "url": "https://lamanzanamordida.net/noticias/recomendaciones/sueldo-mercadona-2027-subida-veteranos-enfermeria/"
+     "titulo": "Alarmstufe Rot: Wetterdienst warnt amtlich vor Schnee-Unwetter",
+     "fonte": "T-Online",
+     "url": "https://www.t-online.de/nachrichten/panorama/wetter/id_101599388/schnee-unwetter-in-deutschland-dwd-warnt-amtlich-alarmstufe-rot.html"
     },
     {
-     "titulo": "Mercadona mantiene los siete días adicionales de vacaciones para los trabajadores en un 2027 en el que reparte 300 millones de paga extra",
-     "fonte": "Las Provincias",
-     "url": "https://www.lasprovincias.es/economia/mercadona-mantiene-siete-dias-adicionales-vacaciones-trabajadores-20261229200252-nt.html"
+     "titulo": "Hochwasser-Gefahr in Hessen: Pegel an Kinzig, Lahn und Fulda steigen – HLNUG warnt vor Sturm",
+     "fonte": "Frankfurter Rundschau",
+     "url": "https://www.fr.de/hessen/hochwasser-in-hessen-pegel-an-lahn-und-kinzig-steigen-94660987.html"
     },
     {
-     "titulo": "Esto es lo que cobrarán los cajeros de Mercadona desde el 1 de enero de 2027 tras la subida de sueldos anunciada por Juan Roig",
-     "fonte": "El HuffPost",
-     "url": "https://www.huffingtonpost.es/sociedad/esto-cobraran-cajeros-mercadona-1-enero-2027-subida-sueldos-anunciada-juan-roig-f202612.html"
+     "titulo": "Wetterdienst warnt vor Sturmböen und bis zu 30 Zentimeter Neuschnee",
+     "fonte": "Fuldaer Zeitung",
+     "url": "https://www.fuldaerzeitung.de/fulda/deutscher-wetterdienst-warnt-vor-teils-schweren-sturmboeen-schneefall-94660886.html"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 8,
-   "termo": "pensiones 2027",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-31T16:50:00Z",
+   "termo": "valsemana",
+   "trafego_aproximado": "500+",
+   "publicado_em": "2027-01-01T16:30:00Z",
    "noticias": [
     {
-     "titulo": "Todo lo que tienes que saber sobre pensiones y jubilación en 2027: cambio de condiciones, cuánto suben y cómo se calculan",
-     "fonte": "Onda Cero",
-     "url": "https://www.ondacero.es/noticias/economia/todo-que-tienes-que-saber-pensiones-jubilacion-2027-cambio-condiciones-cuanto-suben-como-calculan_202612296b33b3a9a7447d0a78cdd723.html"
-    },
-    {
-     "titulo": "Un abogado alerta sobre la subida del 3,5% en las pensiones de 2027 desde el 1 de enero: «No se les aplica»",
-     "fonte": "ABC",
-     "url": "https://www.abc.es/economia/cuentas-corrientes/abogado-alerta-sobre-subida-pensiones-2027-enero-20261230010113-nt.html"
-    },
-    {
-     "titulo": "La edad de jubilación llega a los 67 años: las novedades en las pensiones de 2027",
-     "fonte": "elDiario.es",
-     "url": "https://www.eldiario.es/economia/edad-jubilacion-llega-67-anos-novedades-pensiones-2027_1_13756161.html"
+     "titulo": "The Department guarantees care for the black grouse in Valsemana and denies layoffs at the Foundation",
+     "fonte": "Demócrata",
+     "url": "https://www.democrata.es/en/agriculture-food/the-department-guarantees-care-for-the-black-grouse-in-valsemana-and-denies-layoffs-at-the-foundation/"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 9,
-   "termo": "juanfran pérez llorca",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-31T16:50:00Z",
+   "termo": "arthur sales",
+   "trafego_aproximado": "1000+",
+   "publicado_em": "2027-01-01T16:20:00Z",
    "noticias": [
     {
-     "titulo": "Llorca y Catalá piden inversiones a Feijóo para revertir el \"maltrato\" de Sánchez a la Comunidad Valenciana",
-     "fonte": "Vozpopuli",
-     "url": "https://www.vozpopuli.com/espana/comunidad-valenciana/llorca-y-catala-piden-inversiones-a-feijoo-para-revertir-el-maltrato-de-sanchez-a-la-comunidad-valenciana.html"
+     "titulo": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+     "fonte": "The Guardian",
+     "url": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward"
     },
     {
-     "titulo": "Llorca asegura que no tendrá \"ningún problema\" en manifestarse para pedir a Feijóo más financiación para Valencia",
-     "fonte": "El Mundo",
-     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/25/6b2e52af21efa03f1e8b458b.html"
+     "titulo": "Ouaddou: “I was deeply saddened by Arthur’s passing and there are no words capable of easing this pain”",
+     "fonte": "Elbotola",
+     "url": "https://www.elbotola.com/en/article/2027-01-01-16-40-457.html"
     },
     {
-     "titulo": "Llorca promete reclamar a Feijóo la misma financiación que exigía a Sánchez: \"Me debo a mi Comunitat\"",
-     "fonte": "ESdiario",
-     "url": "https://www.esdiario.com/comunidad-valenciana/261225/206575/llorca-promete-reclamar-feijoo-financiacion-exigia-sanchez-me-debo-mi-comunitat.html"
+     "titulo": "Tau: We’re All Praying!",
+     "fonte": "Soccer Laduma",
+     "url": "https://www.soccerladuma.co.za/psl/mamelodi-sundowns/percy-tau-s-message-for-arthur-sales"
     }
    ],
    "cita_ator": false
   },
   {
    "pos": 10,
-   "termo": "james cameron",
-   "trafego_aproximado": "200+",
-   "publicado_em": "2026-12-31T16:50:00Z",
+   "termo": "harry potter capitulo 3",
+   "trafego_aproximado": "1000+",
+   "publicado_em": "2027-01-01T16:20:00Z",
    "noticias": [
     {
-     "titulo": "James Cameron Beats Lawsuit Claiming ‘Avatar’ Ripped Off Actor’s Likeness to Create Neytiri",
-     "fonte": "Variety",
-     "url": "https://variety.com/2026/film/news/james-cameron-beats-lawsuit-avatar-likeness-neytiri-1236986527/"
+     "titulo": "J.K. Rowling afirma que su familia le dio a la nueva serie de Harry Potter de HBO una calificación de 10: \"Esta vez lo hicimos bien\"",
+     "fonte": "Espinof",
+     "url": "https://www.espinof.com/directores-y-guionistas/j-k-rowling-afirma-que-su-familia-le-dio-a-nueva-serie-harry-potter-hbo-calificacion-10-esta-vez-hicimos-bien"
     },
     {
-     "titulo": "Federal Judge Dismisses 'Avatar' Lawsuit By Actor Claiming Her Likeness Was Used to Create Neytiri",
-     "fonte": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/movies/federal-judge-dismisses-avatar-lawsuit-by-actor-claiming-her-likeness-was-used-to-create-neytiri/"
+     "titulo": "J. K. Rowling defiende a Paapa Essiedu como Severus Snape en la nueva serie de 'Harry Potter': \"No necesitamos un imitador\"",
+     "fonte": "20 Minutos",
+     "url": "https://www.20minutos.es/cinemania/noticias/j-k-rowling-defiende-paapa-essiedu-severus-snape-serie-harry-potter-hbo-max-no-necesitamos-imitador_7077864_0.html"
     },
     {
-     "titulo": "Federal court tosses out part of the bizarre James Cameron Avatar face-copying battle",
-     "fonte": "A.V. Club",
-     "url": "https://www.avclub.com/federal-court-tosses-out-james-cameron-avatar-face-copying-suit"
+     "titulo": "Soy fan de 'Harry Potter' desde niño y esta es mi opinión sobre la nueva serie de HBO Max: \"Una adaptación apasionante que lucha contra el fantasma de las películas\"",
+     "fonte": "Fotogramas ES",
+     "url": "https://www.fotogramas.es/series-tv-noticias/a74804755/harry-potter-y-la-piedra-filosofal-serie-hbo-max-critica-opinion/"
     }
    ],
    "cita_ator": false
