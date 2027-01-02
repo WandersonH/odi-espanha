@@ -1,5 +1,5 @@
 {
- "run_started_utc": "2027-01-01T13:15:36Z",
+ "run_started_utc": "2027-01-02T11:48:21Z",
  "ferramenta": "API pública do WordPress (wp-json) · RSS",
  "modo": "carga",
  "user_agent": "odi-espanha-coletor/1.0 (+https://github.com/WandersonH/odi-espanha)",
@@ -20,12 +20,12 @@
      "tipo": "post",
      "universo_total": null,
      "universo_no_periodo": null,
-     "lidos": 138,
+     "lidos": 149,
      "erro": null,
      "cobertura": "lido até a data inicial; universo ⛔ desconhecido (o RSS não informa total)"
     }
    ],
-   "lidos_no_periodo": 138,
+   "lidos_no_periodo": 149,
    "novos": 0,
    "erro": null,
    "cobertura": "parcial ⛔ ou universo desconhecido (ver tipos)"
